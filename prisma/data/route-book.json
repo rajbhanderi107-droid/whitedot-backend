@@ -2725,6 +2725,14 @@
    "belt": "Saij & Kalol GIDC, Chhatral GIDC, Chadasana, Kadi Irana Road · 01/10/2026 · each checked on its own listing",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Usha%20Multiplast%2C%20Plot%2063/2%2C%20GIDC%20Saij%2C%20behind%20Chirag%20Cinema%2C%20Kalol%2C%20Gandhinagar%20382721&destination=Navdurga%20Poly%20Plast%2C%20S.No%20142/1%2C%20Plot%205%2C%20Irana%20Road%2C%20opp.%20Umapati%20Oil%20Mill%2C%20Kadi%20382715&waypoints=Plas-Pack%20Synthetics%20Pvt.%20Ltd.%2C%20Plot%2041/C%203-6%2C%20GIDC%20Kalol%2C%20Gandhinagar%20382721|Ranjan%20Plastics%20Pvt.%20Ltd.%2C%20Plot%202007%2C%20Phase%20II%2C%20GIDC%20Chhatral%2C%20Ta.%20Kalol%20382729|Shreeji%20Plastic%20Product%2C%203507%2C%20GIDC%20Phase%20IV%2C%20Chhatral%2C%20Ta.%20Kalol%20382729|Click%20Plastics%2C%20Shed%2023-24%2C%20Shubhlaxmi%20Estate%2C%20Chhatral%20GIDC%20Phase%204%20Road%2C%20Dhanot%20382729|S%20K%20Plastpack%2C%20Plot%2053%2C%20Gokul%20Dham%20Residency%2C%20near%20Axis%20Bank%2C%20Chhatral%20382729|Jyoti%20Plastic%20Industries%2C%20Survey%20295/2%2C%20Sub%20Plot%202%2C%20behind%20Torrent%20Pharma%2C%20Chadasana%2C%20Ta.%20Kadi%20382705",
    "sortOrder": 174
+  },
+  {
+   "id": "A24",
+   "familyId": "A",
+   "name": "Changodar - Moraiya - Bavla belt: 5 checked makers",
+   "belt": "Changodar (Panchratna, Tajpur Road, Ashwamegh), Kerala GIDC Bavla, Chiyada · 02/12/2026 · carry bags, thin-wall, cups",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Bagazo%20Enterprise%2C%20No.%208%2C%20First%20Floor%2C%20Panchratna%20Industrial%20Estate-2%2C%20Changodar%2C%20Ahmedabad%20382213&destination=Kamakshi%20Suedpack%20Pvt.%20Ltd.%2C%20Survey%20618-619%2C%20Village%20Chiyada%2C%20Rupal-Chiyada%20Highway%2C%20Ta.%20Bavla%2C%20Ahmedabad%20382220&waypoints=Gujarat%20Plastic%20%26%20Metal%20Containers%20Pvt.%20Ltd.%2C%20Plot%2016%2C%20Tajpur%20Road%2C%20Changodar%2C%20Ahmedabad%20382213|Hinglaj%20Plastic%20Industries%20%28Changodar%20unit%29%2C%20GF%2035%2C%20Ashwamegh%20Estate%2C%20Changodar%2C%20Sanand%2C%20Ahmedabad%20382213|Sanket%20Polypack%20Pvt.%20Ltd.%20%28Velamani%20India%29%2C%20Plot%20833%2C%20GIDC%20Kerala%2C%20opp.%20GETCO%20substation%2C%20Bavla%2C%20Ahmedabad%20382220",
+   "sortOrder": 175
   }
  ],
  "stops": [
@@ -110935,30 +110943,30 @@
   },
   {
    "legId": "A16",
-   "telLabel": "Call",
-   "link": "https://dir.indiamart.com/ahmedabad/courier-bags.html",
-   "linkLabel": "IndiaMART",
-   "precise": false,
+   "telLabel": "Call 079 26462506",
+   "link": "https://www.tradeindia.com/securement-packaging-pvt-ltd-7289560/courier-bag.html",
+   "linkLabel": "Listing",
+   "precise": true,
    "sortOrder": 3808,
    "id": "A16-securement-packaging-private-limited",
    "name": "Securement Packaging Private Limited",
-   "addr": "Ahmedabad, Gujarat — address to confirm",
-   "makes": "Listed products: Bubble Courier Bags; Online Courier Bags. Filed under plastic carry & garbage bags.",
-   "src": "IndiaMART Ahmedabad listing (dir.indiamart.com/ahmedabad/courier-bags.html) — name, area and products from the listing only",
+   "addr": "E-76-77 & 42-43 Tulsi Estate, opp. Bhagyoday Hotel, Sarkhej-Changodar Highway, Changodar, Gujarat 382213",
+   "makes": "Makes LDPE courier bags, poly mailers, bubble courier bags and invoice pouches.",
+   "src": "https://www.securement.in/pages/contact",
    "tags": [
     {
      "t": "Plastic bags",
      "c": ""
     },
     {
-     "t": "Address needed",
-     "c": "warn"
+     "t": "Carry & garbage bags",
+     "c": "big"
     }
    ],
-   "tel": "",
+   "tel": "07926462506",
    "fit": "good",
-   "why": "Listed on IndiaMART under plastic carry & garbage bags; the listing does not say it manufactures — confirm it is not a reseller. A directory entry only: not yet called or visited. Ring first for the plot and to confirm it runs its own line.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Securement%20Packaging%20Private%20Limited%2C%20Ahmedabad%2C%20Gujarat"
+   "why": "Checked 02/12/2026: own website and TradeIndia give Tulsi Estate, Changodar, and list courier bags it makes.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Securement%20Packaging%20Private%20Limited%2C%20E-76-77%20Tulsi%20Estate%2C%20Changodar%2C%20Gujarat%20382213"
   },
   {
    "legId": "A16",
@@ -115548,6 +115556,157 @@
    "fit": "good",
    "why": "Checked 01/10/2026: own website and TradeIndia give the address.",
    "map": "https://www.google.com/maps/search/?api=1&query=S%20K%20Plastpack%2C%20Plot%2053%2C%20Gokul%20Dham%20Residency%2C%20near%20Axis%20Bank%2C%20Chhatral%20382729"
+  },
+  {
+   "legId": "A24",
+   "id": "A24-bagazo-enterprise",
+   "name": "Bagazo Enterprise",
+   "addr": "No. 8, First Floor, Panchratna Industrial Estate-2, Changodar, Ahmedabad 382213",
+   "makes": "Makes thin-wall round plastic food containers (250 ml to 1500 ml, clear, white and black) and transparent plastic sweet boxes.",
+   "src": "https://www.bagazoenterprise.co.in/about-us.htm",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "tel": "9700318318",
+   "telLabel": "Call 97003 18318",
+   "link": "https://www.exportersindia.com/bagazo-enterprise/plastic-bottles-containers.htm",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5008,
+   "fit": "prime",
+   "why": "Checked 02/12/2026: own website and ExportersIndia agree on the Panchratna Estate-2 address and the container range.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bagazo%20Enterprise%2C%20No.%208%2C%20First%20Floor%2C%20Panchratna%20Industrial%20Estate-2%2C%20Changodar%2C%20Ahmedabad%20382213"
+  },
+  {
+   "legId": "A24",
+   "id": "A24-gujarat-plastic-metal-containers-pvt-ltd",
+   "name": "Gujarat Plastic & Metal Containers Pvt. Ltd.",
+   "addr": "Plot 16, Tajpur Road, Changodar, Ahmedabad 382213",
+   "makes": "Injection- and blow-moulds plastic cups and dairy containers, pharma and Ayurvedic jars (Securipac, Securijar, Ribcon) and HDPE bottles; also PET stretch-blow. Since 1972.",
+   "src": "http://www.gujaratplastic.com/Ribcon.htm",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Ice-cream & curd tubs",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/gujarat-plastic-metal-containers-pvt-ltd-2583861/",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5009,
+   "fit": "good",
+   "why": "Checked 02/12/2026: own website and TradeIndia give the Tajpur Road plant with injection, blow and stretch-blow lines.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gujarat%20Plastic%20%26%20Metal%20Containers%20Pvt.%20Ltd.%2C%20Plot%2016%2C%20Tajpur%20Road%2C%20Changodar%2C%20Ahmedabad%20382213"
+  },
+  {
+   "legId": "A24",
+   "id": "A24-hinglaj-plastic-industries-changodar-unit",
+   "name": "Hinglaj Plastic Industries (Changodar unit)",
+   "addr": "GF 35, Ashwamegh Estate, Changodar, Sanand, Ahmedabad 382213",
+   "makes": "Makes LDPE carry bags and garbage liner bags at Changodar; the main Vatva plant makes tarpaulin and laminated rolls.",
+   "src": "https://www.hplasticind.com/profile.html",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/hinglaj-plastic-industries-10549572/",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5010,
+   "fit": "good",
+   "why": "Checked 02/12/2026: the carry-bag listing gives Ashwamegh Estate, Changodar; registered office is Mahalaxmi Estate, Vatva GIDC. Ring to confirm the bag line runs here.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hinglaj%20Plastic%20Industries%20%28Changodar%20unit%29%2C%20GF%2035%2C%20Ashwamegh%20Estate%2C%20Changodar%2C%20Sanand%2C%20Ahmedabad%20382213"
+  },
+  {
+   "legId": "A24",
+   "id": "A24-sanket-polypack-pvt-ltd-velamani-india",
+   "name": "Sanket Polypack Pvt. Ltd. (Velamani India)",
+   "addr": "Plot 833, GIDC Kerala, opp. GETCO substation, Bavla, Ahmedabad 382220",
+   "makes": "Makes plastic carry bags. Trades as Velamani India; registered as Sanket Polypack Pvt. Ltd.",
+   "src": "https://www.justdial.com/jdmart/Ahmedabad/Velamani-India-Pvt-Ltd-Opposite-Getco-Substation-Near-Geb-Sub-Station-Gidc-Kerala-Bavla/079PXX79-XX79-180529000001-F1Q8_BZDET/catalogue",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://zaubacorp.com/company/VELAMANI-INDIA-PRIVATE-LIMITED/U25205GJ2016PTC091697",
+   "linkLabel": "Company record",
+   "precise": true,
+   "sortOrder": 5011,
+   "fit": "prime",
+   "why": "Checked 02/12/2026: Justdial, IBPHUB and the company registry all give Plot 833, GIDC Kerala, Bavla.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sanket%20Polypack%20Pvt.%20Ltd.%20%28Velamani%20India%29%2C%20Plot%20833%2C%20GIDC%20Kerala%2C%20opp.%20GETCO%20substation%2C%20Bavla%2C%20Ahmedabad%20382220"
+  },
+  {
+   "legId": "A24",
+   "id": "A24-kamakshi-suedpack-pvt-ltd",
+   "name": "Kamakshi Suedpack Pvt. Ltd.",
+   "addr": "Survey 618-619, Village Chiyada, Rupal-Chiyada Highway, Ta. Bavla, Ahmedabad 382220",
+   "makes": "Lists plastic carry bags, HM liner bags and printed HDPE shopping bags; the Bavla plant (opened 2022, with Suedpack of Germany) mainly makes flexible food films and pouches.",
+   "src": "https://www.suedpack.com/en/about-suedpack/locations/locations-detail-view/kamakshi-suedpack",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm product",
+     "c": "warn"
+    }
+   ],
+   "tel": "9328199587",
+   "telLabel": "Call 93281 99587",
+   "link": "https://www.indiamart.com/company/33685923/",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5012,
+   "fit": "good",
+   "why": "Checked 02/12/2026: Volza and Justdial give the Chiyada survey numbers; IndiaMART lists the bags. Sister of Kamakshi Flexi Prints on GS20. Ask which unit runs the bag line.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Kamakshi%20Suedpack%20Pvt.%20Ltd.%2C%20Survey%20618-619%2C%20Village%20Chiyada%2C%20Rupal-Chiyada%20Highway%2C%20Ta.%20Bavla%2C%20Ahmedabad%20382220"
   },
   {
    "legId": "A19",
