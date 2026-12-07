@@ -1,6 +1,7 @@
 import type { Request, Response, NextFunction } from "express";
 import type { Role } from "@prisma/client";
 import { prisma } from "../config/prisma.js";
+import jwt from "jsonwebtoken";
 import { verifyToken } from "../utils/tokens.js";
 import { AppError } from "./error.middleware.js";
 import { isTokenRevoked } from "../services/tokenBlacklist.service.js";
@@ -47,7 +48,12 @@ export async function requireAuth(req: Request, _res: Response, next: NextFuncti
     next();
   } catch (err) {
     if (err instanceof AppError) return next(err);
-    next(new AppError(401, "UNAUTHORIZED", "Invalid or expired token"));
+    // Only a token that is itself bad (bad signature, expired, malformed) means
+    // "signed out". Anything else — the database restarting while an update
+    // goes live, a dropped connection — is the server's problem, not the
+    // session's: answer 503 so the app retries instead of signing people out.
+    if (err instanceof jwt.JsonWebTokenError) return next(new AppError(401, "UNAUTHORIZED", "Invalid or expired token"));
+    next(new AppError(503, "AUTH_UNAVAILABLE", "The server is busy for a moment. Please try again."));
   }
 }
 
