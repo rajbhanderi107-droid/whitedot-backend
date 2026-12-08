@@ -2733,6 +2733,14 @@
    "belt": "Changodar (Panchratna, Tajpur Road, Ashwamegh), Kerala GIDC Bavla, Chiyada · 02/12/2026 · carry bags, thin-wall, cups",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Bagazo%20Enterprise%2C%20No.%208%2C%20First%20Floor%2C%20Panchratna%20Industrial%20Estate-2%2C%20Changodar%2C%20Ahmedabad%20382213&destination=Kamakshi%20Suedpack%20Pvt.%20Ltd.%2C%20Survey%20618-619%2C%20Village%20Chiyada%2C%20Rupal-Chiyada%20Highway%2C%20Ta.%20Bavla%2C%20Ahmedabad%20382220&waypoints=Gujarat%20Plastic%20%26%20Metal%20Containers%20Pvt.%20Ltd.%2C%20Plot%2016%2C%20Tajpur%20Road%2C%20Changodar%2C%20Ahmedabad%20382213|Hinglaj%20Plastic%20Industries%20%28Changodar%20unit%29%2C%20GF%2035%2C%20Ashwamegh%20Estate%2C%20Changodar%2C%20Sanand%2C%20Ahmedabad%20382213|Sanket%20Polypack%20Pvt.%20Ltd.%20%28Velamani%20India%29%2C%20Plot%20833%2C%20GIDC%20Kerala%2C%20opp.%20GETCO%20substation%2C%20Bavla%2C%20Ahmedabad%20382220",
    "sortOrder": 175
+  },
+  {
+   "id": "A25",
+   "familyId": "A",
+   "name": "Naroda: 2 new checked makers of HDPE bottles and jerry cans",
+   "belt": "GIDC Naroda Phase 2, Naroda Road (D Colony) · 08/12/2026 · HDPE bottles and jerry cans",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Leo%20Plast%2C%20C-20%2C%20Phase%202%2C%20opp.%20V%20Trans%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330&destination=N%20Plastic%2C%2051%2C%20Uttar%20Gujarat%20Vasahat%20Estate%2C%20opp.%20Forge%20%26%20Blower%2C%20D%20Colony%2C%20Naroda%20Road%2C%20Ahmedabad%20380025&waypoints=",
+   "sortOrder": 176
   }
  ],
  "stops": [
@@ -10128,9 +10136,9 @@
    "id": "A1-pradeep-plast",
    "legId": "A1",
    "name": "Pradeep Plast",
-   "addr": "GIDC Naroda, Ahmedabad 382330",
-   "makes": "Food-grade storage containers, packing containers, racks and trolleys and houseware. Started 1994 with two machines and three workers.",
-   "src": "Verified: pradeepplast.com company profile - estate named, plot not published",
+   "addr": "C-1/17, Phase 2, near Bank of Baroda, Modern Bakery Road, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Injection-moulds PP food container sets, round and square food containers, storage sets and lunch boxes. Since 1994.",
+   "src": "https://www.pradeepplast.com/company-profile.html",
    "tags": [
     {
      "t": "Food-grade containers",
@@ -10139,20 +10147,16 @@
     {
      "t": "Houseware",
      "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Pradeep%20Plast%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Pradeep%20Plast%2C%20C-1/17%2C%20Phase%202%2C%20near%20Bank%20of%20Baroda%2C%20Modern%20Bakery%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "",
    "linkLabel": "",
    "fit": "prime",
-   "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
+   "why": "Checked 08/12/2026: own website, TradeIndia and IndiaMART give C-1/17, Phase 2.",
    "sortOrder": 272
   },
   {
@@ -13648,27 +13652,23 @@
    "id": "G7-akshar-plast",
    "legId": "G7",
    "name": "Akshar Plast",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed",
+   "addr": "Plot 411/5, Kapasi Estate, behind Mangal Estate, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Makes PET and plastic pharma bottles: dry syrup, eye and ear drop, hair oil and shampoo bottles.",
+   "src": "https://www.indiamart.com/aksharplast/profile.html",
    "tags": [
     {
      "t": "Plastics",
      "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Akshar%20Plast%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Akshar%20Plast%2C%20Plot%20411/5%2C%20Kapasi%20Estate%2C%20behind%20Mangal%20Estate%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "",
    "linkLabel": "",
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
+   "why": "Checked 08/12/2026: IndiaMART, TradeIndia and Justdial give Plot 411/5, Kapasi Estate.",
    "sortOrder": 392
   },
   {
@@ -14042,27 +14042,23 @@
    "id": "G8-gayatri-polyplast-pvt-ltd",
    "legId": "G8",
    "name": "Gayatri Polyplast Pvt. Ltd",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed",
+   "addr": "183/4, Phase 1, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Blow-moulds HDPE carboys, drums and jerry cans (5 L to 35 L).",
+   "src": "https://www.gayatripolyplast.com/jerry-can.html",
    "tags": [
     {
      "t": "Plastics",
      "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Gayatri%20Polyplast%20Pvt.%20Ltd%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Gayatri%20Polyplast%20Pvt.%20Ltd%2C%20183/4%2C%20Phase%201%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "",
    "linkLabel": "",
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
+   "why": "Checked 08/12/2026: own website gives 183/4, Phase 1, GIDC Naroda, and its HDPE jerry can and carboy range.",
    "sortOrder": 406
   },
   {
@@ -54005,9 +54001,9 @@
    "legId": "GS10",
    "id": "GS10-keshwani-plastic-industries",
    "name": "Keshwani Plastic Industries",
-   "addr": "28, ANAR ESTATENR.VIJAY MILL, NARODA ROAD, NARODA, Ahmedabad",
-   "makes": "GSPMA product record lists: JERRYCAN. Opacity not stated — confirm on the call.",
-   "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: V. P. Keshwani · product from the association's own product_manufactured record",
+   "addr": "27-28, Anar Industrial Estate, opp. Sindh Petrol Pump, near Vijay Mill, Naroda Road, Ahmedabad 382345",
+   "makes": "Blow-moulds HDPE jerry cans, bottles and jars, with caps and closures; also lists PET jars and bottles.",
+   "src": "https://www.justdial.com/Ahmedabad/Keswani-Plastic-Industries-Near-Vijay-Mill-D-Colony/079PXX79-XX79-000824828067-A1O4_BZDET",
    "tags": [
     {
      "t": "Plastics",
@@ -54018,10 +54014,6 @@
      "c": "big"
     },
     {
-     "t": "Plot needed",
-     "c": ""
-    },
-    {
      "t": "Blow-moulded bottles",
      "c": "big"
     }
@@ -54030,11 +54022,11 @@
    "telLabel": "Call",
    "link": "",
    "linkLabel": "",
-   "precise": false,
+   "precise": true,
    "sortOrder": 1815,
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Keshwani%20Plastic%20Industries%2C%2028%2C%20ANAR%20ESTATENR.VIJAY%20MILL%2C%20NARODA%20ROAD%2C%20NARODA%2C%20Ahmedabad%2C%20Gujarat"
+   "why": "Checked 08/12/2026: Justdial and a trade directory give 27-28 Anar Industrial Estate, Naroda Road (spelt Keswani there), with HDPE blow-moulded jerry cans, jars and bottles.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Keshwani%20Plastic%20Industries%2C%2027-28%2C%20Anar%20Industrial%20Estate%2C%20opp.%20Sindh%20Petrol%20Pump%2C%20near%20Vijay%20Mill%2C%20Naroda%20Road%2C%20Ahmedabad%20382345"
   },
   {
    "legId": "GS11",
@@ -69399,9 +69391,9 @@
    "legId": "IM4",
    "id": "IM4-apex-gujarat-plasto-chem-pvt-ltd",
    "name": "Apex Gujarat Plasto Chem Pvt.. Ltd..",
-   "addr": "Ahmedabad 382345, Gujarat",
-   "makes": "IndiaMART catalogue lists: Apex White Nutritive Medicine Jar, Round, Capacity: 90 Ml; 500ml HDPE Round Bottles; Colored HDPE Round Bottle; HDPE Tamper Evident Bottle.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: CHETAN BALDEVBHAI PATEL (Owner)",
+   "addr": "14, Rajkamal Estate, near G.D. High School, Naroda Memco Road, Ahmedabad 382345",
+   "makes": "Makes HDPE bottles, IBM tablet containers and plastic jars, including protein jars.",
+   "src": "https://www.exportersindia.com/apex-gujarat-plasto-chem-pvt-ltd/about-us.htm",
    "tags": [
     {
      "t": "Jars",
@@ -69410,21 +69402,17 @@
     {
      "t": "Blow-moulded bottles",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/apex-gujarat-plasto-chem/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2350,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Apex%20Gujarat%20Plasto%20Chem%20Pvt..%20Ltd..%2C%20Ahmedabad%20382345%2C%20Gujarat"
+   "why": "Checked 08/12/2026: ExportersIndia and TradeIndia give 14 Rajkamal Estate, Naroda Memco Road (registered office is in Madhupura).",
+   "map": "https://www.google.com/maps/search/?api=1&query=Apex%20Gujarat%20Plasto%20Chem%20Pvt..%20Ltd..%2C%2014%2C%20Rajkamal%20Estate%2C%20near%20G.D.%20High%20School%2C%20Naroda%20Memco%20Road%2C%20Ahmedabad%20382345"
   },
   {
    "legId": "IM5",
@@ -69519,28 +69507,24 @@
    "legId": "IM5",
    "id": "IM5-fredearth-international-private-limited",
    "name": "Fredearth International Private Limited",
-   "addr": "Ahmedabad 382345, Gujarat",
-   "makes": "IndiaMART catalogue lists: 600 ml milky white plastic disposable containers; 300 ml milky white plastic disposable containers; 400 ml milky white plastic disposable containers.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Jaimin Patel (DIRECTOR)",
+   "addr": "C-3, Mangalam Estate, D Colony, near Memco Bridge, Naroda Road, Ahmedabad 382345",
+   "makes": "Makes milky-white thin-wall disposable plastic food containers (100 ml to 1200 ml), and sells bagasse plates and paper cups.",
+   "src": "https://www.fredearth.com/",
    "tags": [
     {
      "t": "Thin wall",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/fredearth-international/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2354,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Fredearth%20International%20Private%20Limited%2C%20Ahmedabad%20382345%2C%20Gujarat"
+   "why": "Checked 08/12/2026: own website gives the Mangalam Estate unit; IndiaMART lists the milky-white containers. Its site also claims plastic-free ranges: confirm.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fredearth%20International%20Private%20Limited%2C%20C-3%2C%20Mangalam%20Estate%2C%20D%20Colony%2C%20near%20Memco%20Bridge%2C%20Naroda%20Road%2C%20Ahmedabad%20382345"
   },
   {
    "legId": "IM5",
@@ -105308,28 +105292,24 @@
    "legId": "IM49",
    "id": "IM49-apollo-polypack",
    "name": "Apollo Polypack",
-   "addr": "Dehgam 382305, Gujarat",
-   "makes": "IndiaMART catalogue lists: High Density Polyethylene Bottle; HDPE Chemical Bottles; HDPE Pesticides Bottles.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Bhavesh Pachani (Partner)",
+   "addr": "Plot 199/200/4, Phase 2, GIDC Naroda, opp. Encore Natural Polymers, near Muthiya Gam bus stop, Ahmedabad 382330",
+   "makes": "Blow-moulds HDPE bottles (25 mm and 28 mm necks, round and conical), including chemical and pesticide bottles.",
+   "src": "https://www.tradeindia.com/products/hdpe-bottle-1666818.html",
    "tags": [
     {
      "t": "Blow-moulded bottles",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/apollo-poly-pack/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 3605,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Apollo%20Polypack%2C%20Dehgam%20382305%2C%20Gujarat"
+   "why": "Checked 08/12/2026: TradeIndia gives Plot 199/200/4, Phase 2, GIDC Naroda. IndiaMART still shows Dehgam: ask which unit is running.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Apollo%20Polypack%2C%20Plot%20199/200/4%2C%20Phase%202%2C%20GIDC%20Naroda%2C%20opp.%20Encore%20Natural%20Polymers%2C%20near%20Muthiya%20Gam%20bus%20stop%2C%20Ahmedabad%20382330"
   },
   {
    "legId": "IM49",
@@ -115709,6 +115689,68 @@
    "map": "https://www.google.com/maps/search/?api=1&query=Kamakshi%20Suedpack%20Pvt.%20Ltd.%2C%20Survey%20618-619%2C%20Village%20Chiyada%2C%20Rupal-Chiyada%20Highway%2C%20Ta.%20Bavla%2C%20Ahmedabad%20382220"
   },
   {
+   "legId": "A25",
+   "id": "A25-leo-plast",
+   "name": "Leo Plast",
+   "addr": "C-20, Phase 2, opp. V Trans, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Makes HDPE packaging bottles and plastic shampoo bottles.",
+   "src": "https://www.justdial.com/jdmart/Ahmedabad/Leo-Plast-Opposite-V-Trans-Gidc-Naroda-GIDC-Phase-2/079PXX79-XX79-201008225456-M9I2_BZDET/catalogue",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/leo-plast-ahmedabad/",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5013,
+   "fit": "good",
+   "why": "Checked 08/12/2026: Justdial and IndiaMART agree on C-20, Phase 2. Justdial lists it as an HDPE bottle maker, IndiaMART as a retailer: ask whether it blows its own.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Leo%20Plast%2C%20C-20%2C%20Phase%202%2C%20opp.%20V%20Trans%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A25",
+   "id": "A25-n-plastic",
+   "name": "N Plastic",
+   "addr": "51, Uttar Gujarat Vasahat Estate, opp. Forge & Blower, D Colony, Naroda Road, Ahmedabad 380025",
+   "makes": "Blow-moulds HDPE jerry cans (5 L and 25 L).",
+   "src": "https://www.tradeindia.com/products/25-litre-jerry-can-9505230.html",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5014,
+   "fit": "good",
+   "why": "Checked 08/12/2026: TradeIndia gives 51 Uttar Gujarat Vasahat Estate, opp. Forge & Blower, Naroda Road, with 5 L and 25 L HDPE jerry cans. Only one listing: confirm on the visit.",
+   "map": "https://www.google.com/maps/search/?api=1&query=N%20Plastic%2C%2051%2C%20Uttar%20Gujarat%20Vasahat%20Estate%2C%20opp.%20Forge%20%26%20Blower%2C%20D%20Colony%2C%20Naroda%20Road%2C%20Ahmedabad%20380025"
+  },
+  {
    "legId": "A19",
    "telLabel": "Call",
    "link": "https://www.skypolypack.com/",
@@ -118315,28 +118357,24 @@
    "legId": "IC1",
    "id": "IC1-star-kitchnware-private-limited",
    "name": "Star Kitchnware Private Limited",
-   "addr": "Ahmedabad 382330, Gujarat",
-   "makes": "IndiaMART catalogue lists: Disposable Plastic Glass Tumbler; Disposable Plastic Glass.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Vipul Makadia (Owner)",
+   "addr": "Plot 626/2, Phase IV, GIDC Naroda, near Gayatri Mandir, Ahmedabad 382330",
+   "makes": "Makes disposable plastic glasses and cups, plates, bowls, spoons, forks and knives; exports disposable tableware.",
+   "src": "https://www.tradeindia.com/Seller-4227590-STAR-KITCHENWARE-PVT-LTD-/",
    "tags": [
     {
      "t": "Disposable cups & glasses",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
-   "tel": "",
-   "telLabel": "Call",
+   "tel": "9825019738",
+   "telLabel": "Call 98250 19738",
    "link": "https://www.indiamart.com/star-kitchenware/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 4097,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house cup forming and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Star%20Kitchnware%20Private%20Limited%2C%20Ahmedabad%20382330%2C%20Gujarat"
+   "why": "Checked 08/12/2026: TradeIndia, Sulekha and IndiaMART agree on Plot 626/2, Phase IV, and the disposable cup and glass line. Phone on TradeIndia: 98250 19738.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Star%20Kitchnware%20Private%20Limited%2C%20Plot%20626/2%2C%20Phase%20IV%2C%20GIDC%20Naroda%2C%20near%20Gayatri%20Mandir%2C%20Ahmedabad%20382330"
   },
   {
    "legId": "IC1",
