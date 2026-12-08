@@ -2737,9 +2737,9 @@
   {
    "id": "A25",
    "familyId": "A",
-   "name": "Naroda: 2 new checked makers of HDPE bottles and jerry cans",
-   "belt": "GIDC Naroda Phase 2, Naroda Road (D Colony) · 08/12/2026 · HDPE bottles and jerry cans",
-   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Leo%20Plast%2C%20C-20%2C%20Phase%202%2C%20opp.%20V%20Trans%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330&destination=N%20Plastic%2C%2051%2C%20Uttar%20Gujarat%20Vasahat%20Estate%2C%20opp.%20Forge%20%26%20Blower%2C%20D%20Colony%2C%20Naroda%20Road%2C%20Ahmedabad%20380025&waypoints=",
+   "name": "Naroda: 8 new checked plastics makers (bottles, jerry cans, bags, pouches)",
+   "belt": "GIDC Naroda Phases 2-4, Diamond Park, Naroda Road (D Colony, Maruti Estate) · 08/12/2026 · bottles, jerry cans, bags, pouches, moulding",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Leo%20Plast%2C%20C-20%2C%20Phase%202%2C%20opp.%20V%20Trans%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330&destination=Samay%20Pet%20Industries%2C%20C-92%2C%20Maruti%20Industrial%20Estate%2C%20opp.%20Fire%20Station%2C%20Naroda%20Road%2C%20Ahmedabad%20382330&waypoints=N%20Plastic%2C%2051%2C%20Uttar%20Gujarat%20Vasahat%20Estate%2C%20opp.%20Forge%20%26%20Blower%2C%20D%20Colony%2C%20Naroda%20Road%2C%20Ahmedabad%20380025|Parthpack%20Industries%2C%20C-1%2F1110%2C%20Phase%20IV%2C%20near%20Gayatri%20Temple%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|Om%20Poly%20Plast%2C%20C-12%2C%20near%20Global%20Food%20Co.%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|R%20Com%20Flexibac%2C%20Plot%20619%2C%20Phase%20IV%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|Motley%20Laminates%20Pvt.%20Ltd.%2C%20Plot%20C-1%2F39%2F25%2C%20Phase%203%2C%20opp.%20Navnil%20Foundry%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|Shreeji%20Industries%20%28Naroda%29%2C%20D-6%2F4-B%2C%20Diamond%20Park%2C%20opp.%20Gujarat%20Agro%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "sortOrder": 176
   }
  ],
@@ -13540,59 +13540,28 @@
    "id": "X4-clear-plast-containers",
    "legId": "X4",
    "name": "Clear Plast Containers",
-   "addr": "Naroda GIDC, 382330 · plot not published",
+   "addr": "C-1/30/29, GIDC Estate, Phase 3, Naroda, Ahmedabad 382330",
    "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. GSPMA product record lists: BOTTLES, BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call.",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed · product from the association's own product_manufactured record",
+   "src": "https://www.justdial.com/Ahmedabad/Clear-Plast-Naroda-GIDC/079PXX79-XX79-000919608996-X4R8_BZDET",
    "tags": [
     {
      "t": "Containers",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     },
     {
      "t": "Blow-moulded bottles",
      "c": "big"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Clear%20Plast%20Containers%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Clear%20Plast%20Containers%2C%20C-1/30/29%2C%20GIDC%20Estate%2C%20Phase%203%2C%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "",
    "linkLabel": "",
    "fit": "clear",
-   "why": "The article has to be clear — LIMEX is opaque stone-white",
+   "why": "Checked 08/12/2026: Justdial gives C-1/30/29, GIDC Estate, Phase 3, as a plastic bottle maker since 2000.",
    "sortOrder": 388
-  },
-  {
-   "id": "G7-nidhi-containers-pvt-ltd",
-   "legId": "G7",
-   "name": "Nidhi Containers Pvt. Ltd",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed",
-   "tags": [
-    {
-     "t": "Containers",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
-    }
-   ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Nidhi%20Containers%20Pvt.%20Ltd%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
-   "tel": "",
-   "telLabel": "",
-   "link": "",
-   "linkLabel": "",
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "sortOrder": 389
   },
   {
    "id": "G7-abji-plastic-industries",
@@ -13675,27 +13644,23 @@
    "id": "G7-amar-plastics-india",
    "legId": "G7",
    "name": "Amar Plastics (india)",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed",
+   "addr": "C-1/39/29, Phase III, opp. Mazda Ltd, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Plastic packaging materials; manufacturer and exporter.",
+   "src": "https://trustseal.indiamart.com/members/amarplasticsahmedabad",
    "tags": [
     {
      "t": "Plastics",
      "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Amar%20Plastics%20%28india%29%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Amar%20Plastics%20%28india%29%2C%20C-1/39/29%2C%20Phase%20III%2C%20opp.%20Mazda%20Ltd%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "",
    "linkLabel": "",
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
+   "why": "Checked 08/12/2026: IndiaMART TrustSEAL (verified) gives C-1/39/29, Phase III, opp. Mazda Ltd.",
    "sortOrder": 393
   },
   {
@@ -13949,27 +13914,23 @@
    "id": "G8-dhruva-plast",
    "legId": "G8",
    "name": "Dhruva Plast",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed",
+   "addr": "Plot 184/A/7, GIDC Industrial Estate, behind State Bank of India, Naroda, Ahmedabad 382330",
+   "makes": "Makes PET preforms (incl. 20 L jar preforms) and injection-moulded components on job work.",
+   "src": "https://www.tradeindia.com/dhruva-plast-1868105/product-services.html",
    "tags": [
     {
      "t": "Plastics",
      "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Dhruva%20Plast%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Dhruva%20Plast%2C%20Plot%20184/A/7%2C%20GIDC%20Industrial%20Estate%2C%20behind%20State%20Bank%20of%20India%2C%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "",
    "linkLabel": "",
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
+   "why": "Checked 08/12/2026: TradeIndia gives Plot 184/A/7, behind SBI, Naroda GIDC; IndiaMART lists injection-moulded job work.",
    "sortOrder": 403
   },
   {
@@ -14058,7 +14019,7 @@
    "link": "",
    "linkLabel": "",
    "fit": "good",
-   "why": "Checked 08/12/2026: own website gives 183/4, Phase 1, GIDC Naroda, and its HDPE jerry can and carboy range.",
+   "why": "Checked 08/12/2026: own website gives 183/4, Phase 1, GIDC Naroda, and its HDPE jerry can and carboy range. A GSPMA record also lists a unit at C-1/30/35, Phase III, GIDC Naroda: ask if it still runs.",
    "sortOrder": 406
   },
   {
@@ -14087,33 +14048,6 @@
    "fit": "weak",
    "why": "Pipe, tape or technical part — a filled compound fits badly",
    "sortOrder": 407
-  },
-  {
-   "id": "G8-gopinath-packaging",
-   "legId": "G8",
-   "name": "Gopinath Packaging",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed",
-   "tags": [
-    {
-     "t": "Packaging",
-     "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
-    }
-   ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Gopinath%20Packaging%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
-   "tel": "",
-   "telLabel": "",
-   "link": "",
-   "linkLabel": "",
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "sortOrder": 408
   },
   {
    "id": "G8-jainex-synthoplast",
@@ -14335,17 +14269,13 @@
    "id": "G9-prakash-plastic-packaging",
    "legId": "G9",
    "name": "Prakash Plastic Packaging",
-   "addr": "Naroda GIDC, 382330 · plot not published",
+   "addr": "Plot 174/7, Phase I, behind Global Food Ind., GIDC Naroda, Ahmedabad 382330",
    "makes": "IndiaMART catalogue lists: HDPE Carry Bags; TRANSPERNT Laminated Sack Transparent Woven Sacks (Bags), For Goods Packaging, Storage Capacity: 5 To 50 Kgs; Yellow Laminated Sack PP Woven Sacks, Packaging Type: Loose, Storage Capacity: 5 To 50 Kgs; Transparent Woven Sacks (Bags).",
-   "src": "Naroda GIDC company register (gidc.co.in) — name confirmed, plot not listed · product from the company's own IndiaMART catalogue (https://www.indiamart.com/prakashplasticpackaging/)",
+   "src": "https://www.indiamart.com/prakashplasticpackaging/profile.html",
    "tags": [
     {
      "t": "Packaging",
      "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
     },
     {
      "t": "HM / HDPE bags",
@@ -14360,14 +14290,14 @@
      "c": "big"
     }
    ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Prakash%20Plastic%20Packaging%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Prakash%20Plastic%20Packaging%2C%20Plot%20174/7%2C%20Phase%20I%2C%20behind%20Global%20Food%20Ind.%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "tel": "",
    "telLabel": "",
    "link": "https://www.indiamart.com/prakashplasticpackaging/",
    "linkLabel": "IndiaMART",
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
+   "why": "Checked 08/12/2026: IndiaMART, ExportersIndia and its own website give Plot 174/7, Phase I. HDPE carry bags, woven sacks and pouches; since 1987.",
    "sortOrder": 417
   },
   {
@@ -35346,33 +35276,6 @@
    "sortOrder": 1178
   },
   {
-   "id": "G18-pvc-colouring-compounding-processing",
-   "legId": "G18",
-   "name": "Pvc Colouring Compounding & Processing",
-   "addr": "Naroda GIDC, 382330 · plot not published",
-   "makes": "",
-   "src": "Naroda GIDC company register (gidc.co.in), cross-checked against the A-Z GIDC register — name confirmed, plot not listed",
-   "tags": [
-    {
-     "t": "Polymers",
-     "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
-    }
-   ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Pvc%20Colouring%20Compounding%20%26%20Processing%2C%20Naroda%20GIDC%20Estate%2C%20Ahmedabad%20382330",
-   "tel": "",
-   "telLabel": "",
-   "link": "",
-   "linkLabel": "",
-   "fit": "channel",
-   "why": "Compounder or masterbatch house — a channel or a rival, not an end user",
-   "sortOrder": 1179
-  },
-  {
    "id": "G18-toolasian-polysacks-pvt-ltd",
    "legId": "G18",
    "name": "Toolasian Polysacks Pvt Ltd",
@@ -53646,37 +53549,6 @@
   },
   {
    "legId": "GS10",
-   "id": "GS10-dhiren-plast",
-   "name": "Dhiren Plast",
-   "addr": "12-B, PHASE-3, NR. MUTHIYA RAILWAY CROSSINGGIDCNARODA ROAD, Ahmedabad",
-   "makes": "",
-   "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Mitesh R. Sheth",
-   "tags": [
-    {
-     "t": "Plastics",
-     "c": ""
-    },
-    {
-     "t": "GSPMA member",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 1804,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Dhiren%20Plast%2C%2012-B%2C%20PHASE-3%2C%20NR.%20MUTHIYA%20RAILWAY%20CROSSINGGIDCNARODA%20ROAD%2C%20Ahmedabad%2C%20Gujarat"
-  },
-  {
-   "legId": "GS10",
    "id": "GS10-gayatri-plasticans",
    "name": "Gayatri Plasticans",
    "addr": "53, PARMESHWAR ESTATE, OPP. OMKAR TEXTILES, NARODA ROAD, MEMCO, Ahmedabad",
@@ -53709,37 +53581,6 @@
    "fit": "good",
    "why": "Plastics processor — opaque grades very likely, confirm on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Gayatri%20Plasticans%2C%2053%2C%20PARMESHWAR%20ESTATE%2C%20OPP.%20OMKAR%20TEXTILES%2C%20NARODA%20ROAD%2C%20MEMCO%2C%20Ahmedabad%2C%20Gujarat"
-  },
-  {
-   "legId": "GS10",
-   "id": "GS10-gayatri-poly-plast-pvt-ltd",
-   "name": "Gayatri Poly Plast Pvt.. Ltd..",
-   "addr": "C-1 /30/35 PH-IIIGIDCNARODA, Ahmedabad",
-   "makes": "",
-   "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Yogesh S. Thakar",
-   "tags": [
-    {
-     "t": "Plastics",
-     "c": ""
-    },
-    {
-     "t": "GSPMA member",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 1806,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Gayatri%20Poly%20Plast%20Pvt..%20Ltd..%2C%20C-1%20%2F30%2F35%20PH-IIIGIDCNARODA%2C%20Ahmedabad%2C%20Gujarat"
   },
   {
    "legId": "GS10",
@@ -60671,37 +60512,6 @@
    "fit": "good",
    "why": "Plastics processor — opaque grades very likely, confirm on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Ganesh%20Pet%2C%20PLOT%20NO.6%2C%20SWASTIK%20IND.%20ESTATE%2C%20SURVEY%20NO.242-244%2C%20PALKY%2C%20OPP.%20R%20WAY%20DENIM%20SPINING%20UNIT%2C%20BAVLA%20ROAD%2C%20CHANGODAR%2C%20SARAI%2C%20Ahmedabad%2C%20Gujarat"
-  },
-  {
-   "legId": "GS26",
-   "id": "GS26-n-n-plast",
-   "name": "N. N. Plast",
-   "addr": "32, SUN IND. PARK, KUBADTHAL, ODHAV-INDORE HIGHWAY, Ahmedabad",
-   "makes": "",
-   "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Nitin Patel",
-   "tags": [
-    {
-     "t": "Plastics",
-     "c": ""
-    },
-    {
-     "t": "GSPMA member",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 2036,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=N.%20N.%20Plast%2C%2032%2C%20SUN%20IND.%20PARK%2C%20KUBADTHAL%2C%20ODHAV-INDORE%20HIGHWAY%2C%20Ahmedabad%2C%20Gujarat"
   },
   {
    "legId": "GS26",
@@ -115751,6 +115561,176 @@
    "map": "https://www.google.com/maps/search/?api=1&query=N%20Plastic%2C%2051%2C%20Uttar%20Gujarat%20Vasahat%20Estate%2C%20opp.%20Forge%20%26%20Blower%2C%20D%20Colony%2C%20Naroda%20Road%2C%20Ahmedabad%20380025"
   },
   {
+   "legId": "A25",
+   "id": "A25-parthpack-industries",
+   "name": "Parthpack Industries",
+   "addr": "C-1/1110, Phase IV, near Gayatri Temple, Gayatri Mandir Road, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Makes LLDPE plastic bags. Since 2004.",
+   "src": "https://www.justdial.com/Ahmedabad/Parthpack-Industries-NR-Gayatri-Temple-Naroda-GIDC/079P68372_BZDET",
+   "tags": [
+    {
+     "t": "Packaging",
+     "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5015,
+   "fit": "good",
+   "why": "Checked 08/12/2026: Justdial and JIM Yellow Pages both give C-1/1110, Phase IV, as an LLDPE bag maker.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Parthpack%20Industries%2C%20C-1/1110%2C%20Phase%20IV%2C%20near%20Gayatri%20Temple%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A25",
+   "id": "A25-om-poly-plast",
+   "name": "Om Poly Plast",
+   "addr": "C-12, near Global Food Co., GIDC Naroda, Ahmedabad 382330",
+   "makes": "Makes plastic bags. Since 2013. Shares the premises with Sonal Industries Corporation.",
+   "src": "https://www.justdial.com/Ahmedabad/Om-Poly-Plast-Near-Global-Food-Co-Gidc-Naroda/079PXX79-XX79-131013141227-S1F4_BZDET",
+   "tags": [
+    {
+     "t": "Packaging",
+     "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plot",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5016,
+   "fit": "good",
+   "why": "Checked 08/12/2026: Justdial gives C-12, near Global Food Co., GIDC Naroda. One listing only: confirm the phase at the gate.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Om%20Poly%20Plast%2C%20C-12%2C%20near%20Global%20Food%20Co.%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A25",
+   "id": "A25-r-com-flexibac",
+   "name": "R Com Flexibac",
+   "addr": "Plot 619, Phase IV, Gayatri Mandir Road, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Plastics manufacturer; the name points to flexible (FIBC) bags. Since 2011.",
+   "src": "https://www.justdial.com/Ahmedabad/R-Com-Flexibac-Naroda-Gidc/079PXX79-XX79-111011160234-W3H6_BZDET",
+   "tags": [
+    {
+     "t": "Packaging",
+     "c": ""
+    },
+    {
+     "t": "Confirm products",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5017,
+   "fit": "good",
+   "why": "Checked 08/12/2026: Justdial gives Plot 619, Phase IV, Gayatri Mandir Road. Products are not listed: ask what it makes.",
+   "map": "https://www.google.com/maps/search/?api=1&query=R%20Com%20Flexibac%2C%20Plot%20619%2C%20Phase%20IV%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A25",
+   "id": "A25-motley-laminates-pvt-ltd",
+   "name": "Motley Laminates Pvt. Ltd.",
+   "addr": "Plot C-1/39/25, Phase 3, opp. Navnil Foundry, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Laminates and printed packaging pouches (toast and food pouches). Incorporated 2003.",
+   "src": "https://www.tofler.in/motley-laminates-private-limited/company/U36999GJ2003PTC042741",
+   "tags": [
+    {
+     "t": "Packaging",
+     "c": ""
+    },
+    {
+     "t": "Confirm products",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5018,
+   "fit": "good",
+   "why": "Checked 08/12/2026: company register (CIN U36999GJ2003PTC042741) gives C-1/39/25, Phase 3; TradeIndia lists its printed toast pouches.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Motley%20Laminates%20Pvt.%20Ltd.%2C%20Plot%20C-1/39/25%2C%20Phase%203%2C%20opp.%20Navnil%20Foundry%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A25",
+   "id": "A25-shreeji-industries-naroda",
+   "name": "Shreeji Industries (Naroda)",
+   "addr": "D-6/4-B, Diamond Park, opp. Gujarat Agro, GIDC Naroda, Ahmedabad 382330",
+   "makes": "Plastic products and injection-moulding job work. Since 2005.",
+   "src": "https://www.justdial.com/Ahmedabad/Shreeji-Industries-Opposte-Gujarat-Agro-Naroda-Gidc/079P116760_BZDET",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Confirm products",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5019,
+   "fit": "good",
+   "why": "Checked 08/12/2026: Justdial gives D-6/4-B, Diamond Park. Not the Kathwada Shreeji Industries (GS13): different address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shreeji%20Industries%20%28Naroda%29%2C%20D-6/4-B%2C%20Diamond%20Park%2C%20opp.%20Gujarat%20Agro%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A25",
+   "id": "A25-samay-pet-industries",
+   "name": "Samay Pet Industries",
+   "addr": "C-92, Maruti Industrial Estate, opp. Fire Station, Naroda Road, Ahmedabad 382330",
+   "makes": "Makes PET bottles.",
+   "src": "https://www.exportersindia.com/ahmedabad/pet-bottles.htm",
+   "tags": [
+    {
+     "t": "Plastics",
+     "c": ""
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5020,
+   "fit": "good",
+   "why": "Checked 08/12/2026: a PET bottle directory gives C-92 Maruti Industrial Estate, opp. Fire Station. Not Samay Plastic of Odhav (G4).",
+   "map": "https://www.google.com/maps/search/?api=1&query=Samay%20Pet%20Industries%2C%20C-92%2C%20Maruti%20Industrial%20Estate%2C%20opp.%20Fire%20Station%2C%20Naroda%20Road%2C%20Ahmedabad%20382330"
+  },
+  {
    "legId": "A19",
    "telLabel": "Call",
    "link": "https://www.skypolypack.com/",
@@ -119576,6 +119556,30 @@
   {
    "id": "A19-wissen-techus-private-limited",
    "reason": "Maths-model trader in Ambala, Haryana."
+  },
+  {
+   "id": "GS10-dhiren-plast",
+   "reason": "Duplicate of R6-dhiren-plastic-industries (same firm, same plot 12-B, Phase 3, GIDC Naroda)."
+  },
+  {
+   "id": "GS26-n-n-plast",
+   "reason": "Duplicate of K1-n-n-plast (same firm, Plot 32, Sun Industrial Park, Kubadthal)."
+  },
+  {
+   "id": "G7-nidhi-containers-pvt-ltd",
+   "reason": "Duplicate of A1-nidhi-container-pvt-ltd (same Naroda GIDC firm; A1 has the plot)."
+  },
+  {
+   "id": "G8-gopinath-packaging",
+   "reason": "Duplicate of GS10-gopinath-plastic-packaging (same Naroda GIDC firm; GS10 has the plot C-1/282, Phase 1)."
+  },
+  {
+   "id": "G18-pvc-colouring-compounding-processing",
+   "reason": "Duplicate of GS9-pvc-colouring-compounding-process (same firm; GS9 has plot 64, Phase 1)."
+  },
+  {
+   "id": "GS10-gayatri-poly-plast-pvt-ltd",
+   "reason": "Duplicate of G8-gayatri-polyplast-pvt-ltd (same Pvt. Ltd company; its second Phase III unit is noted there)."
   }
  ]
 }
