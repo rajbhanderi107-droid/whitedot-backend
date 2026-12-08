@@ -99,7 +99,10 @@ export async function applySeed(mode: "create" | "upsert") {
   let retired = 0;
   if (seed.retired?.length) {
     const r = await prisma.routeBookStop.updateMany({
-      where: { id: { in: seed.retired.map((x) => x.id) }, deletedAt: null, userAdded: false },
+      // A company someone has worked (a mark of any kind, or a visit in the day
+      // log) is never retired by a seed: the register can be pruned without
+      // taking a lead, a customer or a note off the road.
+      where: { id: { in: seed.retired.map((x) => x.id) }, deletedAt: null, userAdded: false, mark: { is: null }, events: { none: {} } },
       data: { deletedAt: new Date() },
     });
     retired = r.count;
@@ -132,7 +135,7 @@ function mapUrl(name: string, addr?: string | null): string {
 const STOP_SELECT = {
   id: true, legId: true, name: true, addr: true, makes: true, src: true, tags: true, precise: true,
   map: true, tel: true, telLabel: true, link: true, linkLabel: true, fit: true, why: true,
-  sortOrder: true, userAdded: true, addedById: true,
+  sortOrder: true, userAdded: true, addedById: true, createdAt: true,
   addedBy: { select: { name: true } },
 } satisfies Prisma.RouteBookStopSelect;
 
