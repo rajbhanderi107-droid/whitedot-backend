@@ -2741,6 +2741,14 @@
    "belt": "GIDC Naroda Phases 2-4, Diamond Park, Naroda Road (D Colony, Maruti Estate) · 08/12/2026 · bottles, jerry cans, bags, pouches, moulding",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Leo%20Plast%2C%20C-20%2C%20Phase%202%2C%20opp.%20V%20Trans%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330&destination=Samay%20Pet%20Industries%2C%20C-92%2C%20Maruti%20Industrial%20Estate%2C%20opp.%20Fire%20Station%2C%20Naroda%20Road%2C%20Ahmedabad%20382330&waypoints=N%20Plastic%2C%2051%2C%20Uttar%20Gujarat%20Vasahat%20Estate%2C%20opp.%20Forge%20%26%20Blower%2C%20D%20Colony%2C%20Naroda%20Road%2C%20Ahmedabad%20380025|Parthpack%20Industries%2C%20C-1%2F1110%2C%20Phase%20IV%2C%20near%20Gayatri%20Temple%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|Om%20Poly%20Plast%2C%20C-12%2C%20near%20Global%20Food%20Co.%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|R%20Com%20Flexibac%2C%20Plot%20619%2C%20Phase%20IV%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|Motley%20Laminates%20Pvt.%20Ltd.%2C%20Plot%20C-1%2F39%2F25%2C%20Phase%203%2C%20opp.%20Navnil%20Foundry%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330|Shreeji%20Industries%20%28Naroda%29%2C%20D-6%2F4-B%2C%20Diamond%20Park%2C%20opp.%20Gujarat%20Agro%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330",
    "sortOrder": 176
+  },
+  {
+   "id": "A26",
+   "familyId": "A",
+   "name": "Sanand / Bol: 2 new checked bag and sack makers (Vasna-Iyava)",
+   "belt": "Sanand-Viramgam Highway, Vasna-Iyava estates · 10/12/2026 · woven sacks, liners, pouches and bags",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Priyanka%20Carbon%20%26%20Chemicals%20Industries%20Pvt.%20Ltd.%2C%20193%2C%20Vasna-Iyava%20village%2C%20Sanand-Viramgam%20Highway%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110&destination=Prabhu%20Krupa%20Packaging%2C%20Plot%206%2FB%2C%20Ajanta%20Industrial%20Estate%2C%20Vasna%20%28Iyava%29%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382170",
+   "sortOrder": 177
   }
  ],
  "stops": [
@@ -4501,41 +4509,6 @@
    "fit": "prime",
    "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
    "sortOrder": 159
-  },
-  {
-   "id": "T1-dhaval-packaging-ltd",
-   "legId": "T1",
-   "name": "Dhaval Packaging Ltd.",
-   "addr": "Plot E-411, GIDC Sanand-2, Sanand, Ahmedabad 380024",
-   "makes": "Around 39 SKUs of IML containers plus custom end caps. Three plants across 60,000+ sq ft, serving sweets, dairy, dry fruits, bakery, confectionery, frozen and ready-to-eat.",
-   "src": "Verified: dhavalpackaging.com + BSE SME listing filings",
-   "tags": [
-    {
-     "t": "Mid-large",
-     "c": "big"
-    },
-    {
-     "t": "Thin Wall",
-     "c": ""
-    },
-    {
-     "t": "IML",
-     "c": ""
-    },
-    {
-     "t": "3 plants",
-     "c": ""
-    }
-   ],
-   "precise": true,
-   "map": "https://www.google.com/maps/search/?api=1&query=Plot%20E-411%2C%20GIDC%20Sanand%202%2C%20Sanand%2C%20Ahmedabad%20380024",
-   "tel": "",
-   "telLabel": "",
-   "link": "",
-   "linkLabel": "",
-   "fit": "prime",
-   "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
-   "sortOrder": 160
   },
   {
    "id": "T1-uma-krupa-plast",
@@ -20590,36 +20563,32 @@
    "legId": "IM3",
    "id": "IM3-devanshi-industries",
    "name": "Devanshi Industries",
-   "addr": "Ahmedabad 382110, Gujarat",
+   "addr": "Plot 8, GIDC, Viramgam Highway, behind Pratham Hyundai showroom, Sanand, Ahmedabad 382110",
    "makes": "IndiaMART catalogue lists: Jumbo Bags; BOPP Bags; Misprinted Sugar Bag.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Mehul Thakkar (Owner)",
+   "src": "https://www.justdial.com/Ahmedabad/Devanshi-Industries-Behind-Pratham-Hyundai-Car-Showroom-Sanand-Ho/079PXX79-XX79-171012173005-F6Q7_BZDET",
    "tags": [
     {
      "t": "Woven bags & sacks",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/devanshi-industries-ahmedabad/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2304,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Devanshi%20Industries%2C%20Ahmedabad%20382110%2C%20Gujarat"
+   "why": "Checked 10/12/2026: Justdial gives Plot 8, GIDC, Viramgam Highway, Sanand, as an HDPE, BOPP and PP bag maker; IndiaMART lists jumbo and BOPP bags.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Devanshi%20Industries%2C%20Plot%208%2C%20GIDC%2C%20Viramgam%20Highway%2C%20behind%20Pratham%20Hyundai%20showroom%2C%20Sanand%2C%20Ahmedabad%20382110"
   },
   {
    "legId": "IM3",
    "id": "IM3-western-plastech-private-limited",
    "name": "Western Plastech Private Limited",
-   "addr": "Ahmedabad 382110, Gujarat",
+   "addr": "7, Adesh Complex, near Hotel Bhagyoday, Viramgam Highway, Vasna-Iyava, Ta. Sanand, Ahmedabad 382110",
    "makes": "IndiaMART catalogue lists: American hdpe Jar; Hdpe Rib Jars; 200 Gm Hdpe Protein Powder Jar; IML Sweet Box.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: PATEL HARESHKUMAR (Director)",
+   "src": "https://paperli.ai/company/western-plastech-private-limited-U25209GJ2019PTC105831",
    "tags": [
     {
      "t": "Jars",
@@ -20630,46 +20599,42 @@
      "c": "big"
     },
     {
-     "t": "Plot needed",
-     "c": ""
+     "t": "Confirm plant",
+     "c": "warn"
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/westernplastech-gujarat/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2305,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Western%20Plastech%20Private%20Limited%2C%20Ahmedabad%20382110%2C%20Gujarat"
+   "why": "Checked 10/12/2026: company register (CIN U25209GJ2019PTC105831) gives this registered office on the Viramgam Highway, Vasna-Iyava. The jar plant may be nearby: ask at the office.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Western%20Plastech%20Private%20Limited%2C%207%2C%20Adesh%20Complex%2C%20near%20Hotel%20Bhagyoday%2C%20Viramgam%20Highway%2C%20Vasna-Iyava%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110"
   },
   {
    "legId": "IM3",
    "id": "IM3-suvjay-industries-india-llp",
    "name": "Suvjay Industries India LLP",
-   "addr": "Ahmedabad 382110, Gujarat",
+   "addr": "Plot 101-104, Sanand-II Industrial Estate (GIDC), Vill. Bol, Ta. Sanand, Ahmedabad 382110",
    "makes": "IndiaMART catalogue lists: 750 ML Plastic Thin Wall Container; Airtight Plastic Food Container, 1000 mL; 500 ML Plastic Thin Wall Container.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
+   "src": "https://trustseal.indiamart.com/members/suvjay-industries-india-llp",
    "tags": [
     {
      "t": "Thin wall",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/suvjay-industries-india/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2306,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Suvjay%20Industries%20India%20LLP%2C%20Ahmedabad%20382110%2C%20Gujarat"
+   "why": "Checked 10/12/2026: IndiaMART TrustSEAL (verified) gives Plot 101-104, Sanand-II GIDC, Bol. IndiaMART lists 750 ml thin-wall containers; it also makes aluminium-foil and paper packaging.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Suvjay%20Industries%20India%20LLP%2C%20Plot%20101-104%2C%20Sanand-II%20Industrial%20Estate%20%28GIDC%29%2C%20Vill.%20Bol%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110"
   },
   {
    "legId": "IM3",
@@ -58340,41 +58305,6 @@
   },
   {
    "legId": "IM54",
-   "id": "IM54-dhaval-packaging-limited",
-   "name": "Dhaval Packaging Limited",
-   "addr": "Sanand 382170, Gujarat",
-   "makes": "IndiaMART catalogue lists: Plastic Lassi Glass; Plastic Round Containers; Iml Round Lock Type Container; IML Plastic Sweet Box 500. IndiaMART catalogue lists: Plastic Lassi Glass.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Jigar (Director)",
-   "tags": [
-    {
-     "t": "Ice-cream & curd tubs",
-     "c": "big"
-    },
-    {
-     "t": "Thin wall",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    },
-    {
-     "t": "Disposable cups & glasses",
-     "c": "big"
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/dhavalpackaging-ahmedabad/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3639,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Dhaval%20Packaging%20Limited%2C%20Sanand%20382170%2C%20Gujarat"
-  },
-  {
-   "legId": "IM54",
    "id": "IM54-i-m-b-b",
    "name": "I M B B",
    "addr": "Sanand 382170, Gujarat",
@@ -67799,6 +67729,64 @@
    "fit": "good",
    "why": "Checked 08/12/2026: Justdial gives Plot 619, Phase IV, Gayatri Mandir Road. Products are not listed: ask what it makes.",
    "map": "https://www.google.com/maps/search/?api=1&query=R%20Com%20Flexibac%2C%20Plot%20619%2C%20Phase%20IV%2C%20Gayatri%20Mandir%20Road%2C%20GIDC%20Naroda%2C%20Ahmedabad%20382330"
+  },
+  {
+   "legId": "A26",
+   "id": "A26-priyanka-carbon-chemicals-industries-pvt-ltd",
+   "name": "Priyanka Carbon & Chemicals Industries Pvt. Ltd.",
+   "addr": "193, Vasna-Iyava village, Sanand-Viramgam Highway, Ta. Sanand, Ahmedabad 382110",
+   "makes": "Makes PP woven sacks and HDPE sacks, PP/HDPE woven fabric, tarpaulins, FIBC bags and plastic liner bags; tape, weaving, lamination and sack making in-house.",
+   "src": "https://www.gujaratdirectory.com/district/ahmedabad/woven-bags.html",
+   "tags": [
+    {
+     "t": "Packaging",
+     "c": ""
+    },
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5018,
+   "fit": "good",
+   "why": "Checked 10/12/2026: Gujarat Directory and Dial4Trade both give 193 Vasna-Iyava, Sanand-Viramgam road, with an integrated woven-sack line.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Priyanka%20Carbon%20%26%20Chemicals%20Industries%20Pvt.%20Ltd.%2C%20193%2C%20Vasna-Iyava%20village%2C%20Sanand-Viramgam%20Highway%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A26",
+   "id": "A26-prabhu-krupa-packaging",
+   "name": "Prabhu Krupa Packaging",
+   "addr": "Plot 6/B, Ajanta Industrial Estate, Vasna (Iyava), Ta. Sanand, Ahmedabad 382170",
+   "makes": "Plastic packaging material and packaging pouches; a related firm (Modi Gunny & Polypack LLP) lists PP and BOPP bags and laminated pouches.",
+   "src": "https://www.agroinfomart.com/PRABHU-KRUPA-PACKAGING",
+   "tags": [
+    {
+     "t": "Packaging",
+     "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm products",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5019,
+   "fit": "good",
+   "why": "Checked 10/12/2026: Agroinfomart gives Plot 6/B, Ajanta Industrial Estate, Vasna-Iyava. Product mix not confirmed: ask whether it extrudes bags itself.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Prabhu%20Krupa%20Packaging%2C%20Plot%206/B%2C%20Ajanta%20Industrial%20Estate%2C%20Vasna%20%28Iyava%29%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382170"
   },
   {
    "legId": "A19",
@@ -78067,6 +78055,14 @@
   {
    "id": "IC14-babadev-enterprise",
    "reason": "Pruned 08/12/2026 at the owner's request: Transparent products only. Kept automatically if anyone has marked or visited it."
+  },
+  {
+   "id": "T1-dhaval-packaging-ltd",
+   "reason": "Duplicate of GV1-dhaval-packaging-pvt-ltd (same firm, Plot E-411, GIDC Sanand-II)."
+  },
+  {
+   "id": "IM54-dhaval-packaging-limited",
+   "reason": "Duplicate of GV1-dhaval-packaging-pvt-ltd (same firm; GV1 has the plot E-411, GIDC Sanand-II)."
   }
  ]
 }
