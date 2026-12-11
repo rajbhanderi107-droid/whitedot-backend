@@ -2759,6 +2759,14 @@
    "sortOrder": 178
   },
   {
+   "id": "A28",
+   "familyId": "A",
+   "name": "Sanand: 5 checked makers from the deeper Sanand search",
+   "belt": "Sanand-II GIDC, Vasna-Iyava and Chharodi · 11/12/2026 · bottles, jars, caps, crates and bags",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Takemoto%20Yohki%20India%20Pvt%20Ltd%2C%20Plot%20PE-99%2C%20100%2C%20105%20%26%20106%2C%20Sanand-II%20Industrial%20Estate%2C%20GIDC%2C%20Sanand%2C%20Ahmedabad%20382110&destination=Elmer%20Products%20Pvt%20Ltd%2C%20Plot%20PE-97%2C%20Sanand-II%20GIDC%2C%20Sanand%2C%20Ahmedabad%20382110&waypoints=Supreme%20Plastosteel%2C%20Plot%2049%2C%20Uma%20Industrial%20Estate%2C%20Vasna-Iyava%2C%20Sanand%2C%20Ahmedabad%20382110",
+   "sortOrder": 183
+  },
+  {
    "id": "S28",
    "familyId": "S",
    "name": "Junagadh GIDC-2 & Sabalpur: new plastics makers from Google Maps",
@@ -67920,6 +67928,141 @@
    "fit": "good",
    "why": "Checked 11/12/2026: its website confirms the woven-sack and bag range (head office: Goblej, Bareja). The Sanand plot is from Google Maps; Shri Ghantakarna Enterprises (GS17) is listed at the same plot, so ask if they are one unit.",
    "map": "https://www.google.com/maps/search/?api=1&query=Reform%20Packaging%2C%20Plot%2012-13%2C%20Sanand%20Land%20%26%20Develop%20Estate%2C%20behind%20poultry%20farm%2C%20Sarkhej-Sanand%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A28",
+   "id": "A28-takemoto-yohki-india-pvt-ltd",
+   "name": "Takemoto Yohki India Pvt Ltd",
+   "addr": "Plot PE-99, 100, 105 & 106, Sanand-II Industrial Estate, GIDC, Sanand, Ahmedabad 382110",
+   "makes": "Plans and makes plastic and glass cosmetic packaging: bottles, jars and caps (Indian arm of Takemoto Yohki, Japan).",
+   "src": "https://www.takemotoindia.com/en/company/info",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "07961913200",
+   "telLabel": "Call 079 6191 3200",
+   "link": "https://www.takemotoindia.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5104,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own company page gives the Sanand factory at PE-99/100/105/106, Sanand-II GIDC, and its plastic packaging range; IndiaMART lists it as a Sanand manufacturer.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Takemoto%20Yohki%20India%20Pvt%20Ltd%2C%20Plot%20PE-99%2C%20100%2C%20105%20%26%20106%2C%20Sanand-II%20Industrial%20Estate%2C%20GIDC%2C%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A28",
+   "id": "A28-supreme-plastosteel",
+   "name": "Supreme Plastosteel",
+   "addr": "Plot 49, Uma Industrial Estate, Vasna-Iyava, Sanand, Ahmedabad 382110",
+   "makes": "IndiaMART catalogue lists: plastic crates (30 items), plastic dustbins, plastic bins, trays and vegetable crates. Also lists reprocessed granules.",
+   "src": "https://www.indiamart.com/supreme-plastosteel/profile.html",
+   "tags": [
+    {
+     "t": "Mid-large",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/supreme-plastosteel/",
+   "linkLabel": "IndiaMART",
+   "precise": true,
+   "sortOrder": 5105,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART calls it a manufacturer and trader of crates, dustbins and bins (partner Rahul Garg, since 2015); TradeIndia gives Plot 49, Uma Industrial Estate, Vasna. An older Chharodi listing on Justdial shows as closed, so confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Supreme%20Plastosteel%2C%20Plot%2049%2C%20Uma%20Industrial%20Estate%2C%20Vasna-Iyava%2C%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A28",
+   "id": "A28-elmer-products-pvt-ltd",
+   "name": "Elmer Products Pvt Ltd",
+   "addr": "Plot PE-97, Sanand-II GIDC, Sanand, Ahmedabad 382110 (office: Plot 2803, Phase 4, GIDC Vatva)",
+   "makes": "Makes caps and shoulders for laminated tubes (lamitubes), standard and custom, in a range of colours and finishes.",
+   "src": "https://capsandshoulders.in/",
+   "tags": [
+    {
+     "t": "Caps & closures",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "9825030530",
+   "telLabel": "Call 98250 30530",
+   "link": "https://capsandshoulders.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5106,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its website confirms the lamitube cap and shoulder range and gives the Vatva address; its GST record (24AAACE4189M2ZC) gives PE-97, Sanand-II GIDC. Ask which unit does the moulding.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Elmer%20Products%20Pvt%20Ltd%2C%20Plot%20PE-97%2C%20Sanand-II%20GIDC%2C%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A28",
+   "id": "A28-secure-industries-pvt-ltd-secure-closures",
+   "name": "Secure Industries Pvt Ltd (Secure Closures)",
+   "addr": "Sanand 382110, Gujarat (Google Maps shows Chharodi, Sanand GIDC)",
+   "makes": "Makes plastic caps and closures for water, soft drinks, juice, food and non-food bottles.",
+   "src": "IndiaMART seller profile, business type stated as manufacturer, GST 24AABCP7593D2ZD, HSN 39235010 caps and closures for bottles; website secureclosures.com",
+   "tags": [
+    {
+     "t": "Caps & closures",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.secureclosures.com/",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5107,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its website and IndiaMART profile confirm caps and closures made in Sanand; its LinkedIn names Coca-Cola, Parle and Bisleri as buyers. Get the plot number on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Secure%20Industries%20Pvt%20Ltd%2C%20Sanand%20382110%2C%20Gujarat"
+  },
+  {
+   "legId": "A28",
+   "id": "A28-d-k-plastics",
+   "name": "D.K. Plastics",
+   "addr": "Sanand 382110, Gujarat",
+   "makes": "IndiaMART catalogue lists: plastic bags, plain plastic rolls, and packaging films and foils.",
+   "src": "IndiaMART seller profile, business type stated as manufacturer, since 1999, 11 to 25 staff, GST 24AAUPP1303R1Z7",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://m.indiamart.com/company/3891526/",
+   "linkLabel": "IndiaMART",
+   "precise": false,
+   "sortOrder": 5108,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists it as a Sanand bag and roll manufacturer. Justdial also has a D K Plastics in Odhav Gam making LLDPE bags, so ask whether that is the same firm and get the Sanand plot.",
+   "map": "https://www.google.com/maps/search/?api=1&query=D.K.%20Plastics%2C%20Sanand%20382110%2C%20Gujarat"
   },
   {
    "legId": "A19",
