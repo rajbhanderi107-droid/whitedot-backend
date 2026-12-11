@@ -16285,7 +16285,7 @@
    "legId": "GV1",
    "id": "GV1-hi-fi-plastic-toys-industry",
    "name": "Hi-Fi Plastic Toys Industry",
-   "addr": "Odhav Gam, Ahmedabad",
+   "addr": "Ganesha industrial park, Plot No 14, Indore - Ahmedabad Hwy, Kuha, Gujarat 382433",
    "makes": "Plastic toys. IndiaMART catalogue lists: Ball Elephant Toy; Plastic Elephant Toy; Bubble Stick Toys.",
    "src": "Directory manufacturer listing — product and plant address read from the source, September 2026 · product from the company's own IndiaMART catalogue (https://www.indiamart.com/hifi-plastic-toys-industry/)",
    "tags": [
@@ -16294,15 +16294,15 @@
      "c": "big"
     }
    ],
-   "tel": "",
+   "tel": "+91 86106 78712",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/hifi-plastic-toys-industry/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2143,
    "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Hi-Fi%20Plastic%20Toys%20Industry%2C%20Odhav%20Gam%2C%20Ahmedabad"
+   "why": "Address checked 11/12/2026 on Google Maps (same seller listing). Plastics processor — opaque grades very likely, confirm on the call",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hi-Fi%20Plastic%20Toys%20Industry%2C%20Ganesha%20industrial%20park%2C%20Plot%20No%2014%2C%20Indore%20-%20Ahmedabad%20Hwy%2C%20Kuha%2C%20Gujarat%20382433"
   },
   {
    "legId": "GV1",
@@ -29230,28 +29230,24 @@
    "legId": "IM12",
    "id": "IM12-accura-enterprise",
    "name": "Accura Enterprise",
-   "addr": "Rajkot 360003, Gujarat",
+   "addr": "Dipak steel street, Gopal Hotel Rd, Vavdi, Rajkot, Gujarat 360004",
    "makes": "IndiaMART catalogue lists: Jcb Plastic Toy; Rainbow Spinning Stacking Tower Toy for Kids; Plastic Mahindra Thar Car Toy.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Mayank Rasikbhai Ramani (CEO)",
    "tags": [
     {
      "t": "Toys",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/accuraenterpriserajkot/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2602,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Accura%20Enterprise%2C%20Rajkot%20360003%2C%20Gujarat"
+   "why": "Address checked 11/12/2026 on Google Maps (same seller listing). Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
+   "map": "https://www.google.com/maps/search/?api=1&query=Accura%20Enterprise%2C%20Dipak%20steel%20street%2C%20Gopal%20Hotel%20Rd%2C%20Vavdi%2C%20Rajkot%2C%20Gujarat%20360004"
   },
   {
    "legId": "IM12",
@@ -40132,7 +40128,7 @@
    "legId": "IM22",
    "id": "IM22-shankar-non-woven-fab",
    "name": "Shankar Non Woven Fab",
-   "addr": "Surat 395003, Gujarat",
+   "addr": "111, Trupti Industries, Ved Rd, Industrial Area, Katargam, Surat, Gujarat 395004",
    "makes": "IndiaMART catalogue lists: Non Woven Box Type Bag; Grocery Bags Plain Non Woven W Cut Bag; Pink Printed 17x14 Inch Non Woven Loop Handle Bag / Tote Bag; D Cut Shopping Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: &ldquo;Mr. Parth Hiralal Shankar&rdquo; (Owner)",
    "tags": [
@@ -40147,21 +40143,17 @@
     {
      "t": "Thin wall",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
-   "tel": "",
+   "tel": "+91 75750 54668",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/shankar-nonwoven-fab/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2985,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Shankar%20Non%20Woven%20Fab%2C%20Surat%20395003%2C%20Gujarat"
+   "why": "Address checked 11/12/2026 on Google Maps (same seller listing). Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shankar%20Non%20Woven%20Fab%2C%20111%2C%20Trupti%20Industries%2C%20Ved%20Rd%2C%20Industrial%20Area%2C%20Katargam%2C%20Surat%2C%20Gujarat%20395004"
   },
   {
    "legId": "IM22",
