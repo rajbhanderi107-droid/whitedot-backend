@@ -2767,6 +2767,14 @@
    "sortOrder": 183
   },
   {
+   "id": "A29",
+   "familyId": "A",
+   "name": "Gujarat: 38 checked makers from the 11/12 prospects sheet",
+   "belt": "Ahmedabad, Changodar, Rajkot, Morbi, Surat, Vadodara, Ankleshwar and more · 11/12/2026 · bottles, jars, tubs, cups, toys, woven, non-woven and carry bags",
+   "nav": "",
+   "sortOrder": 184
+  },
+  {
    "id": "S28",
    "familyId": "S",
    "name": "Junagadh GIDC-2 & Sabalpur: new plastics makers from Google Maps",
@@ -70122,6 +70130,932 @@
    "fit": "good",
    "why": "Checked 27/09/2026: Blow-moulding unit at Changodar (est. 2022).",
    "map": "https://www.google.com/maps/search/?api=1&query=Kiyaan%20Plastic%20Industries%2C%20Shed%2047%2C%20Sunshine%20Industrial%20Park%2C%20Sarkhej-Bavla%20Road%2C%20Changodar%2C%20Ahmedabad%20382210"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-maa-plastic-rajkot",
+   "name": "Maa Plastic Rajkot",
+   "addr": "Bal Buddhi Ind. Area 20, 66 Feet Main Road, behind Somnath Industrial Area, Kotharia, Rajkot 360022",
+   "makes": "Makes plastic packaging bags, plain and printed.",
+   "src": "https://maa-plastic-247084.grexa.site/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://maa-plastic-247084.grexa.site/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5111,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Maa%20Plastic%20Rajkot%2C%20Bal%20Buddhi%20Ind.%20Area%2020%2C%2066%20Feet%20Main%20Road%2C%20behind%20Somnath%20Industrial%20Area%2C%20Kotharia%2C%20Rajkot%20360022"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-rajshree-plastic",
+   "name": "RajShree Plastic",
+   "addr": "9/472 Kot Sheri, Wadifaliya, Bhagal, Surat 395003",
+   "makes": "Makes plastic carry bags, courier bags, packaging bags, non-woven bags.",
+   "src": "http://www.rajshreeplastic.com/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "9638111144",
+   "telLabel": "Call 96381 11144",
+   "link": "http://www.rajshreeplastic.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5112,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=RajShree%20Plastic%2C%209/472%20Kot%20Sheri%2C%20Wadifaliya%2C%20Bhagal%2C%20Surat%20395003"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-shree-kanhaiya-industries",
+   "name": "Shree Kanhaiya Industries",
+   "addr": "Factory: Plot 59-63, Satarwadi, near Sosyo Circle, U.M. Road, Surat 395017",
+   "makes": "Makes LD, PP and BOPP bags, printed bags, HM rolls.",
+   "src": "https://shreekanhaiyaindustries.com/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "7046655366",
+   "telLabel": "Call 70466 55366",
+   "link": "https://shreekanhaiyaindustries.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5113,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Kanhaiya%20Industries%2C%20Factory%3A%20Plot%2059-63%2C%20Satarwadi%2C%20near%20Sosyo%20Circle%2C%20U.M.%20Road%2C%20Surat%20395017"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-matangi-packaging-pvt-ltd",
+   "name": "Matangi Packaging Pvt. Ltd.",
+   "addr": "2, Shree Shakti Estate, b/h BSNL Compound, near Ramol Police Chowki, Phase 4, GIDC Vatva, Ahmedabad 382445",
+   "makes": "Makes HDPE/PP woven and BOPP bags, LDPE bags, garbage bags, HM bags, non-woven bags.",
+   "src": "https://www.matangipackaging.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "9825015471",
+   "telLabel": "Call 98250 15471",
+   "link": "https://www.matangipackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5114,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Matangi%20Packaging%20Pvt.%20Ltd.%2C%202%2C%20Shree%20Shakti%20Estate%2C%20b/h%20BSNL%20Compound%2C%20near%20Ramol%20Police%20Chowki%2C%20Phase%204%2C%20GIDC%20Vatva%2C%20Ahmedabad%20382445"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-niyur-plastic-industries",
+   "name": "Niyur Plastic Industries",
+   "addr": "Kalhar, Shilaj Road, Daskroi, Ahmedabad 382721",
+   "makes": "Makes LD/HM carry bags, printed carry bags, milky-white HM/HDPE packaging.",
+   "src": "http://niyurplasticsindustries.weebly.com/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "7378100147",
+   "telLabel": "Call 73781 00147",
+   "link": "http://niyurplasticsindustries.weebly.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5115,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Niyur%20Plastic%20Industries%2C%20Kalhar%2C%20Shilaj%20Road%2C%20Daskroi%2C%20Ahmedabad%20382721"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-actionware-india-pvt-ltd",
+   "name": "Actionware India Pvt. Ltd.",
+   "addr": "Office: 711-713 RK Prime, near Nana Mauva Circle, Rajkot 360002",
+   "makes": "Makes plastic tubs, water buckets, ghamelas, milk cans, dustbins and kitchenware.",
+   "src": "http://actionwareindia.com/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "7949355665",
+   "telLabel": "Call 79493 55665",
+   "link": "http://actionwareindia.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5116,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Actionware%20India%20Pvt.%20Ltd.%2C%20Office%3A%20711-713%20RK%20Prime%2C%20near%20Nana%20Mauva%20Circle%2C%20Rajkot%20360002"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-moti-multi-plast",
+   "name": "Moti Multi Plast",
+   "addr": "Works: Survey 21318/1, Gala 3-6, Satgurus Industrial Estate, Dadra, Silvassa 396193",
+   "makes": "Makes injection-moulded PP and PET saree boxes, mithai/sweet containers, food-grade plastic containers.",
+   "src": "http://www.motimultiplast.com/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "tel": "9825145424",
+   "telLabel": "Call 98251 45424",
+   "link": "http://www.motimultiplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5117,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Moti%20Multi%20Plast%2C%20Works%3A%20Survey%2021318/1%2C%20Gala%203-6%2C%20Satgurus%20Industrial%20Estate%2C%20Dadra%2C%20Silvassa%20396193"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-dm-enterprise-twinstar-kitchenware",
+   "name": "DM Enterprise (Twinstar Kitchenware)",
+   "addr": "Plot 5, R.S. 362-364, b/h Varun Casting, Mahadev Industrial Area, Padavala-Pardi Road, Padavala, Ta. Kotda Sangani, Rajkot 360024",
+   "makes": "Makes plastic glasses, lunch boxes, storage containers, jugs, spice boxes.",
+   "src": "https://www.twinstarkitchenware.com/",
+   "tags": [
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    }
+   ],
+   "tel": "8045909976",
+   "telLabel": "Call 80459 09976",
+   "link": "https://www.twinstarkitchenware.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5118,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=DM%20Enterprise%20%28Twinstar%20Kitchenware%29%2C%20Plot%205%2C%20R.S.%20362-364%2C%20b/h%20Varun%20Casting%2C%20Mahadev%20Industrial%20Area%2C%20Padavala-Pardi%20Road%2C%20Padavala%2C%20Ta.%20Kotda%20Sangani%2C%20Rajkot%20360024"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-krishna-plastech-kulex",
+   "name": "Krishna Plastech (Kulex)",
+   "addr": "Plot 11, Tribhovan Estate, opp. Maruti Weigh Bridge, Kathwada GIDC Road No. 8, Kathwada, Ahmedabad 382430",
+   "makes": "Makes plastic water jugs, water campers, 18-20 L water jars, insulated jugs.",
+   "src": "http://kulex.in/",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "7949221681",
+   "telLabel": "Call 79492 21681",
+   "link": "http://kulex.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5119,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Plastech%20%28Kulex%29%2C%20Plot%2011%2C%20Tribhovan%20Estate%2C%20opp.%20Maruti%20Weigh%20Bridge%2C%20Kathwada%20GIDC%20Road%20No.%208%2C%20Kathwada%2C%20Ahmedabad%20382430"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-elham-multiplast-llp",
+   "name": "Elham MultiPlast LLP",
+   "addr": "1429-1430, near Fortune Petrol Pump, opp. Khijadiya Talav, Ilol-Himatnagar Road, Ilol, Himatnagar 383220 (2nd unit: Shed 10, Udhyog Nagar, Navagam, Kamrej, Surat)",
+   "makes": "Makes HDPE and PET bottles and jars for detergent, agro-chemical, edible oil, lubricants.",
+   "src": "http://www.elhammultiplast.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "9724655346",
+   "telLabel": "Call 97246 55346",
+   "link": "http://www.elhammultiplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5120,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Elham%20MultiPlast%20LLP%2C%201429-1430%2C%20near%20Fortune%20Petrol%20Pump%2C%20opp.%20Khijadiya%20Talav%2C%20Ilol-Himatnagar%20Road%2C%20Ilol%2C%20Himatnagar%20383220%20%282nd%20unit%3A%20Shed%2010%2C%20Udhyog%20Nagar%2C%20Navagam%2C%20Kamrej%2C%20Surat%29"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-mahi-containers",
+   "name": "Mahi Containers",
+   "addr": "40, Patel Commercial Hub, Dabhoi Road, Palaswada, Vadodara 391760",
+   "makes": "Makes HDPE/HM drums (35-50 L), 5 L jerry cans, HDPE bottles.",
+   "src": "https://www.mahicontainers.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "9714519616",
+   "telLabel": "Call 97145 19616",
+   "link": "https://www.mahicontainers.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5121,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mahi%20Containers%2C%2040%2C%20Patel%20Commercial%20Hub%2C%20Dabhoi%20Road%2C%20Palaswada%2C%20Vadodara%20391760"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-parshvanath-plastic-pvt-ltd",
+   "name": "Parshvanath Plastic Pvt. Ltd.",
+   "addr": "Factory: Survey 214, Plot 7, near Perfect Weigh Bridge, Veraval (Shapar), Rajkot 360024",
+   "makes": "Makes LDPE/HDPE/LLDPE bags, liner bags, shopping bags; also stretch and shrink film.",
+   "src": "https://www.parshvanathplastic.com/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "HM / HDPE bags",
+     "c": "big"
+    }
+   ],
+   "tel": "8849910197",
+   "telLabel": "Call 88499 10197",
+   "link": "https://www.parshvanathplastic.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5122,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Parshvanath%20Plastic%20Pvt.%20Ltd.%2C%20Factory%3A%20Survey%20214%2C%20Plot%207%2C%20near%20Perfect%20Weigh%20Bridge%2C%20Veraval%20%28Shapar%29%2C%20Rajkot%20360024"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-truder-packaging-industries",
+   "name": "Truder Packaging Industries",
+   "addr": "882/5, Makarpura GIDC, Vadodara 390010",
+   "makes": "Makes poly bags, garbage bags, printed liners, biomedical waste bags.",
+   "src": "http://www.truderpackaging.com/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "9408342280",
+   "telLabel": "Call 94083 42280",
+   "link": "http://www.truderpackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5123,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site; in-house manufacturing confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Truder%20Packaging%20Industries%2C%20882/5%2C%20Makarpura%20GIDC%2C%20Vadodara%20390010"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-modi-propac-pvt-ltd",
+   "name": "Modi Propac Pvt. Ltd.",
+   "addr": "Unit 1: Plot 256, Aslali, Ahmedabad 382427 (Unit 2: Survey 2827-2828, Rajpur 382715)",
+   "makes": "Makes PP woven fabric and bags, FIBC jumbo bags, ground-cover fabric.",
+   "src": "http://www.modipropac.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "7395008080",
+   "telLabel": "Call 73950 08080",
+   "link": "http://www.modipropac.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5124,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Modi%20Propac%20Pvt.%20Ltd.%2C%20Unit%201%3A%20Plot%20256%2C%20Aslali%2C%20Ahmedabad%20382427%20%28Unit%202%3A%20Survey%202827-2828%2C%20Rajpur%20382715%29"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-asia-bulk-sacks-pvt-ltd",
+   "name": "Asia Bulk Sacks Pvt. Ltd.",
+   "addr": "Works: 214, Irana Road, Kadi-Chhatral Highway, Budasan, Mehsana 382715",
+   "makes": "Makes FIBC jumbo / bulk bags.",
+   "src": "http://www.asiabulksacks.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "2764277810",
+   "telLabel": "Call 27642 77810",
+   "link": "http://www.asiabulksacks.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5125,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Asia%20Bulk%20Sacks%20Pvt.%20Ltd.%2C%20Works%3A%20214%2C%20Irana%20Road%2C%20Kadi-Chhatral%20Highway%2C%20Budasan%2C%20Mehsana%20382715"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-balaji-packaging-solution",
+   "name": "Balaji Packaging Solution",
+   "addr": "R.S. 89, Plot E-10/B, Almighty Gate, Road B, Lodhika GIDC, Rajkot 360021",
+   "makes": "Makes non-woven bags (D-cut, W-cut, loop, box bags), printed non-woven rolls.",
+   "src": "https://bagshopee.com/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "9725388881",
+   "telLabel": "Call 97253 88881",
+   "link": "https://bagshopee.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5126,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Balaji%20Packaging%20Solution%2C%20R.S.%2089%2C%20Plot%20E-10/B%2C%20Almighty%20Gate%2C%20Road%20B%2C%20Lodhika%20GIDC%2C%20Rajkot%20360021"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-century-fibc",
+   "name": "Century FIBC",
+   "addr": "343, Waghodia GIDC, Vadodara 391760",
+   "makes": "Makes FIBC jumbo bags, container liners, PP woven fabric and bags.",
+   "src": "http://www.centuryfibc.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9979953786",
+   "telLabel": "Call 99799 53786",
+   "link": "http://www.centuryfibc.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5127,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Century%20FIBC%2C%20343%2C%20Waghodia%20GIDC%2C%20Vadodara%20391760"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-hy-mac-packaging",
+   "name": "Hy-Mac Packaging",
+   "addr": "Factory: Block 51, Plot 11, Bhalej-Ode Road, Bhalej, Ta. Umreth, Anand 388205",
+   "makes": "Makes PP jumbo bags / FIBC.",
+   "src": "http://www.hy-macfibc.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9727753558",
+   "telLabel": "Call 97277 53558",
+   "link": "http://www.hy-macfibc.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5128,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hy-Mac%20Packaging%2C%20Factory%3A%20Block%2051%2C%20Plot%2011%2C%20Bhalej-Ode%20Road%2C%20Bhalej%2C%20Ta.%20Umreth%2C%20Anand%20388205"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-khatri-plastic",
+   "name": "Khatri Plastic",
+   "addr": "232-233, Sayaji Market, behind Royal Hotel, Sayajipura, Vadodara 390019",
+   "makes": "Makes PP/HDPE woven sacks and bags, BOPP laminated bags, FIBC.",
+   "src": "http://khatriplastic.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "9825084134",
+   "telLabel": "Call 98250 84134",
+   "link": "http://khatriplastic.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5129,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Khatri%20Plastic%2C%20232-233%2C%20Sayaji%20Market%2C%20behind%20Royal%20Hotel%2C%20Sayajipura%2C%20Vadodara%20390019"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-lex-polytex-industries",
+   "name": "Lex Polytex Industries",
+   "addr": "Survey 35, Rajkot-Morbi Highway, b/h Arya Vidhyalaya, Tankara, Morbi 363650",
+   "makes": "Makes PP woven fabric rolls and PP woven bags.",
+   "src": "http://www.lexpolytex.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9512250051",
+   "telLabel": "Call 95122 50051",
+   "link": "http://www.lexpolytex.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5130,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site; Morbi plant confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Lex%20Polytex%20Industries%2C%20Survey%2035%2C%20Rajkot-Morbi%20Highway%2C%20b/h%20Arya%20Vidhyalaya%2C%20Tankara%2C%20Morbi%20363650"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-mk-packaging",
+   "name": "MK Packaging",
+   "addr": "Plot 4, S.R. 227/P1, Krishnam Industrial Zone, near New Marketing Yard, Morbi Highway, Bedi, Rajkot 360003",
+   "makes": "Makes BOPP bags, PP woven bags and sack fabric, fertilizer and block-bottom bags.",
+   "src": "http://mkpackaging3.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9909025909",
+   "telLabel": "Call 99090 25909",
+   "link": "http://mkpackaging3.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5131,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=MK%20Packaging%2C%20Plot%204%2C%20S.R.%20227/P1%2C%20Krishnam%20Industrial%20Zone%2C%20near%20New%20Marketing%20Yard%2C%20Morbi%20Highway%2C%20Bedi%2C%20Rajkot%20360003"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-rajkot-polyfab-llp",
+   "name": "Rajkot Polyfab LLP",
+   "addr": "Survey 12, Plot 1, near Bharudi Toll Plaza, Bharudi, Ta. Gondal, Rajkot 360311",
+   "makes": "Makes FIBC jumbo bags, leno bags, block-bottom bags, PP woven sacks.",
+   "src": "http://rajkotpolyfab.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9879694895",
+   "telLabel": "Call 98796 94895",
+   "link": "http://rajkotpolyfab.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5132,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rajkot%20Polyfab%20LLP%2C%20Survey%2012%2C%20Plot%201%2C%20near%20Bharudi%20Toll%20Plaza%2C%20Bharudi%2C%20Ta.%20Gondal%2C%20Rajkot%20360311"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-jay-bhavani-plasto",
+   "name": "Jay Bhavani Plasto",
+   "addr": "Factory: Sr. No. 298/1P1/P2, Plot 6, Lilapar Road, Morbi 363641",
+   "makes": "Makes plastic toys made by in-house moulding.",
+   "src": "https://jaybhavaniplasto.com/",
+   "tags": [
+    {
+     "t": "Plastic toys",
+     "c": "big"
+    }
+   ],
+   "tel": "9328882785",
+   "telLabel": "Call 93288 82785",
+   "link": "https://jaybhavaniplasto.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5133,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site: \"A factory, not a trading desk\" confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Jay%20Bhavani%20Plasto%2C%20Factory%3A%20Sr.%20No.%20298/1P1/P2%2C%20Plot%206%2C%20Lilapar%20Road%2C%20Morbi%20363641"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-medicare-plastomac",
+   "name": "Medicare Plastomac",
+   "addr": "8, Vishala Gold Ind. Estate, b/h Grand Vishala Estate, S.P. Ring Road, Odhav, Ahmedabad 382415",
+   "makes": "Makes plastic protein-powder jars/containers, lids and powder scoops; pharma effervescent tubes and desiccant caps.",
+   "src": "http://medicareplastomac.com/",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "7201010097",
+   "telLabel": "Call 72010 10097",
+   "link": "http://medicareplastomac.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5134,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Medicare%20Plastomac%2C%208%2C%20Vishala%20Gold%20Ind.%20Estate%2C%20b/h%20Grand%20Vishala%20Estate%2C%20S.P.%20Ring%20Road%2C%20Odhav%2C%20Ahmedabad%20382415"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-multipack-plastic-industries",
+   "name": "Multipack Plastic Industries",
+   "addr": "Corporate office: H-701, Titanium City Center, 100 Feet Road, Anand Nagar, Satellite, Ahmedabad 380015",
+   "makes": "Makes PP woven sacks and bags, shopping bags, PP/HDPE rope.",
+   "src": "http://www.multipackglobal.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "7940193950",
+   "telLabel": "Call 79401 93950",
+   "link": "http://www.multipackglobal.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5135,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Multipack%20Plastic%20Industries%2C%20Corporate%20office%3A%20H-701%2C%20Titanium%20City%20Center%2C%20100%20Feet%20Road%2C%20Anand%20Nagar%2C%20Satellite%2C%20Ahmedabad%20380015"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-nutra-plast",
+   "name": "Nutra Plast",
+   "addr": "Shed 61, Shriyam 2 Industrial Park, near Swaminarayan Estate, Kathwada-Bhuvaldi 100 Feet Road, Kathwada GIDC, Ahmedabad 382415",
+   "makes": "Makes HDPE and PET bottles, jars, PP effervescent tubes and flip-top caps for pharma and nutraceuticals.",
+   "src": "http://www.nutraplast.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "9586254964",
+   "telLabel": "Call 95862 54964",
+   "link": "http://www.nutraplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5136,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nutra%20Plast%2C%20Shed%2061%2C%20Shriyam%202%20Industrial%20Park%2C%20near%20Swaminarayan%20Estate%2C%20Kathwada-Bhuvaldi%20100%20Feet%20Road%2C%20Kathwada%20GIDC%2C%20Ahmedabad%20382415"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-sahara-industries-veer-enterprise",
+   "name": "Sahara Industries (Veer Enterprise)",
+   "addr": "14, Parmeshwar Ind. Park, Dhamatvan, Ta. Daskroi, Ahmedabad 382435",
+   "makes": "Makes unbreakable plastic ghamelas, buckets, tubs, mugs and bathroom stools.",
+   "src": "https://www.veerenterprise.in/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "tel": "8047639778",
+   "telLabel": "Call 80476 39778",
+   "link": "https://www.veerenterprise.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5137,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sahara%20Industries%20%28Veer%20Enterprise%29%2C%2014%2C%20Parmeshwar%20Ind.%20Park%2C%20Dhamatvan%2C%20Ta.%20Daskroi%2C%20Ahmedabad%20382435"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-ansh-plastic-moulding",
+   "name": "Ansh Plastic Moulding",
+   "addr": "Unit 248, Shivam Industrial Park, b/h Constantia and Parikh Packaging, Vasna-Chacharwadi, Changodar 382213",
+   "makes": "Makes blow and injection moulded HDPE bottles, dropper bottles, 1 L cans and jars.",
+   "src": "https://www.anshmoulding.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "9054534680",
+   "telLabel": "Call 90545 34680",
+   "link": "https://www.anshmoulding.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5138,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ansh%20Plastic%20Moulding%2C%20Unit%20248%2C%20Shivam%20Industrial%20Park%2C%20b/h%20Constantia%20and%20Parikh%20Packaging%2C%20Vasna-Chacharwadi%2C%20Changodar%20382213"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-hp-packaging-industries",
+   "name": "HP Packaging Industries",
+   "addr": "Shed 8, Shivam Industrial Estate, Chacharwadi-Vasna Road, b/h Parikh Packaging, Changodar 382213",
+   "makes": "Makes pesticide bottles, HDPE bottles, plastic caps.",
+   "src": "https://www.indiamart.com/company/55182666/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/company/55182666/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5139,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: IndiaMART listing confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=HP%20Packaging%20Industries%2C%20Shed%208%2C%20Shivam%20Industrial%20Estate%2C%20Chacharwadi-Vasna%20Road%2C%20b/h%20Parikh%20Packaging%2C%20Changodar%20382213"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-santuro-polyfab-llp",
+   "name": "Santuro Polyfab LLP",
+   "addr": "Factory: Survey 250-P2/3/5, Hirapar-Nesda Road, b/h Fresh Mart cold storage, Nesda, Ta. Tankara, Morbi 363650",
+   "makes": "Makes PP woven fabric rolls, PP woven and BOPP laminated bags.",
+   "src": "http://santuropolyfab.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9978964235",
+   "telLabel": "Call 99789 64235",
+   "link": "http://santuropolyfab.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5140,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Santuro%20Polyfab%20LLP%2C%20Factory%3A%20Survey%20250-P2/3/5%2C%20Hirapar-Nesda%20Road%2C%20b/h%20Fresh%20Mart%20cold%20storage%2C%20Nesda%2C%20Ta.%20Tankara%2C%20Morbi%20363650"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-seizon-fibc-llp",
+   "name": "Seizon FIBC LLP",
+   "addr": "Survey 14 P1, Harbatiyali-Jivapar Road, Bhutkotda, Ta. Tankara, Morbi 363650",
+   "makes": "Makes FIBC bulk bags (UN, pharma-grade, baffle, sling).",
+   "src": "https://seizonfibc.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9023726848",
+   "telLabel": "Call 90237 26848",
+   "link": "https://seizonfibc.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5141,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Seizon%20FIBC%20LLP%2C%20Survey%2014%20P1%2C%20Harbatiyali-Jivapar%20Road%2C%20Bhutkotda%2C%20Ta.%20Tankara%2C%20Morbi%20363650"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-shree-ganesh-fibc-pvt-ltd",
+   "name": "Shree Ganesh FIBC Pvt. Ltd.",
+   "addr": "Plot A1/1405/A, GIDC Ankleshwar, Bharuch 393002",
+   "makes": "Makes FIBC jumbo bags, container liners.",
+   "src": "https://www.ganeshfibc.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "9909949272",
+   "telLabel": "Call 99099 49272",
+   "link": "https://www.ganeshfibc.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5142,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site; two plants in Ankleshwar confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Ganesh%20FIBC%20Pvt.%20Ltd.%2C%20Plot%20A1/1405/A%2C%20GIDC%20Ankleshwar%2C%20Bharuch%20393002"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-vivera-fibc-llp",
+   "name": "Vivera FIBC LLP",
+   "addr": "Factory: Survey 51, Ta. Lodhika, Rajkot 360311",
+   "makes": "Makes FIBC bags (U-panel, baffle, UN, loop) and FIBC liners.",
+   "src": "http://www.viverafibc.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plot",
+     "c": "warn"
+    }
+   ],
+   "tel": "7046766485",
+   "telLabel": "Call 70467 66485",
+   "link": "http://www.viverafibc.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5143,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there. The published address may be an office: confirm the plant on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Vivera%20FIBC%20LLP%2C%20Factory%3A%20Survey%2051%2C%20Ta.%20Lodhika%2C%20Rajkot%20360311"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-finefab-non-woven-llp",
+   "name": "Finefab Non Woven LLP",
+   "addr": "Survey 92/1, Hirapar, Ta. Tankara, Morbi 363650",
+   "makes": "Makes PP spunbond non-woven fabric rolls and non-woven bags.",
+   "src": "http://www.finefabnonwoven.com/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "9909640003",
+   "telLabel": "Call 99096 40003",
+   "link": "http://www.finefabnonwoven.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5144,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Finefab%20Non%20Woven%20LLP%2C%20Survey%2092/1%2C%20Hirapar%2C%20Ta.%20Tankara%2C%20Morbi%20363650"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-shri-shri-nonwoven",
+   "name": "Shri Shri Nonwoven",
+   "addr": "43, Umiya Industries, Bhestan, Surat 394210",
+   "makes": "Makes PP spunbond non-woven fabrics; non-woven bags.",
+   "src": "http://www.shrishrinonwoven.in/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "8487076400",
+   "telLabel": "Call 84870 76400",
+   "link": "http://www.shrishrinonwoven.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5145,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shri%20Shri%20Nonwoven%2C%2043%2C%20Umiya%20Industries%2C%20Bhestan%2C%20Surat%20394210"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-winterjoy-non-woven-bag-printing",
+   "name": "WinterJoy Non Woven Bag & Printing",
+   "addr": "Manufacturing unit: 13/26 Vijay Plot Corner, Godown Road, near Bhaktinagar Station Plot, Rajkot 360002",
+   "makes": "Makes non-woven bags (D-cut, loop, box), laminated BOPP bags.",
+   "src": "https://winterjoy.in/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "9662067624",
+   "telLabel": "Call 96620 67624",
+   "link": "https://winterjoy.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5146,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=WinterJoy%20Non%20Woven%20Bag%20%26%20Printing%2C%20Manufacturing%20unit%3A%2013/26%20Vijay%20Plot%20Corner%2C%20Godown%20Road%2C%20near%20Bhaktinagar%20Station%20Plot%2C%20Rajkot%20360002"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-acorn-plast-pvt-ltd",
+   "name": "Acorn Plast Pvt. Ltd.",
+   "addr": "221/2, Subhashbhai Ghatwala Compound, Maganlal Udhyognagar, Shahwadi Gam, opp. Ranipur Church, Narol, Ahmedabad 382405",
+   "makes": "Makes HDPE bottles for pharma, poultry medicine, bio-pesticides and lubricants.",
+   "src": "https://acornplast.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "9824239296",
+   "telLabel": "Call 98242 39296",
+   "link": "https://acornplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5147,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Acorn%20Plast%20Pvt.%20Ltd.%2C%20221/2%2C%20Subhashbhai%20Ghatwala%20Compound%2C%20Maganlal%20Udhyognagar%2C%20Shahwadi%20Gam%2C%20opp.%20Ranipur%20Church%2C%20Narol%2C%20Ahmedabad%20382405"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-samkin-treasure-moulders-pvt-ltd",
+   "name": "Samkin Treasure Moulders Pvt. Ltd.",
+   "addr": "Factory: Plot 611 & 614, GIDC Estate, Ankleshwar, Bharuch 393002",
+   "makes": "Makes PP and HDPE bottles, jars, closures and containers.",
+   "src": "http://www.samkin.net/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "7229072211",
+   "telLabel": "Call 72290 72211",
+   "link": "http://www.samkin.net/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5148,
+   "fit": "good",
+   "why": "Checked 11/12/2026 from the 11/12 prospects sheet: own site confirms the products; address as published there.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Samkin%20Treasure%20Moulders%20Pvt.%20Ltd.%2C%20Factory%3A%20Plot%20611%20%26%20614%2C%20GIDC%20Estate%2C%20Ankleshwar%2C%20Bharuch%20393002"
   },
   {
    "legId": "IC1",
