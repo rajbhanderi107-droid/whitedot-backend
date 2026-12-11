@@ -2815,12 +2815,12 @@
    "sortOrder": 182
   },
   {
-   "id": "A29",
+   "id": "A38",
    "familyId": "A",
    "name": "Changodar, Bavla & Moraiya",
    "belt": "Changodar, Bavla, Moraiya · 11/12/2026 · 12 checked makers from the Gujarat sweep",
    "nav": "https://www.google.com/maps/dir/22.85403,72.32928/22.84263,72.36531/22.84352,72.37086/22.89803,72.42652/22.89965,72.42729/22.91375,72.43229/22.91808,72.42849/22.91788,72.43688/22.92024,72.41999/22.92943,72.45610",
-   "sortOrder": 184
+   "sortOrder": 193
   },
   {
    "id": "A30",
@@ -72383,8 +72383,8 @@
    "map": "https://www.google.com/maps/search/?api=1&query=Vivanta%20Multipack%2C%20B/H%20DHORIVAV%2C%20Junagadh%20Rd%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
   },
   {
-   "legId": "A29",
-   "id": "A29-av-polyplast",
+   "legId": "A38",
+   "id": "A38-av-polyplast",
    "name": "Av Polyplast",
    "addr": "V83H+JP7, Near Dhedhal Cross Road, GJ SH 74, Bavla, Gujarat 382220",
    "makes": "BOPP rice bags, PP woven bags and flour bags",
@@ -72402,8 +72402,8 @@
    "sortOrder": 5111
   },
   {
-   "legId": "A29",
-   "id": "A29-gvr",
+   "legId": "A38",
+   "id": "A38-gvr",
    "name": "GVR",
    "addr": "Orchid Industrial Park, C-05, Sanand Road, nearby Police Quaters, Rajoda, Bavla, Gujarat 382220",
    "makes": "Bio-compostable carry bags and garbage bags",
@@ -72425,8 +72425,8 @@
    "sortOrder": 5112
   },
   {
-   "legId": "A29",
-   "id": "A29-kotak-polypack-industries",
+   "legId": "A38",
+   "id": "A38-kotak-polypack-industries",
    "name": "Kotak Polypack Industries",
    "addr": "At, Ahmedabad - Rajkot Hwy, nr. Maruti Suzuki Show Room, At, Rajoda, Bavla, Gujarat 382220",
    "makes": "PP/HDPE woven fabrics and bags",
@@ -72446,8 +72446,8 @@
    "sortOrder": 5113
   },
   {
-   "legId": "A29",
-   "id": "A29-clean-box-containers-ind-pvt-ltd",
+   "legId": "A38",
+   "id": "A38-clean-box-containers-ind-pvt-ltd",
    "name": "Clean Box Containers Ind Pvt Ltd",
    "addr": "Plot no 3B, akshar industrial park, Sarkhej-Bavla Rd, opp. zyadus cadila, Vasna Chacharavadi, Changodar, Gujarat 382213",
    "makes": "Plastic dustbins, wheel bins, crates and pallets",
@@ -72467,27 +72467,8 @@
    "sortOrder": 5114
   },
   {
-   "legId": "A29",
-   "id": "A29-hp-packaging-industries",
-   "name": "HP Packaging Industries",
-   "addr": "B/H, PARIKH PACKAGING, PLOT NO: 8, SHIVAM INDUSTRIAL ESTATE, ROAD, Vasna Chacharavadi, Changodar, Gujarat 382213",
-   "makes": "Manufactures HDPE and PET bottles",
-   "src": "https://www.instagram.com/p/DMUHT3QIVWs/",
-   "tags": [
-    {
-     "t": "Blow-moulded bottles",
-     "c": "big"
-    }
-   ],
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: Instagram lists manufactures HDPE and PET bottles; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=HP%20Packaging%20Industries%2C%20B/H%2C%20PARIKH%20PACKAGING%2C%20PLOT%20NO%3A%208%2C%20SHIVAM%20INDUSTRIAL%20ESTATE%2C%20ROAD%2C%20Vasna%20Chacharavadi%2C%20Changodar%2C%20Gujarat%20382213",
-   "sortOrder": 5115
-  },
-  {
-   "legId": "A29",
-   "id": "A29-conical-blow-plast",
+   "legId": "A38",
+   "id": "A38-conical-blow-plast",
    "name": "Conical Blow Plast",
    "addr": "gam Road, 77/B sopan Kesar Industrial Hub Moraiya, Sarkhej-Bavla Rd, Changodar, Ahmedabad, Gujarat 382213",
    "makes": "PET bottles and jars",
@@ -72505,8 +72486,8 @@
    "sortOrder": 5116
   },
   {
-   "legId": "A29",
-   "id": "A29-mountfab-packaging-private-limited",
+   "legId": "A38",
+   "id": "A38-mountfab-packaging-private-limited",
    "name": "Mountfab Packaging Private Limited",
    "addr": "KESAR SOPAN INDUSTRIAL, 54, Moraiya, Gujarat 382213",
    "makes": "BOPP printed bags, FIBC bulk bags and PP woven sacks",
@@ -72526,8 +72507,8 @@
    "sortOrder": 5117
   },
   {
-   "legId": "A29",
-   "id": "A29-amul-pet-industries",
+   "legId": "A38",
+   "id": "A38-amul-pet-industries",
    "name": "Amul Pet Industries",
    "addr": "3,Saket Estate Opp. Swati switch gears pvt. Ltd Moraiya, Changodar, Gujarat 382213",
    "makes": "Plastic jars, including ghee, chemical, cream, and pickle jars",
@@ -72547,8 +72528,8 @@
    "sortOrder": 5118
   },
   {
-   "legId": "A29",
-   "id": "A29-uniflex-print",
+   "legId": "A38",
+   "id": "A38-uniflex-print",
    "name": "Uniflex Print",
    "addr": "Shed No 2, Nr Dharmanandan Residency, Parwala Road, Moraiya, Gujarat 382213",
    "makes": "PP and BOPP printed fertilizer bags, bulk bags and sacks",
@@ -72568,8 +72549,8 @@
    "sortOrder": 5119
   },
   {
-   "legId": "A29",
-   "id": "A29-hariware-plastics",
+   "legId": "A38",
+   "id": "A38-hariware-plastics",
    "name": "Hariware Plastics",
    "addr": "WFH4+PF9, 43/c, industrial estate, Changodar, Ahmedabad, Gujarat 382213",
    "makes": "Plastic household products, including tubs and dustbins",
@@ -72595,8 +72576,8 @@
    "sortOrder": 5120
   },
   {
-   "legId": "A29",
-   "id": "A29-vr-jay-veer-industries",
+   "legId": "A38",
+   "id": "A38-vr-jay-veer-industries",
    "name": "VR Jay Veer Industries",
    "addr": "Sidhivinayak Industrial Estate, C-50, Bakrol, Ahmedabad, Visalpur, Gujarat 382210",
    "makes": "Garbage bags",
@@ -72616,8 +72597,8 @@
    "sortOrder": 5121
   },
   {
-   "legId": "A29",
-   "id": "A29-nikshe-multiproducts-pvt-ltd",
+   "legId": "A38",
+   "id": "A38-nikshe-multiproducts-pvt-ltd",
    "name": "Nikshe MultiProducts Pvt. Ltd.",
    "addr": "B/h, Noor Masjid, Block No. 101-104 / 107-110, Kajalwala Industrial Estate, Piplaj Pirana Road, Ahmedabad, Gujarat 382427",
    "makes": "Non-woven bags",
@@ -72637,29 +72618,6 @@
    "why": "Checked 11/12/2026: IndiaMART lists non-woven bags; Google Maps gives this address.",
    "map": "https://www.google.com/maps/search/?api=1&query=Nikshe%20MultiProducts%20Pvt.%20Ltd.%2C%20B/h%2C%20Noor%20Masjid%2C%20Block%20No.%20101-104%20/%20107-110%2C%20Kajalwala%20Industrial%20Estate%2C%20Piplaj%20Pirana%20Road%2C%20Ahmedabad%2C%20Gujarat%20382427",
    "sortOrder": 5122
-  },
-  {
-   "legId": "A30",
-   "id": "A30-modi-propac-pvt-ltd",
-   "name": "Modi Propac Pvt. Ltd.",
-   "addr": "near Swaminarayan Mandir, Aslali, Ahmedabad, Gujarat 382427",
-   "makes": "Polypropylene woven bags and FIBC",
-   "src": "https://modipropac.com/",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    }
-   ],
-   "tel": "+91 81558 09090",
-   "telLabel": "Call",
-   "link": "http://www.modipropac.com/",
-   "linkLabel": "Website",
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: its own website lists polypropylene woven bags and FIBC; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Modi%20Propac%20Pvt.%20Ltd.%2C%20near%20Swaminarayan%20Mandir%2C%20Aslali%2C%20Ahmedabad%2C%20Gujarat%20382427",
-   "sortOrder": 5123
   },
   {
    "legId": "A30",
@@ -72819,29 +72777,6 @@
    "why": "Checked 11/12/2026: Justdial lists non-woven D-cut bags and carry bags; Google Maps gives this address.",
    "map": "https://www.google.com/maps/search/?api=1&query=Ira%20Multi%20Products%2C%20Plot%20No%2067%20%26%2068%2C%20Vasudev%20Estate%2C%20Narolgam%2C%20Ahmedabad%2C%20Gujarat%20382405",
    "sortOrder": 5130
-  },
-  {
-   "legId": "A30",
-   "id": "A30-acorn-plast-pvt-ltd",
-   "name": "Acorn Plast Pvt. Ltd.",
-   "addr": "subhashbhai ghatwala compound, 221/2, Sudama Estate, Narolgam, Ahmedabad, Gujarat 382405",
-   "makes": "HDPE bottles",
-   "src": "https://www.facebook.com/accornplast/",
-   "tags": [
-    {
-     "t": "Blow-moulded bottles",
-     "c": "big"
-    }
-   ],
-   "tel": "+91 98242 39296",
-   "telLabel": "Call",
-   "link": "https://acornplast.com/",
-   "linkLabel": "Website",
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: Facebook lists HDPE bottles; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Acorn%20Plast%20Pvt.%20Ltd.%2C%20subhashbhai%20ghatwala%20compound%2C%20221/2%2C%20Sudama%20Estate%2C%20Narolgam%2C%20Ahmedabad%2C%20Gujarat%20382405",
-   "sortOrder": 5131
   },
   {
    "legId": "A30",
@@ -73154,33 +73089,6 @@
   },
   {
    "legId": "A31",
-   "id": "A31-matangi-packaging-pvt-ltd",
-   "name": "Matangi Packaging Pvt. Ltd.",
-   "addr": "Shed No:-2, Shri Shakti Estate, Phase IV, Vatva GIDC, Ahmedabad, Gujarat 382445",
-   "makes": "Woven bags and cement bags",
-   "src": "https://www.justdial.com/Ahmedabad/Matangi-Packaging-Pvt-Ltd-Vatva-GIDC-Phase-4/079PXX79-XX79-190705211947-C7S3_BZDET",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Confirm maker",
-     "c": "warn"
-    }
-   ],
-   "tel": "+91 98250 15471",
-   "telLabel": "Call",
-   "link": "https://www.matangipackaging.com/",
-   "linkLabel": "Website",
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: Justdial lists woven bags and cement bags; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Matangi%20Packaging%20Pvt.%20Ltd.%2C%20Shed%20No%3A-2%2C%20Shri%20Shakti%20Estate%2C%20Phase%20IV%2C%20Vatva%20GIDC%2C%20Ahmedabad%2C%20Gujarat%20382445",
-   "sortOrder": 5145
-  },
-  {
-   "legId": "A31",
    "id": "A31-ganesh-polypack",
    "name": "Ganesh polypack",
    "addr": "Pushkar 2, 87, Phase I, Vatva GIDC, Ahmedabad, Gujarat 382445",
@@ -73487,29 +73395,6 @@
   },
   {
    "legId": "A33",
-   "id": "A33-krishna-plastech",
-   "name": "Krishna Plastech",
-   "addr": "PLOT NO 11, TRIBHOVAN ESTATE, Rd Number 8, opp. MARUTI WAY, BRIDGE, Kathwada GIDC, Kathwada, Gujarat 382430",
-   "makes": "Plastic water jars, water campers, bottles, and thermoware water jugs",
-   "src": "https://www.kulex.in/",
-   "tags": [
-    {
-     "t": "Jars",
-     "c": "big"
-    }
-   ],
-   "tel": "+91 98981 39136",
-   "telLabel": "Call",
-   "link": "http://kulex.in/",
-   "linkLabel": "Website",
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: its own website lists plastic water jars, water campers, bottles, and thermoware water jugs; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Plastech%2C%20PLOT%20NO%2011%2C%20TRIBHOVAN%20ESTATE%2C%20Rd%20Number%208%2C%20opp.%20MARUTI%20WAY%2C%20BRIDGE%2C%20Kathwada%20GIDC%2C%20Kathwada%2C%20Gujarat%20382430",
-   "sortOrder": 5160
-  },
-  {
-   "legId": "A33",
    "id": "A33-parth-poly-print",
    "name": "Parth Poly Print",
    "addr": "Plot No. 57 , Road No. 5/B, Sardar Patel Ring Rd, Kathwada GIDC, Ahmedabad, Gujarat 382430",
@@ -73683,29 +73568,6 @@
    "why": "Checked 11/12/2026: IndiaMART lists kids toys, including plastic ride-on toys; Google Maps gives this address.",
    "map": "https://www.google.com/maps/search/?api=1&query=Happy%20Toys%20Industries%2C%20Gopalcharan%20Industrial%20Sopan%2C%203%2C%20Bakrol%20Bujrang%2C%20Ahmedabad%2C%20Gujarat%20382430",
    "sortOrder": 5168
-  },
-  {
-   "legId": "A33",
-   "id": "A33-sahara-industries",
-   "name": "Sahara Industries",
-   "addr": "Plot no : 14,15 Parmeshwar industrial park , Nr Ambe mataji temple, vanch- Dhamatvan road Dhamatvan, Ahmedabad, Gujarat 382435",
-   "makes": "Plastic ghamelas and buckets",
-   "src": "https://www.veerenterprise.in/",
-   "tags": [
-    {
-     "t": "Injection",
-     "c": "big"
-    }
-   ],
-   "tel": "+91 97263 70383",
-   "telLabel": "Call",
-   "link": "https://www.veerenterprise.in/",
-   "linkLabel": "Website",
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: its own website lists plastic ghamelas and buckets; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Sahara%20Industries%2C%20Plot%20no%20%3A%2014%2C15%20Parmeshwar%20industrial%20park%20%2C%20Nr%20Ambe%20mataji%20temple%2C%20vanch-%20Dhamatvan%20road%20Dhamatvan%2C%20Ahmedabad%2C%20Gujarat%20382435",
-   "sortOrder": 5169
   },
   {
    "legId": "A33",
@@ -74043,33 +73905,6 @@
    "why": "Checked 11/12/2026: its own website lists cosmetic jars and primary packaging containers; Google Maps gives this address.",
    "map": "https://www.google.com/maps/search/?api=1&query=Shubh%20ProPack%20Pvt.%20Ltd.%2C%20A-Square%2C%20KAVERI%20SANGAM%2C%20FF/4%2C%20near%20Shilaj%20Circle%2C%20above%20SBI%20Bank%2C%20Shilaj%2C%20Ahmedabad%2C%20Gujarat%20380059",
    "sortOrder": 5184
-  },
-  {
-   "legId": "A35",
-   "id": "A35-multipack-plastic-industries",
-   "name": "Multipack Plastic Industries",
-   "addr": "H-701, Titanium City Centre 100 Feet Road, Anand Nagar Rd, Satellite, Ahmedabad, Gujarat 380015",
-   "makes": "PP woven bags and FIBC bags",
-   "src": "https://www.tradeindia.com/multipack-plastic-industries-32563670/",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Confirm maker",
-     "c": "warn"
-    }
-   ],
-   "tel": "+91 97242 52421",
-   "telLabel": "Call",
-   "link": "http://www.multipackglobal.com/",
-   "linkLabel": "Website",
-   "precise": true,
-   "fit": "good",
-   "why": "Checked 11/12/2026: TradeIndia lists PP woven bags and FIBC bags; Google Maps gives this address.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Multipack%20Plastic%20Industries%2C%20H-701%2C%20Titanium%20City%20Centre%20100%20Feet%20Road%2C%20Anand%20Nagar%20Rd%2C%20Satellite%2C%20Ahmedabad%2C%20Gujarat%20380015",
-   "sortOrder": 5185
   },
   {
    "legId": "A35",
@@ -81777,6 +81612,74 @@
   {
    "id": "S31-nilkanth-polymers-polypack",
    "reason": "Junagadh Google Maps batch, checked 11/12/2026: no public listing confirms its products or address beyond a Google Maps pin. Retired at the owner's request (keep only confirmed makers)."
+  },
+  {
+   "id": "A29-av-polyplast",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-gvr",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-kotak-polypack-industries",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-clean-box-containers-ind-pvt-ltd",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-conical-blow-plast",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-mountfab-packaging-private-limited",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-amul-pet-industries",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-uniflex-print",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-hariware-plastics",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-vr-jay-veer-industries",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A29-nikshe-multiproducts-pvt-ltd",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A30-modi-propac-pvt-ltd",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A30-acorn-plast-pvt-ltd",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A31-matangi-packaging-pvt-ltd",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A33-krishna-plastech",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A33-sahara-industries",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
+  },
+  {
+   "id": "A35-multipack-plastic-industries",
+   "reason": "Leg id clash on 11/12/2026: moved to A38 (same firm), or a repeat of a firm already in A29 from the prospects sheet."
   }
  ]
 }
