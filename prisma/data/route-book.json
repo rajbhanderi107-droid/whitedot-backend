@@ -2887,6 +2887,14 @@
    "sortOrder": 192
   },
   {
+   "id": "A30C",
+   "familyId": "A",
+   "name": "Changodar / Moraiya: 4 more checked makers (Sanand taluka)",
+   "belt": "Sarkhej-Bavla Highway: Changodar, Moraiya, Vasna-Chacharwadi · 11/12/2026 · bottles, jars, containers, jumbo bags",
+   "nav": "",
+   "sortOrder": 194
+  },
+  {
    "id": "S33",
    "familyId": "S",
    "name": "Junagadh",
@@ -19412,28 +19420,24 @@
    "legId": "IM2",
    "id": "IM2-rathi-packaging-private-limited",
    "name": "Rathi Packaging Private Limited",
-   "addr": "Ahmedabad 380022, Gujarat",
+   "addr": "Factory: 31-32, Sopan Kesar Industrial Estate, Moraiya, off Sarkhej-Bavla Highway, Changodar, Ta. Sanand, Ahmedabad 382213",
    "makes": "IndiaMART catalogue lists: PP Woven Block Bottom Packaging Bags; PP Bags, Capacity 5kg to 50kg; Woven Top Hemmed Bags, Storage Capacity: 5 Kgs To 50kgs.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Himanshu Rathi (Director)",
+   "src": "https://www.exportersindia.com/rathi-packaging-private-limited/",
    "tags": [
     {
      "t": "Woven bags & sacks",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/rathi-packaging-limited/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2255,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Rathi%20Packaging%20Private%20Limited%2C%20Ahmedabad%20380022%2C%20Gujarat"
+   "why": "Checked 11/12/2026: ExportersIndia and a packaging directory give the Moraiya factory; PP woven and BOPP rice bags.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rathi%20Packaging%20Private%20Limited%2C%20Factory%3A%2031-32%2C%20Sopan%20Kesar%20Industrial%20Estate%2C%20Moraiya%2C%20off%20Sarkhej-Bavla%20Highway%2C%20Changodar%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382213"
   },
   {
    "legId": "IM2",
@@ -20978,9 +20982,9 @@
    "legId": "IM3",
    "id": "IM3-satia-polycan",
    "name": "Satia Polycan",
-   "addr": "Ahmedabad 382210, Gujarat",
+   "addr": "Factory: Block 385, Plot 62/A & B, Changodar Ind. Estate, before Changodar Bridge, Tulsi Ind. Estate lane, opp. Prince Fab, Sarkhej-Bavla Highway, Changodar 382210",
    "makes": "IndiaMART catalogue lists: HDPE Wide Mouth Square Jar, Size: 372 X 240 X 240 mm; 10LTR ROUND JAR; 10 Litre Plastic Jerry Can; 5 Ltr Jerry Can.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Umang Satia (CEO)",
+   "src": "https://www.satiapolycan.in/contact.html",
    "tags": [
     {
      "t": "Jars",
@@ -20989,21 +20993,17 @@
     {
      "t": "Blow-moulded bottles",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
-   "tel": "",
-   "telLabel": "Call",
+   "tel": "9825023630",
+   "telLabel": "Call 98250 23630",
    "link": "https://www.indiamart.com/satia-polycan-gujarat/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2309,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Satia%20Polycan%2C%20Ahmedabad%20382210%2C%20Gujarat"
+   "why": "Checked 11/12/2026: its own contact page gives this factory (office: Jay Shefali Park, Satellite); carboys, stackable jerry cans, edible-oil packs.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Satia%20Polycan%2C%20Factory%3A%20Block%20385%2C%20Plot%2062/A%20%26%20B%2C%20Changodar%20Ind.%20Estate%2C%20before%20Changodar%20Bridge%2C%20Tulsi%20Ind.%20Estate%20lane%2C%20opp.%20Prince%20Fab%2C%20Sarkhej-Bavla%20Highway%2C%20Changodar%20382210"
   },
   {
    "legId": "IM3",
@@ -27584,28 +27584,24 @@
    "legId": "IM9",
    "id": "IM9-devnit-enterprise",
    "name": "Devnit Enterprise",
-   "addr": "Ahmedabad - 380015, Gujarat",
+   "addr": "Shed 24/B, Excelon Industrial Park-2, Sarkhej-Bavla Highway, Chacharwadi-Vasna, Ahmedabad 382210",
    "makes": "IndiaMART catalogue lists: 45L Black LDPE Garbage Bag, 24x32 Inch; 25L Black LDPE Garbage Bag, 19x21 Inch; 10L Blue LDPE Garbage Bag, 19x21 Inch.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Devansh Patel (CEO)",
+   "src": "https://www.indiamart.com/proddetail/25l-black-ldpe-garbage-bag-2853910921448.html",
    "tags": [
     {
      "t": "Carry & garbage bags",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.ecoleafindia.in/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2542,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Devnit%20Enterprise%2C%20Ahmedabad%20-%20380015%2C%20Gujarat"
+   "why": "Checked 11/12/2026: IndiaMART (Eco Leaf brand) lists its black LDPE garbage bags at this shed.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Devnit%20Enterprise%2C%20Shed%2024/B%2C%20Excelon%20Industrial%20Park-2%2C%20Sarkhej-Bavla%20Highway%2C%20Chacharwadi-Vasna%2C%20Ahmedabad%20382210"
   },
   {
    "legId": "IM9",
@@ -73904,6 +73900,106 @@
    "why": "Checked 11/12/2026: its own website lists FIBC and industrial packaging bags; Google Maps gives this address.",
    "map": "https://www.google.com/maps/search/?api=1&query=Modweave%20International%20Pvt%20Ltd%2C%20Block%20no%20264%2C%20Sokli%2C%20Viramgam%2C%20Gujarat%20382150",
    "sortOrder": 5198
+  },
+  {
+   "legId": "A30C",
+   "id": "A30C-suryansh-fibc",
+   "name": "Suryansh FIBC",
+   "addr": "Plot 01, Shree Gajanand Industrial Estate, near New Ahmedabad Estate, behind Nova Petrochemicals, Moraiya, Ahmedabad 382213",
+   "makes": "Makes PP woven fabric, FIBC jumbo bags and PP woven packing bags.",
+   "src": "https://www.tradeindia.com/suryansh-fibc-30850001/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/suryansh-fibc-30850001/",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5359,
+   "fit": "good",
+   "why": "Checked 11/12/2026: TradeIndia (manufacturer) confirms the products and the Moraiya plot.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Suryansh%20FIBC%2C%20Plot%2001%2C%20Shree%20Gajanand%20Industrial%20Estate%2C%20near%20New%20Ahmedabad%20Estate%2C%20behind%20Nova%20Petrochemicals%2C%20Moraiya%2C%20Ahmedabad%20382213"
+  },
+  {
+   "legId": "A30C",
+   "id": "A30C-vinay-industries",
+   "name": "Vinay Industries",
+   "addr": "61-62, Silver Infra Hub, near Changodar Road, Changodar, Ahmedabad 382213",
+   "makes": "Makes HDPE bottles for medicine and chemical storage.",
+   "src": "https://www.indiamart.com/proddetail/hdpe-bottles-21960792733.html",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/proddetail/hdpe-bottles-21960792733.html",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5360,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART (manufacturer, partnership firm) lists the HDPE bottles at Silver Infra Hub.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Vinay%20Industries%2C%2061-62%2C%20Silver%20Infra%20Hub%2C%20near%20Changodar%20Road%2C%20Changodar%2C%20Ahmedabad%20382213"
+  },
+  {
+   "legId": "A30C",
+   "id": "A30C-prime-packmart",
+   "name": "Prime Packmart",
+   "addr": "Shed B-119, Ground Floor, Kunj Estate, Block 443, Changodar, Ahmedabad 382213",
+   "makes": "Makes HDPE jars (single-wall round jars, 100 g and up). Since 2021.",
+   "src": "https://www.indiamart.com/proddetail/100-gm-single-wall-hdpe-round-jar-23070277648.html",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/proddetail/100-gm-single-wall-hdpe-round-jar-23070277648.html",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5361,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists its HDPE round jars at Kunj Estate, Block 443.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Prime%20Packmart%2C%20Shed%20B-119%2C%20Ground%20Floor%2C%20Kunj%20Estate%2C%20Block%20443%2C%20Changodar%2C%20Ahmedabad%20382213"
+  },
+  {
+   "legId": "A30C",
+   "id": "A30C-mundal-polyplast-industries",
+   "name": "Mundal Polyplast Industries",
+   "addr": "Shed 264, Shivam Industrial Park, Vasna-Chacharwadi Gam Road, Changodar 382213",
+   "makes": "Makes plastic food containers (thin-wall type to confirm).",
+   "src": "https://www.justdial.com/Sanand/Mundal-Polyplast-Industries-Changodar/079PXX79-XX79-210819210718-F3A1_BZDET",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm products",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.justdial.com/Sanand/Mundal-Polyplast-Industries-Changodar/079PXX79-XX79-210819210718-F3A1_BZDET",
+   "linkLabel": "Listing",
+   "precise": true,
+   "sortOrder": 5362,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists it as a food-container maker at Shed 264, Shivam Industrial Park; ask whether the containers are thin-wall.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mundal%20Polyplast%20Industries%2C%20Shed%20264%2C%20Shivam%20Industrial%20Park%2C%20Vasna-Chacharwadi%20Gam%20Road%2C%20Changodar%20382213"
   },
   {
    "legId": "S33",
