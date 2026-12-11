@@ -2751,6 +2751,14 @@
    "sortOrder": 177
   },
   {
+   "id": "A27",
+   "familyId": "A",
+   "name": "Sanand: 3 checked makers from the 11/12 prospects sheet",
+   "belt": "Sanand-Viramgam Highway, Vasna-Iyava, Sarkhej-Sanand Highway · 11/12/2026 · bottles, jars, woven sacks and jumbo bags",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=KP%20Big%20Bags%2C%2022%2C%20Orchid%20Villa%2C%20behind%20Reliance%20petrol%20pump%2C%20Sanand-Viramgam%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110&destination=Reform%20Packaging%2C%20Plot%2012-13%2C%20Sanand%20Land%20%26%20Develop%20Estate%2C%20behind%20poultry%20farm%2C%20Sarkhej-Sanand%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110&waypoints=Perfect%20Plast%20Industries%2C%20Plot%2007%2F189%2C%20Natraj%20Industrial%20Estate%2C%20Vasna-Iyava%2C%20Sanand-Viramgam%20Highway%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110",
+   "sortOrder": 178
+  },
+  {
    "id": "S28",
    "familyId": "S",
    "name": "Junagadh GIDC-2 & Sabalpur: new plastics makers from Google Maps",
@@ -67827,6 +67835,91 @@
    "fit": "good",
    "why": "Checked 10/12/2026: Agroinfomart gives Plot 6/B, Ajanta Industrial Estate, Vasna-Iyava. Product mix not confirmed: ask whether it extrudes bags itself.",
    "map": "https://www.google.com/maps/search/?api=1&query=Prabhu%20Krupa%20Packaging%2C%20Plot%206/B%2C%20Ajanta%20Industrial%20Estate%2C%20Vasna%20%28Iyava%29%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382170"
+  },
+  {
+   "legId": "A27",
+   "id": "A27-kp-big-bags",
+   "name": "KP Big Bags",
+   "addr": "22, Orchid Villa, behind Reliance petrol pump, Sanand-Viramgam Highway, Sanand, Ahmedabad 382110",
+   "makes": "Makes and exports FIBC jumbo bags (PP woven).",
+   "src": "https://piceapp.com/gst-number-search/kp-big-bags-24abafk4643c1zt/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "8840575264",
+   "telLabel": "Call 88405 75264",
+   "link": "http://kpbigbags.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5101,
+   "fit": "good",
+   "why": "Checked 11/12/2026: GST record (24ABAFK4643C1ZT, active) gives 22 Orchid Villa, Viramgam Highway, Sanand; its website is an FIBC jumbo-bag maker. From the 11/12 prospects sheet.",
+   "map": "https://www.google.com/maps/search/?api=1&query=KP%20Big%20Bags%2C%2022%2C%20Orchid%20Villa%2C%20behind%20Reliance%20petrol%20pump%2C%20Sanand-Viramgam%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A27",
+   "id": "A27-perfect-plast-industries",
+   "name": "Perfect Plast Industries",
+   "addr": "Plot 07/189, Natraj Industrial Estate, Vasna-Iyava, Sanand-Viramgam Highway, Ta. Sanand, Ahmedabad 382110",
+   "makes": "Makes HDPE and PET bottles and jars (Mono, Pera, Imida shapes, humic jars) for agro, pharma and cosmetics.",
+   "src": "https://www.perfectplastindustries.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "9624015729",
+   "telLabel": "Call 96240 15729",
+   "link": "https://www.perfectplastindustries.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5102,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its website confirms the HDPE/PET bottle and jar range (office: Ashirwad Paras, Satellite). The Natraj Estate plant is from Google Maps only: confirm on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Perfect%20Plast%20Industries%2C%20Plot%2007/189%2C%20Natraj%20Industrial%20Estate%2C%20Vasna-Iyava%2C%20Sanand-Viramgam%20Highway%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A27",
+   "id": "A27-reform-packaging",
+   "name": "Reform Packaging",
+   "addr": "Plot 12-13, Sanand Land & Develop Estate, behind poultry farm, Sarkhej-Sanand Highway, Sanand, Ahmedabad 382110",
+   "makes": "Makes PP/HDPE woven sacks, FIBC jumbo bags, tarpaulin, BOPP, non-woven, leno, shopping and garbage bags.",
+   "src": "http://reformpack.co.in/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "http://reformpack.co.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5103,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its website confirms the woven-sack and bag range (head office: Goblej, Bareja). The Sanand plot is from Google Maps; Shri Ghantakarna Enterprises (GS17) is listed at the same plot, so ask if they are one unit.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Reform%20Packaging%2C%20Plot%2012-13%2C%20Sanand%20Land%20%26%20Develop%20Estate%2C%20behind%20poultry%20farm%2C%20Sarkhej-Sanand%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110"
   },
   {
    "legId": "A19",
