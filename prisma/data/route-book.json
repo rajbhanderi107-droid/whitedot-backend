@@ -2753,8 +2753,8 @@
   {
    "id": "A27",
    "familyId": "A",
-   "name": "Sanand: 3 checked makers from the 11/12 prospects sheet",
-   "belt": "Sanand-Viramgam Highway, Vasna-Iyava, Sarkhej-Sanand Highway · 11/12/2026 · bottles, jars, woven sacks and jumbo bags",
+   "name": "Sanand: 5 checked makers from the 11/12 prospects sheet",
+   "belt": "Sanand-Viramgam Highway, Vasna-Iyava, Sarkhej-Sanand Highway · 11/12/2026 · bottles, jars, woven sacks, jumbo bags and PP corrugated boxes",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=KP%20Big%20Bags%2C%2022%2C%20Orchid%20Villa%2C%20behind%20Reliance%20petrol%20pump%2C%20Sanand-Viramgam%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110&destination=Reform%20Packaging%2C%20Plot%2012-13%2C%20Sanand%20Land%20%26%20Develop%20Estate%2C%20behind%20poultry%20farm%2C%20Sarkhej-Sanand%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110&waypoints=Perfect%20Plast%20Industries%2C%20Plot%2007%2F189%2C%20Natraj%20Industrial%20Estate%2C%20Vasna-Iyava%2C%20Sanand-Viramgam%20Highway%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110",
    "sortOrder": 178
   },
@@ -67928,6 +67928,60 @@
    "fit": "good",
    "why": "Checked 11/12/2026: its website confirms the woven-sack and bag range (head office: Goblej, Bareja). The Sanand plot is from Google Maps; Shri Ghantakarna Enterprises (GS17) is listed at the same plot, so ask if they are one unit.",
    "map": "https://www.google.com/maps/search/?api=1&query=Reform%20Packaging%2C%20Plot%2012-13%2C%20Sanand%20Land%20%26%20Develop%20Estate%2C%20behind%20poultry%20farm%2C%20Sarkhej-Sanand%20Highway%2C%20Sanand%2C%20Ahmedabad%20382110"
+  },
+  {
+   "legId": "A27",
+   "id": "A27-brothers-packaging",
+   "name": "Brothers Packaging",
+   "addr": "Plot 609, near Rich Valley, Bol GIDC, Sanand, Ahmedabad 382170",
+   "makes": "Makes PP corrugated boxes, PP trays, ESD packaging, foam fitments and HDPE crates. Since 2020.",
+   "src": "https://www.brotherspackaging.in/about",
+   "tags": [
+    {
+     "t": "PP corrugated boxes",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plot",
+     "c": "warn"
+    }
+   ],
+   "tel": "8446036105",
+   "telLabel": "Call 84460 36105",
+   "link": "https://www.brotherspackaging.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5109,
+   "fit": "good",
+   "why": "Added 11/12/2026 at Raj's request. Its own site confirms PP corrugated boxes and a manufacturing plant in Sanand; plot 609, Bol GIDC is from the prospects sheet (Google Maps): confirm the plot on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Brothers%20Packaging%2C%20Plot%20609%2C%20near%20Rich%20Valley%2C%20Bol%20GIDC%2C%20Sanand%2C%20Ahmedabad%20382170"
+  },
+  {
+   "legId": "A27",
+   "id": "A27-shanti-polymers",
+   "name": "Shanti Polymers",
+   "addr": "Plot PE-14, Bol GIDC, Bol, Ta. Sanand, Ahmedabad 382170",
+   "makes": "Makes PP corrugated boxes and customised packaging: air-bubble bags and EPE foam fitments. Partnership firm since 2000.",
+   "src": "https://village.ai/company/shanti-polymers",
+   "tags": [
+    {
+     "t": "PP corrugated boxes",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plot",
+     "c": "warn"
+    }
+   ],
+   "tel": "9426662240",
+   "telLabel": "Call 94266 62240",
+   "link": "https://shantipolymers.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5110,
+   "fit": "good",
+   "why": "Added 11/12/2026 at Raj's request. Company listings confirm PP corrugated boxes and a manufacturing unit in Bol GIDC, Sanand; plot PE-14 is from the prospects sheet (Google Maps): confirm the plot on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shanti%20Polymers%2C%20Plot%20PE-14%2C%20Bol%20GIDC%2C%20Bol%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382170"
   },
   {
    "legId": "A28",
