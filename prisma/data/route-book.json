@@ -31124,28 +31124,24 @@
    "legId": "IM13",
    "id": "IM13-aarya-toy-industries",
    "name": "Aarya Toy Industries",
-   "addr": "Rajkot 360004, Gujarat",
+   "addr": "Survey No 48/1 P4, Subplot, Maruti Industrial, Shed No. 5, 1 to 4/2, Vavdi, Rajkot, Gujarat 360004",
    "makes": "IndiaMART catalogue lists: Children Plastic Toy Car; Baby Toy Car; Kids Plastic Car Toy.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
    "tags": [
     {
      "t": "Toys",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
-   "tel": "",
+   "tel": "+91 98245 08178",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/dac-toy-industry/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2669,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Aarya%20Toy%20Industries%2C%20Rajkot%20360004%2C%20Gujarat"
+   "why": "Address checked 11/12/2026 on Google Maps (listed there as DAC Toy Industries, same IndiaMART seller). Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
+   "map": "https://www.google.com/maps/search/?api=1&query=Aarya%20Toy%20Industries%2C%20Survey%20No%2048/1%20P4%2C%20Subplot%2C%20Maruti%20Industrial%2C%20Shed%20No.%205%2C%201%20to%204/2%2C%20Vavdi%2C%20Rajkot%2C%20Gujarat%20360004"
   },
   {
    "legId": "IM13",
