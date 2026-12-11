@@ -2813,6 +2813,78 @@
    "belt": "Upleta, Jetpur, Navi Sankali, Kutiyana · 11/12/2026 · found on Google Maps, products to confirm",
    "nav": "",
    "sortOrder": 182
+  },
+  {
+   "id": "A29",
+   "familyId": "A",
+   "name": "Changodar, Bavla & Moraiya",
+   "belt": "Changodar, Bavla, Moraiya · 11/12/2026 · 12 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/22.85403,72.32928/22.84263,72.36531/22.84352,72.37086/22.89803,72.42652/22.89965,72.42729/22.91375,72.43229/22.91808,72.42849/22.91788,72.43688/22.92024,72.41999/22.92943,72.45610",
+   "sortOrder": 184
+  },
+  {
+   "id": "A30",
+   "familyId": "A",
+   "name": "Narol, Aslali & Lambha",
+   "belt": "Narol, Aslali, Lambha · 11/12/2026 · 12 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/22.91334,72.58877/22.91375,72.59488/22.94371,72.58657/22.94734,72.58840/22.96147,72.60226/22.96858,72.60256/22.97079,72.58884/22.97471,72.58652/22.96973,72.58133/22.96917,72.55882",
+   "sortOrder": 185
+  },
+  {
+   "id": "A31",
+   "familyId": "A",
+   "name": "Rakhial, Vatva & Jamalpur",
+   "belt": "Rakhial, Vatva, Jamalpur · 11/12/2026 · 12 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/23.00963,72.58023/23.03015,72.59772/23.02796,72.60567/23.02474,72.61331/23.02130,72.62393/23.01564,72.62805/23.01367,72.62525/23.01243,72.63430/22.99627,72.64063/22.99237,72.63671",
+   "sortOrder": 186
+  },
+  {
+   "id": "A32",
+   "familyId": "A",
+   "name": "Odhav, Vatva & Bapunagar",
+   "belt": "Odhav, Vatva, Bapunagar · 11/12/2026 · 12 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/22.96116,72.63999/22.96202,72.61674/23.00688,72.61289/23.03706,72.62808/23.03975,72.62903/23.04903,72.62786/23.04003,72.65201/23.02131,72.65215/23.01907,72.65616/23.02606,72.67119",
+   "sortOrder": 187
+  },
+  {
+   "id": "A33",
+   "familyId": "A",
+   "name": "Bakrol, Kathwada & Odhav",
+   "belt": "Bakrol, Kathwada, Odhav · 11/12/2026 · 12 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/23.02897,72.68543/23.03546,72.68835/23.03830,72.68657/23.03865,72.69251/23.03574,72.70445/23.03534,72.67719/23.01735,72.67669/22.98989,72.72982/22.99385,72.73247/22.99440,72.73578",
+   "sortOrder": 188
+  },
+  {
+   "id": "A34",
+   "familyId": "A",
+   "name": "Gandhinagar & Dahegam",
+   "belt": "Gandhinagar, Dahegam · 11/12/2026 · 3 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/22.99522,72.81486/23.10976,72.75329/23.16372,72.81024",
+   "sortOrder": 189
+  },
+  {
+   "id": "A35",
+   "familyId": "A",
+   "name": "Naroda, Sarkhej & Gandhinagar",
+   "belt": "Naroda, Sarkhej, Gandhinagar · 11/12/2026 · 14 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/23.08832,72.66546/23.08239,72.65985/23.07121,72.64622/23.11381,72.62845/23.09775,72.59679/23.10212,72.59458/23.05614,72.59087/23.04191,72.59976/23.06660,72.53156/23.05094,72.51872",
+   "sortOrder": 190
+  },
+  {
+   "id": "A36",
+   "familyId": "A",
+   "name": "Chhatral, Santej & Kalol",
+   "belt": "Chhatral, Santej, Kalol · 11/12/2026 · 6 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/23.13112,72.47514/23.22705,72.50897/23.27784,72.44174/23.28494,72.43777/23.28694,72.44343/23.28819,72.45238",
+   "sortOrder": 191
+  },
+  {
+   "id": "A37",
+   "familyId": "A",
+   "name": "Gandhinagar, Sokali & Viramgam",
+   "belt": "Gandhinagar, Sokali, Viramgam · 11/12/2026 · 5 checked makers from the Gujarat sweep",
+   "nav": "https://www.google.com/maps/dir/23.24530,72.62632/23.25813,72.63503/23.15780,72.63746/23.09211,72.11886/23.09208,72.11884",
+   "sortOrder": 192
   }
  ],
  "stops": [
@@ -72309,6 +72381,1980 @@
    "fit": "good",
    "why": "Checked 11/12/2026: IndiaMART lists it as a garbage-bag maker on Junagadh Road, GIDC, Dhoraji, but its own site calls it a trader: ask whether it extrudes bags itself.",
    "map": "https://www.google.com/maps/search/?api=1&query=Vivanta%20Multipack%2C%20B/H%20DHORIVAV%2C%20Junagadh%20Rd%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "A29",
+   "id": "A29-av-polyplast",
+   "name": "Av Polyplast",
+   "addr": "V83H+JP7, Near Dhedhal Cross Road, GJ SH 74, Bavla, Gujarat 382220",
+   "makes": "BOPP rice bags, PP woven bags and flour bags",
+   "src": "https://m.indiamart.com/avpolyplast-bavla/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists BOPP rice bags, PP woven bags and flour bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Av%20Polyplast%2C%20V83H%2BJP7%2C%20Near%20Dhedhal%20Cross%20Road%2C%20GJ%20SH%2074%2C%20Bavla%2C%20Gujarat%20382220",
+   "sortOrder": 5111
+  },
+  {
+   "legId": "A29",
+   "id": "A29-gvr",
+   "name": "GVR",
+   "addr": "Orchid Industrial Park, C-05, Sanand Road, nearby Police Quaters, Rajoda, Bavla, Gujarat 382220",
+   "makes": "Bio-compostable carry bags and garbage bags",
+   "src": "https://gvr.org.in/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 96879 67676",
+   "telLabel": "Call",
+   "link": "http://gvr.org.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists bio-compostable carry bags and garbage bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=GVR%2C%20Orchid%20Industrial%20Park%2C%20C-05%2C%20Sanand%20Road%2C%20nearby%20Police%20Quaters%2C%20Rajoda%2C%20Bavla%2C%20Gujarat%20382220",
+   "sortOrder": 5112
+  },
+  {
+   "legId": "A29",
+   "id": "A29-kotak-polypack-industries",
+   "name": "Kotak Polypack Industries",
+   "addr": "At, Ahmedabad - Rajkot Hwy, nr. Maruti Suzuki Show Room, At, Rajoda, Bavla, Gujarat 382220",
+   "makes": "PP/HDPE woven fabrics and bags",
+   "src": "https://www.indiamart.com/kotak-polypack-industries-ahmedabad/aboutus.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 99099 86163",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PP/HDPE woven fabrics and bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Kotak%20Polypack%20Industries%2C%20At%2C%20Ahmedabad%20-%20Rajkot%20Hwy%2C%20nr.%20Maruti%20Suzuki%20Show%20Room%2C%20At%2C%20Rajoda%2C%20Bavla%2C%20Gujarat%20382220",
+   "sortOrder": 5113
+  },
+  {
+   "legId": "A29",
+   "id": "A29-clean-box-containers-ind-pvt-ltd",
+   "name": "Clean Box Containers Ind Pvt Ltd",
+   "addr": "Plot no 3B, akshar industrial park, Sarkhej-Bavla Rd, opp. zyadus cadila, Vasna Chacharavadi, Changodar, Gujarat 382213",
+   "makes": "Plastic dustbins, wheel bins, crates and pallets",
+   "src": "https://www.cleanboxcontainers.com/profile.html",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98988 79207",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plastic dustbins, wheel bins, crates and pallets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Clean%20Box%20Containers%20Ind%20Pvt%20Ltd%2C%20Plot%20no%203B%2C%20akshar%20industrial%20park%2C%20Sarkhej-Bavla%20Rd%2C%20opp.%20zyadus%20cadila%2C%20Vasna%20Chacharavadi%2C%20Changodar%2C%20Gujarat%20382213",
+   "sortOrder": 5114
+  },
+  {
+   "legId": "A29",
+   "id": "A29-hp-packaging-industries",
+   "name": "HP Packaging Industries",
+   "addr": "B/H, PARIKH PACKAGING, PLOT NO: 8, SHIVAM INDUSTRIAL ESTATE, ROAD, Vasna Chacharavadi, Changodar, Gujarat 382213",
+   "makes": "Manufactures HDPE and PET bottles",
+   "src": "https://www.instagram.com/p/DMUHT3QIVWs/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Instagram lists manufactures HDPE and PET bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=HP%20Packaging%20Industries%2C%20B/H%2C%20PARIKH%20PACKAGING%2C%20PLOT%20NO%3A%208%2C%20SHIVAM%20INDUSTRIAL%20ESTATE%2C%20ROAD%2C%20Vasna%20Chacharavadi%2C%20Changodar%2C%20Gujarat%20382213",
+   "sortOrder": 5115
+  },
+  {
+   "legId": "A29",
+   "id": "A29-conical-blow-plast",
+   "name": "Conical Blow Plast",
+   "addr": "gam Road, 77/B sopan Kesar Industrial Hub Moraiya, Sarkhej-Bavla Rd, Changodar, Ahmedabad, Gujarat 382213",
+   "makes": "PET bottles and jars",
+   "src": "https://www.indiamart.com/conicalblowingindustries/profile.html",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PET bottles and jars; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Conical%20Blow%20Plast%2C%20gam%20Road%2C%2077/B%20sopan%20Kesar%20Industrial%20Hub%20Moraiya%2C%20Sarkhej-Bavla%20Rd%2C%20Changodar%2C%20Ahmedabad%2C%20Gujarat%20382213",
+   "sortOrder": 5116
+  },
+  {
+   "legId": "A29",
+   "id": "A29-mountfab-packaging-private-limited",
+   "name": "Mountfab Packaging Private Limited",
+   "addr": "KESAR SOPAN INDUSTRIAL, 54, Moraiya, Gujarat 382213",
+   "makes": "BOPP printed bags, FIBC bulk bags and PP woven sacks",
+   "src": "https://mountfabpackaging.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "link": "https://mountfabpackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists BOPP printed bags, FIBC bulk bags and PP woven sacks; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mountfab%20Packaging%20Private%20Limited%2C%20KESAR%20SOPAN%20INDUSTRIAL%2C%2054%2C%20Moraiya%2C%20Gujarat%20382213",
+   "sortOrder": 5117
+  },
+  {
+   "legId": "A29",
+   "id": "A29-amul-pet-industries",
+   "name": "Amul Pet Industries",
+   "addr": "3,Saket Estate Opp. Swati switch gears pvt. Ltd Moraiya, Changodar, Gujarat 382213",
+   "makes": "Plastic jars, including ghee, chemical, cream, and pickle jars",
+   "src": "https://www.indiamart.com/amulpetindustries/profile.html",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 91068 45401",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic jars, including ghee, chemical, cream, and pickle jars; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Amul%20Pet%20Industries%2C%203%2CSaket%20Estate%20Opp.%20Swati%20switch%20gears%20pvt.%20Ltd%20Moraiya%2C%20Changodar%2C%20Gujarat%20382213",
+   "sortOrder": 5118
+  },
+  {
+   "legId": "A29",
+   "id": "A29-uniflex-print",
+   "name": "Uniflex Print",
+   "addr": "Shed No 2, Nr Dharmanandan Residency, Parwala Road, Moraiya, Gujarat 382213",
+   "makes": "PP and BOPP printed fertilizer bags, bulk bags and sacks",
+   "src": "https://www.indiamart.com/uniflex-print/aboutus.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98246 88883",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PP and BOPP printed fertilizer bags, bulk bags and sacks; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Uniflex%20Print%2C%20Shed%20No%202%2C%20Nr%20Dharmanandan%20Residency%2C%20Parwala%20Road%2C%20Moraiya%2C%20Gujarat%20382213",
+   "sortOrder": 5119
+  },
+  {
+   "legId": "A29",
+   "id": "A29-hariware-plastics",
+   "name": "Hariware Plastics",
+   "addr": "WFH4+PF9, 43/c, industrial estate, Changodar, Ahmedabad, Gujarat 382213",
+   "makes": "Plastic household products, including tubs and dustbins",
+   "src": "https://www.facebook.com/hariwareindia/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 83203 56538",
+   "telLabel": "Call",
+   "link": "http://www.hariwareindia.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Facebook lists plastic household products, including tubs and dustbins; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hariware%20Plastics%2C%20WFH4%2BPF9%2C%2043/c%2C%20industrial%20estate%2C%20Changodar%2C%20Ahmedabad%2C%20Gujarat%20382213",
+   "sortOrder": 5120
+  },
+  {
+   "legId": "A29",
+   "id": "A29-vr-jay-veer-industries",
+   "name": "VR Jay Veer Industries",
+   "addr": "Sidhivinayak Industrial Estate, C-50, Bakrol, Ahmedabad, Visalpur, Gujarat 382210",
+   "makes": "Garbage bags",
+   "src": "https://www.facebook.com/p/Vr-Jay-veer-Industries-Garbage-bag-manufacturers-100063663443714/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98252 87997",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Facebook lists garbage bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=VR%20Jay%20Veer%20Industries%2C%20Sidhivinayak%20Industrial%20Estate%2C%20C-50%2C%20Bakrol%2C%20Ahmedabad%2C%20Visalpur%2C%20Gujarat%20382210",
+   "sortOrder": 5121
+  },
+  {
+   "legId": "A29",
+   "id": "A29-nikshe-multiproducts-pvt-ltd",
+   "name": "Nikshe MultiProducts Pvt. Ltd.",
+   "addr": "B/h, Noor Masjid, Block No. 101-104 / 107-110, Kajalwala Industrial Estate, Piplaj Pirana Road, Ahmedabad, Gujarat 382427",
+   "makes": "Non-woven bags",
+   "src": "https://www.indiamart.com/nikshemultiproducts/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 79 3007 4172",
+   "telLabel": "Call",
+   "link": "http://nmpl.co.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists non-woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nikshe%20MultiProducts%20Pvt.%20Ltd.%2C%20B/h%2C%20Noor%20Masjid%2C%20Block%20No.%20101-104%20/%20107-110%2C%20Kajalwala%20Industrial%20Estate%2C%20Piplaj%20Pirana%20Road%2C%20Ahmedabad%2C%20Gujarat%20382427",
+   "sortOrder": 5122
+  },
+  {
+   "legId": "A30",
+   "id": "A30-modi-propac-pvt-ltd",
+   "name": "Modi Propac Pvt. Ltd.",
+   "addr": "near Swaminarayan Mandir, Aslali, Ahmedabad, Gujarat 382427",
+   "makes": "Polypropylene woven bags and FIBC",
+   "src": "https://modipropac.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 81558 09090",
+   "telLabel": "Call",
+   "link": "http://www.modipropac.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists polypropylene woven bags and FIBC; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Modi%20Propac%20Pvt.%20Ltd.%2C%20near%20Swaminarayan%20Mandir%2C%20Aslali%2C%20Ahmedabad%2C%20Gujarat%20382427",
+   "sortOrder": 5123
+  },
+  {
+   "legId": "A30",
+   "id": "A30-star-polypack",
+   "name": "Star Polypack",
+   "addr": "Opp: swaminarayan temple, 4554, near sahjanand estate, Aslali, Ahmedabad, Gujarat 382427",
+   "makes": "PP woven bags, cement and sugar bags, and bulk bags",
+   "src": "https://www.indiamart.com/starpolypackahmedabad/profile.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94299 45000",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PP woven bags, cement and sugar bags, and bulk bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Star%20Polypack%2C%20Opp%3A%20swaminarayan%20temple%2C%204554%2C%20near%20sahjanand%20estate%2C%20Aslali%2C%20Ahmedabad%2C%20Gujarat%20382427",
+   "sortOrder": 5124
+  },
+  {
+   "legId": "A30",
+   "id": "A30-shree-arihant-marketing",
+   "name": "Shree Arihant Marketing",
+   "addr": "96/3 N.I.D.C,LAMBHA MANDIR ROAD,NAROL, Lambha, Ahmedabad, Gujarat 382405",
+   "makes": "Plastic baskets, trays, buckets, containers and lunch boxes",
+   "src": "https://www.shreearihantmarketing.in/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 93760 36361",
+   "telLabel": "Call",
+   "link": "https://www.shreearihantmarketing.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plastic baskets, trays, buckets, containers and lunch boxes; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Arihant%20Marketing%2C%2096/3%20N.I.D.C%2CLAMBHA%20MANDIR%20ROAD%2CNAROL%2C%20Lambha%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5125
+  },
+  {
+   "legId": "A30",
+   "id": "A30-mohit-polyfab-industries",
+   "name": "Mohit Polyfab Industries",
+   "addr": "Godown no. 11 Ahmedabad Cotton Merchants Shops & Warehousing soc. Ltd, near Lambha, Ahmedabad, Gujarat 382405",
+   "makes": "PP woven fabrics and bags",
+   "src": "https://www.mohitpolyfab.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists PP woven fabrics and bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mohit%20Polyfab%20Industries%2C%20Godown%20no.%2011%20Ahmedabad%20Cotton%20Merchants%20Shops%20%26%20Warehousing%20soc.%20Ltd%2C%20near%20Lambha%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5126
+  },
+  {
+   "legId": "A30",
+   "id": "A30-matfab-polymers",
+   "name": "Matfab Polymers",
+   "addr": "XJ62+HWJ, Narol - Vatva Rd, Vatva, Ahmedabad, Gujarat 382405",
+   "makes": "HDPE woven sacks",
+   "src": "https://www.exportersindia.com/matfab-polymers/about-us.htm",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 79 2571 0506",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: ExportersIndia lists HDPE woven sacks; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Matfab%20Polymers%2C%20XJ62%2BHWJ%2C%20Narol%20-%20Vatva%20Rd%2C%20Vatva%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5127
+  },
+  {
+   "legId": "A30",
+   "id": "A30-amerigo-exports",
+   "name": "Amerigo Exports",
+   "addr": "5B, Prerna Soc.-1, Parasnagar, Isanpur, Ahmedabad, Ahmedabad, Gujarat 382443",
+   "makes": "PP woven and BOPP woven bags",
+   "src": "https://www.indiamart.com/amerigoexports/profile.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 99253 62065",
+   "telLabel": "Call",
+   "link": "https://www.amerigoexports.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PP woven and BOPP woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Amerigo%20Exports%2C%205B%2C%20Prerna%20Soc.-1%2C%20Parasnagar%2C%20Isanpur%2C%20Ahmedabad%2C%20Ahmedabad%2C%20Gujarat%20382443",
+   "sortOrder": 5128
+  },
+  {
+   "legId": "A30",
+   "id": "A30-parashnath-polyplast",
+   "name": "Parashnath Polyplast",
+   "addr": "10, swaminarayan plaza 1, Narol Cir, near Gokulesh Petrol Pump, Narolgam, Ahmedabad, Gujarat 382405",
+   "makes": "HDPE woven bags and sacks",
+   "src": "https://www.indiamart.com/parashnath-polyplast/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98253 06551",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists HDPE woven bags and sacks; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Parashnath%20Polyplast%2C%2010%2C%20swaminarayan%20plaza%201%2C%20Narol%20Cir%2C%20near%20Gokulesh%20Petrol%20Pump%2C%20Narolgam%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5129
+  },
+  {
+   "legId": "A30",
+   "id": "A30-ira-multi-products",
+   "name": "Ira Multi Products",
+   "addr": "Plot No 67 & 68, Vasudev Estate, Narolgam, Ahmedabad, Gujarat 382405",
+   "makes": "Non-woven D-cut bags and carry bags",
+   "src": "https://www.justdial.com/Ahmedabad/Ira-Multi-Products-Behind-Evergreen-Hotel-Narol/079PXX79-XX79-221014231537-I6T1_BZDET",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 95129 72000",
+   "telLabel": "Call",
+   "link": "http://www.iramultiproducts.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists non-woven D-cut bags and carry bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ira%20Multi%20Products%2C%20Plot%20No%2067%20%26%2068%2C%20Vasudev%20Estate%2C%20Narolgam%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5130
+  },
+  {
+   "legId": "A30",
+   "id": "A30-acorn-plast-pvt-ltd",
+   "name": "Acorn Plast Pvt. Ltd.",
+   "addr": "subhashbhai ghatwala compound, 221/2, Sudama Estate, Narolgam, Ahmedabad, Gujarat 382405",
+   "makes": "HDPE bottles",
+   "src": "https://www.facebook.com/accornplast/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98242 39296",
+   "telLabel": "Call",
+   "link": "https://acornplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Facebook lists HDPE bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Acorn%20Plast%20Pvt.%20Ltd.%2C%20subhashbhai%20ghatwala%20compound%2C%20221/2%2C%20Sudama%20Estate%2C%20Narolgam%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5131
+  },
+  {
+   "legId": "A30",
+   "id": "A30-shethwala-polymers-plastics-inc",
+   "name": "Shethwala Polymers & Plastics Inc",
+   "addr": "01, Meezan Estate, Piplaj - Pirana Rd, behind Meezan Weigh Bridge, Highway, Narolgam, Ahmedabad, Gujarat 382405",
+   "makes": "Dustbins",
+   "src": "https://shethwalaplastics.in/dustbin-2/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 91065 36216",
+   "telLabel": "Call",
+   "link": "https://shethwalaplastics.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists dustbins; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shethwala%20Polymers%20%26%20Plastics%20Inc%2C%2001%2C%20Meezan%20Estate%2C%20Piplaj%20-%20Pirana%20Rd%2C%20behind%20Meezan%20Weigh%20Bridge%2C%20Highway%2C%20Narolgam%2C%20Ahmedabad%2C%20Gujarat%20382405",
+   "sortOrder": 5132
+  },
+  {
+   "legId": "A30",
+   "id": "A30-nova-plast",
+   "name": "Nova Plast",
+   "addr": "Bus Stand, Plot No 5/A, nr. Khodiyarnagar BRTS, GIDC, Behrampura, Ahmedabad, Gujarat 380028",
+   "makes": "Household plastic items including tea strainers and brooms",
+   "src": "https://www.novaplast.in/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "link": "https://www.novaplast.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists household plastic items including tea strainers and brooms; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nova%20Plast%2C%20Bus%20Stand%2C%20Plot%20No%205/A%2C%20nr.%20Khodiyarnagar%20BRTS%2C%20GIDC%2C%20Behrampura%2C%20Ahmedabad%2C%20Gujarat%20380028",
+   "sortOrder": 5133
+  },
+  {
+   "legId": "A30",
+   "id": "A30-yooza-packaging-solutions",
+   "name": "Yooza Packaging Solutions",
+   "addr": "Danilimda Rd, Danilimda, Ahmedabad, Gujarat 380028",
+   "makes": "Rice bags",
+   "src": "https://www.justdial.com/Ahmedabad/Yooza-Packaging-Solutions-Near-Senior-Complex-Besides-Champion-Bakery-Danilimda/079PXX79-XX79-160327170041-H1V2_BZDET",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 78780 78613",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists rice bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Yooza%20Packaging%20Solutions%2C%20Danilimda%20Rd%2C%20Danilimda%2C%20Ahmedabad%2C%20Gujarat%20380028",
+   "sortOrder": 5134
+  },
+  {
+   "legId": "A31",
+   "id": "A31-royal-creations-pvt-ltd",
+   "name": "Royal Creations Pvt. Ltd.",
+   "addr": "190/A/4 Muslim Bavarchi Jamatchawl Jamalpur Chaar Rasta, Gujarat 380022",
+   "makes": "Non-woven bags",
+   "src": "https://www.justdial.com/Ahmedabad/Royal-Creation-Non-Woven-Bags-Manufacturer-Behind-Indian-Oil-Petrol-Pump-Jamalpur/079PXX79-XX79-230525140528-D5P2_BZDET",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98986 97412",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists non-woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Royal%20Creations%20Pvt.%20Ltd.%2C%20190/A/4%20Muslim%20Bavarchi%20Jamatchawl%20Jamalpur%20Chaar%20Rasta%2C%20Gujarat%20380022",
+   "sortOrder": 5135
+  },
+  {
+   "legId": "A31",
+   "id": "A31-raj-toy-world-pvt-ltd",
+   "name": "Raj Toy World Pvt. Ltd.",
+   "addr": "159, Opp, Lala Revdiwala, Old City, O/S, Kalupur Darwaza, Kalupur, Ahmedabad, Gujarat 380001",
+   "makes": "Small toys",
+   "src": "https://www.exportersindia.com/raj-toy-world-pvt-ltd/",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 97374 09719",
+   "telLabel": "Call",
+   "link": "https://rajtoyworld.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: ExportersIndia lists small toys; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Raj%20Toy%20World%20Pvt.%20Ltd.%2C%20159%2C%20Opp%2C%20Lala%20Revdiwala%2C%20Old%20City%2C%20O/S%2C%20Kalupur%20Darwaza%2C%20Kalupur%2C%20Ahmedabad%2C%20Gujarat%20380001",
+   "sortOrder": 5136
+  },
+  {
+   "legId": "A31",
+   "id": "A31-devsankalp-flexipack",
+   "name": "Devsankalp Flexipack",
+   "addr": "House L1, 1, MH Mill Compund, Sumel Business Park 10 Devsankalp, Saraspur, Ahmedabad, Gujarat 380018",
+   "makes": "LDPE/LLDPE courier bags and envelopes",
+   "src": "https://www.justdial.com/Ahmedabad/Dev-Sankalp-Flexipack-Near-Shree-Dr-Baba-Saheb-Ambedkar-Community-Hall-Saraspur/079PXX79-XX79-210819215313-R9Z3_BZDET",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 74859 94995",
+   "telLabel": "Call",
+   "link": "https://dsflex.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists LDPE/LLDPE courier bags and envelopes; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Devsankalp%20Flexipack%2C%20House%20L1%2C%201%2C%20MH%20Mill%20Compund%2C%20Sumel%20Business%20Park%2010%20Devsankalp%2C%20Saraspur%2C%20Ahmedabad%2C%20Gujarat%20380018",
+   "sortOrder": 5137
+  },
+  {
+   "legId": "A31",
+   "id": "A31-shefali-plastic-industries-pvt-ltd",
+   "name": "Shefali plastic industries Pvt Ltd",
+   "addr": "B-126, Pushp Industrial Park Old Patel Mill BRTS Stop Nr, Cross Rd, Rakhial, Ahmedabad, Gujarat 380021",
+   "makes": "Plastic containers and buckets",
+   "src": "https://www.indiamart.com/shefali-plastic/aboutus.html",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 76981 11867",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic containers and buckets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shefali%20plastic%20industries%20Pvt%20Ltd%2C%20B-126%2C%20Pushp%20Industrial%20Park%20Old%20Patel%20Mill%20BRTS%20Stop%20Nr%2C%20Cross%20Rd%2C%20Rakhial%2C%20Ahmedabad%2C%20Gujarat%20380021",
+   "sortOrder": 5138
+  },
+  {
+   "legId": "A31",
+   "id": "A31-rps-plastic-spi-plastic",
+   "name": "RPS Plastic SPI Plastic",
+   "addr": "Industrial Area, Gomtipur, Ahmedabad, Gujarat 380021",
+   "makes": "Plastic boxes and household plastic items",
+   "src": "https://www.justdial.com/Ahmedabad/Rps-Plastics-Near-Badiya-Kaka-Cross-Road-Gomtipur/079PXX79-XX79-200229165441-S1K8_BZDET",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 97249 38773",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/rajasthanplasticsyndicate/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists plastic boxes and household plastic items; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=RPS%20Plastic%20SPI%20Plastic%2C%20Industrial%20Area%2C%20Gomtipur%2C%20Ahmedabad%2C%20Gujarat%20380021",
+   "sortOrder": 5139
+  },
+  {
+   "legId": "A31",
+   "id": "A31-rumaxo-industries-pvt-ltd",
+   "name": "Rumaxo Industries PVT LTD",
+   "addr": "Shed No.14, Aone Estate, Kewal Kanta Cross road, Nagarvel Hanuman Rd, Rakhial, Ahmedabad, Gujarat 380021",
+   "makes": "Biomedical garbage bags, liner bags and garbage roll bags",
+   "src": "https://in.linkedin.com/company/rumaxo-industries",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 80 3730 4312",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: LinkedIn lists biomedical garbage bags, liner bags and garbage roll bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rumaxo%20Industries%20PVT%20LTD%2C%20Shed%20No.14%2C%20Aone%20Estate%2C%20Kewal%20Kanta%20Cross%20road%2C%20Nagarvel%20Hanuman%20Rd%2C%20Rakhial%2C%20Ahmedabad%2C%20Gujarat%20380021",
+   "sortOrder": 5140
+  },
+  {
+   "legId": "A31",
+   "id": "A31-prayosha-polyplast",
+   "name": "Prayosha Polyplast",
+   "addr": "Block-F, Sage Windle Compound, Ajod Dairy Rd, Rakhial, Ahmedabad, Gujarat 380021",
+   "makes": "Plastic polythene bags",
+   "src": "https://www.indiamart.com/prayosha-poly-plast/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 97244 25334",
+   "telLabel": "Call",
+   "link": "http://prayoshapolyplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic polythene bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Prayosha%20Polyplast%2C%20Block-F%2C%20Sage%20Windle%20Compound%2C%20Ajod%20Dairy%20Rd%2C%20Rakhial%2C%20Ahmedabad%2C%20Gujarat%20380021",
+   "sortOrder": 5141
+  },
+  {
+   "legId": "A31",
+   "id": "A31-saylon-bags",
+   "name": "Saylon Bags",
+   "addr": "70/1209,Shivanand Nagar, Nr Nagarvel Hanuman Road Satyam Nagar, Road, Rakhial, Ahmedabad, Gujarat 380023",
+   "makes": "Non-woven bags",
+   "src": "https://saylonbags.com/non-woven-bag-manufacturer-in-ahmedabad.html",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 90337 29060",
+   "telLabel": "Call",
+   "link": "https://saylonbags.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists non-woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Saylon%20Bags%2C%2070/1209%2CShivanand%20Nagar%2C%20Nr%20Nagarvel%20Hanuman%20Road%20Satyam%20Nagar%2C%20Road%2C%20Rakhial%2C%20Ahmedabad%2C%20Gujarat%20380023",
+   "sortOrder": 5142
+  },
+  {
+   "legId": "A31",
+   "id": "A31-pulkit-plastic-industries",
+   "name": "Pulkit Plastic Industries",
+   "addr": "Chirag Industrial Estate, 80-81–82, near Revabhai estate, behind CTM Mills, Rabari Colony, Amraiwadi, Ahmedabad, Gujarat 380026",
+   "makes": "Plastic polythene bags and plastic sheets",
+   "src": "https://www.tradeindia.com/pulkit-plastic-products-6599083/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 90907 99909",
+   "telLabel": "Call",
+   "link": "https://theplasticsheets.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: TradeIndia lists plastic polythene bags and plastic sheets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pulkit%20Plastic%20Industries%2C%20Chirag%20Industrial%20Estate%2C%2080-81%E2%80%9382%2C%20near%20Revabhai%20estate%2C%20behind%20CTM%20Mills%2C%20Rabari%20Colony%2C%20Amraiwadi%2C%20Ahmedabad%2C%20Gujarat%20380026",
+   "sortOrder": 5143
+  },
+  {
+   "legId": "A31",
+   "id": "A31-morika-enterprise",
+   "name": "Morika Enterprise",
+   "addr": "Near, 24 ,Prathana estate near sakriba party plot, char rasta, C.T.M, Ahmedabad, Gujarat 380026",
+   "makes": "Plastic measuring cups and measuring spoons",
+   "src": "https://www.morikaenterprise.com/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 96649 41144",
+   "telLabel": "Call",
+   "link": "http://www.morikaenterprise.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plastic measuring cups and measuring spoons; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Morika%20Enterprise%2C%20Near%2C%2024%20%2CPrathana%20estate%20near%20sakriba%20party%20plot%2C%20char%20rasta%2C%20C.T.M%2C%20Ahmedabad%2C%20Gujarat%20380026",
+   "sortOrder": 5144
+  },
+  {
+   "legId": "A31",
+   "id": "A31-matangi-packaging-pvt-ltd",
+   "name": "Matangi Packaging Pvt. Ltd.",
+   "addr": "Shed No:-2, Shri Shakti Estate, Phase IV, Vatva GIDC, Ahmedabad, Gujarat 382445",
+   "makes": "Woven bags and cement bags",
+   "src": "https://www.justdial.com/Ahmedabad/Matangi-Packaging-Pvt-Ltd-Vatva-GIDC-Phase-4/079PXX79-XX79-190705211947-C7S3_BZDET",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98250 15471",
+   "telLabel": "Call",
+   "link": "https://www.matangipackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists woven bags and cement bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Matangi%20Packaging%20Pvt.%20Ltd.%2C%20Shed%20No%3A-2%2C%20Shri%20Shakti%20Estate%2C%20Phase%20IV%2C%20Vatva%20GIDC%2C%20Ahmedabad%2C%20Gujarat%20382445",
+   "sortOrder": 5145
+  },
+  {
+   "legId": "A31",
+   "id": "A31-ganesh-polypack",
+   "name": "Ganesh polypack",
+   "addr": "Pushkar 2, 87, Phase I, Vatva GIDC, Ahmedabad, Gujarat 382445",
+   "makes": "PP woven bags and polypropylene woven sacks",
+   "src": "https://www.indiamart.com/ganesh-polypack-ahmedabad/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 80000 21030",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PP woven bags and polypropylene woven sacks; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ganesh%20polypack%2C%20Pushkar%202%2C%2087%2C%20Phase%20I%2C%20Vatva%20GIDC%2C%20Ahmedabad%2C%20Gujarat%20382445",
+   "sortOrder": 5146
+  },
+  {
+   "legId": "A32",
+   "id": "A32-jay-shree-siddheshwari-packaging",
+   "name": "JAY Shree Siddheshwari Packaging",
+   "addr": "Plot no 11/1, nr. post office, Vinoba Bhave Nagar, Phase 2, Vatva GIDC, Ahmedabad, Gujarat 382445",
+   "makes": "HDPE woven bags and fabric rolls",
+   "src": "https://www.indiamart.com/jai-shree-siddheshwari-packaging/aboutus.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 83204 72881",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists HDPE woven bags and fabric rolls; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=JAY%20Shree%20Siddheshwari%20Packaging%2C%20Plot%20no%2011/1%2C%20nr.%20post%20office%2C%20Vinoba%20Bhave%20Nagar%2C%20Phase%202%2C%20Vatva%20GIDC%2C%20Ahmedabad%2C%20Gujarat%20382445",
+   "sortOrder": 5147
+  },
+  {
+   "legId": "A32",
+   "id": "A32-g-s-printers",
+   "name": "G S Printers",
+   "addr": "Police Station, 858, Railway Station Road, behind Prem Conductor, near Vatva, Vatva, Ahmedabad, Gujarat 382445",
+   "makes": "Plastic bags, LDPE poly bags and printed pouches",
+   "src": "https://www.indiamart.com/gsprinters/profile.html",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 74054 81352",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic bags, LDPE poly bags and printed pouches; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=G%20S%20Printers%2C%20Police%20Station%2C%20858%2C%20Railway%20Station%20Road%2C%20behind%20Prem%20Conductor%2C%20near%20Vatva%2C%20Vatva%2C%20Ahmedabad%2C%20Gujarat%20382445",
+   "sortOrder": 5148
+  },
+  {
+   "legId": "A32",
+   "id": "A32-vishva-plastics",
+   "name": "Vishva Plastics",
+   "addr": "Sharnam Estate, 8, 1, Anupam Cinema Rd, Khokhra, Ahmedabad, Gujarat 380021",
+   "makes": "Non-woven plastic bags",
+   "src": "https://www.tradeindia.com/vishva-plastics-8261139/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98250 47766",
+   "telLabel": "Call",
+   "link": "https://vishvaplastics.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: TradeIndia lists non-woven plastic bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Vishva%20Plastics%2C%20Sharnam%20Estate%2C%208%2C%201%2C%20Anupam%20Cinema%20Rd%2C%20Khokhra%2C%20Ahmedabad%2C%20Gujarat%20380021",
+   "sortOrder": 5149
+  },
+  {
+   "legId": "A32",
+   "id": "A32-sakar-plastic-manufacture",
+   "name": "Sakar plastic manufacture",
+   "addr": "no 16, Sahjanand Inplot, 2, opposit, near Bus Stop, near bus stand, Shaktikunj Society, Bapunagar, Ahmedabad, Gujarat 380024",
+   "makes": "Biodegradable and compostable bags",
+   "src": "https://www.sakarplastic.com/about.php",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists biodegradable and compostable bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sakar%20plastic%20manufacture%2C%20no%2016%2C%20Sahjanand%20Inplot%2C%202%2C%20opposit%2C%20near%20Bus%20Stop%2C%20near%20bus%20stand%2C%20Shaktikunj%20Society%2C%20Bapunagar%2C%20Ahmedabad%2C%20Gujarat%20380024",
+   "sortOrder": 5150
+  },
+  {
+   "legId": "A32",
+   "id": "A32-shivam-sales-and-plastic",
+   "name": "Shivam Sales and Plastic",
+   "addr": "50 mahaskti est, Naroda Rd, syam shikar, Ahmedabad, Gujarat 382345",
+   "makes": "Wet wipes lids, canisters, protein powder jars, and tablet containers",
+   "src": "https://in.linkedin.com/in/prashant-undhad-a9804a1b2",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 96381 44086",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: LinkedIn lists wet wipes lids, canisters, protein powder jars, and tablet containers; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shivam%20Sales%20and%20Plastic%2C%2050%20mahaskti%20est%2C%20Naroda%20Rd%2C%20syam%20shikar%2C%20Ahmedabad%2C%20Gujarat%20382345",
+   "sortOrder": 5151
+  },
+  {
+   "legId": "A32",
+   "id": "A32-megha-beverages",
+   "name": "Megha Beverages",
+   "addr": "Megha beverages, opp. Uttar Gujarat Estate, near Harji Desai ni chali, D Colony, Ahmedabad, Gujarat 382345",
+   "makes": "PET water, soda, juice and other plastic bottles",
+   "src": "https://meghabeverages.in/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 81600 23980",
+   "telLabel": "Call",
+   "link": "https://meghabeverages.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists PET water, soda, juice and other plastic bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Megha%20Beverages%2C%20Megha%20beverages%2C%20opp.%20Uttar%20Gujarat%20Estate%2C%20near%20Harji%20Desai%20ni%20chali%2C%20D%20Colony%2C%20Ahmedabad%2C%20Gujarat%20382345",
+   "sortOrder": 5152
+  },
+  {
+   "legId": "A32",
+   "id": "A32-hugehanu-global",
+   "name": "Hugehanu Global",
+   "addr": "Sarthak Ind. Park, 41, Nikol - Odhav Rd, near Torrent Power Substation, Srinath Nagar, Khodiar Nagar, Kathwada, Ahmedabad, Gujarat 382350",
+   "makes": "Disposable wine glasses, sipper glasses, and plastic food containers",
+   "src": "https://www.indiamart.com/hugehanuglobal/",
+   "tags": [
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists disposable wine glasses, sipper glasses, and plastic food containers; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hugehanu%20Global%2C%20Sarthak%20Ind.%20Park%2C%2041%2C%20Nikol%20-%20Odhav%20Rd%2C%20near%20Torrent%20Power%20Substation%2C%20Srinath%20Nagar%2C%20Khodiar%20Nagar%2C%20Kathwada%2C%20Ahmedabad%2C%20Gujarat%20382350",
+   "sortOrder": 5153
+  },
+  {
+   "legId": "A32",
+   "id": "A32-junior-toys",
+   "name": "Junior Toys",
+   "addr": "G I D C Industrial Area, Odhav, Ahmedabad, Gujarat 382415",
+   "makes": "Kids' bubble toys and bubble-stick toys",
+   "src": "https://www.indiamart.com/bio-plast-india/testimonial.html",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "link": "https://instagram.com/kiddiez_toy?utm_source=qr&igshid=MzNlNGNkZWQ4Mg%3D%3D",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists kids' bubble toys and bubble-stick toys; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Junior%20Toys%2C%20G%20I%20D%20C%20Industrial%20Area%2C%20Odhav%2C%20Ahmedabad%2C%20Gujarat%20382415",
+   "sortOrder": 5154
+  },
+  {
+   "legId": "A32",
+   "id": "A32-hemant-plast",
+   "name": "Hemant plast",
+   "addr": "2M94+JFF, G I D C Industrial Area, Odhav, Ahmedabad, Gujarat 382415",
+   "makes": "Plastic jars, containers, planters, bowls, mugs and buckets",
+   "src": "https://www.indiamart.com/hemant-plast/aboutus.html",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic jars, containers, planters, bowls, mugs and buckets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hemant%20plast%2C%202M94%2BJFF%2C%20G%20I%20D%20C%20Industrial%20Area%2C%20Odhav%2C%20Ahmedabad%2C%20Gujarat%20382415",
+   "sortOrder": 5155
+  },
+  {
+   "legId": "A32",
+   "id": "A32-zadoli",
+   "name": "Zadoli",
+   "addr": "14,15, Jagannath Estate, Near, Odhav Rd, opp. Gangotri Estate, Odhav, Ahmedabad, Gujarat 382415",
+   "makes": "Household plastic products, including lunch boxes, soap cases, and ice trays",
+   "src": "https://zadoli.in/about-us/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 95121 35085",
+   "telLabel": "Call",
+   "link": "http://zadoli.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists household plastic products, including lunch boxes, soap cases, and ice trays; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Zadoli%2C%2014%2C15%2C%20Jagannath%20Estate%2C%20Near%2C%20Odhav%20Rd%2C%20opp.%20Gangotri%20Estate%2C%20Odhav%2C%20Ahmedabad%2C%20Gujarat%20382415",
+   "sortOrder": 5156
+  },
+  {
+   "legId": "A32",
+   "id": "A32-rajnish-bio-green",
+   "name": "Rajnish Bio Green",
+   "addr": "Survey number, Bhagwati Nagar, 65 to 71, nr. Nice wood Factory, Odhav Industrial Estate, Nikol, Kathwada, Ahmedabad, Gujarat 382430",
+   "makes": "Biodegradable bags",
+   "src": "https://rajanishbiogreen.com/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 79846 24371",
+   "telLabel": "Call",
+   "link": "http://rajanishbiogreen.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists biodegradable bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rajnish%20Bio%20Green%2C%20Survey%20number%2C%20Bhagwati%20Nagar%2C%2065%20to%2071%2C%20nr.%20Nice%20wood%20Factory%2C%20Odhav%20Industrial%20Estate%2C%20Nikol%2C%20Kathwada%2C%20Ahmedabad%2C%20Gujarat%20382430",
+   "sortOrder": 5157
+  },
+  {
+   "legId": "A32",
+   "id": "A32-grace-polypack",
+   "name": "Grace Polypack",
+   "addr": "A-102, 1 St Floor, Nilkanth Arcade, Kathwada-Singarva Rd, nr. Bank Of Baroda, near Kathwada GIDC, Kathwada GIDC, Odhav Industrial Estate, Odhav, Ahmedabad, Kathwada, Gujarat 382430",
+   "makes": "BOPP bags and HDPE woven bags",
+   "src": "https://www.indiamart.com/gracepolypack/profile.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94267 22472",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists BOPP bags and HDPE woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Grace%20Polypack%2C%20A-102%2C%201%20St%20Floor%2C%20Nilkanth%20Arcade%2C%20Kathwada-Singarva%20Rd%2C%20nr.%20Bank%20Of%20Baroda%2C%20near%20Kathwada%20GIDC%2C%20Kathwada%20GIDC%2C%20Odhav%20Industrial%20Estate%2C%20Odhav%2C%20Ahmedabad%2C%20Kathwada%2C%20Gujarat%20382430",
+   "sortOrder": 5158
+  },
+  {
+   "legId": "A33",
+   "id": "A33-one-mew-polyfilm-pvt-ltd",
+   "name": "ONE MEW Polyfilm Pvt. Ltd.",
+   "addr": "shed no 453, Gopal charan, Takl-Daskroi, Road no.14, bakrol road, Bakrol, estate, Kanbha, Ahmedabad, Gujarat 382430",
+   "makes": "LDPE/LLDPE liner bags and poly bags",
+   "src": "https://onemewpolyfilm.in/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98250 23135",
+   "telLabel": "Call",
+   "link": "https://onemewpolyfilm.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists LDPE/LLDPE liner bags and poly bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ONE%20MEW%20Polyfilm%20Pvt.%20Ltd.%2C%20shed%20no%20453%2C%20Gopal%20charan%2C%20Takl-Daskroi%2C%20Road%20no.14%2C%20bakrol%20road%2C%20Bakrol%2C%20estate%2C%20Kanbha%2C%20Ahmedabad%2C%20Gujarat%20382430",
+   "sortOrder": 5159
+  },
+  {
+   "legId": "A33",
+   "id": "A33-krishna-plastech",
+   "name": "Krishna Plastech",
+   "addr": "PLOT NO 11, TRIBHOVAN ESTATE, Rd Number 8, opp. MARUTI WAY, BRIDGE, Kathwada GIDC, Kathwada, Gujarat 382430",
+   "makes": "Plastic water jars, water campers, bottles, and thermoware water jugs",
+   "src": "https://www.kulex.in/",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98981 39136",
+   "telLabel": "Call",
+   "link": "http://kulex.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plastic water jars, water campers, bottles, and thermoware water jugs; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Plastech%2C%20PLOT%20NO%2011%2C%20TRIBHOVAN%20ESTATE%2C%20Rd%20Number%208%2C%20opp.%20MARUTI%20WAY%2C%20BRIDGE%2C%20Kathwada%20GIDC%2C%20Kathwada%2C%20Gujarat%20382430",
+   "sortOrder": 5160
+  },
+  {
+   "legId": "A33",
+   "id": "A33-parth-poly-print",
+   "name": "Parth Poly Print",
+   "addr": "Plot No. 57 , Road No. 5/B, Sardar Patel Ring Rd, Kathwada GIDC, Ahmedabad, Gujarat 382430",
+   "makes": "Disposable cups and glasses",
+   "src": "https://parthpolyprint.com/",
+   "tags": [
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99137 57708",
+   "telLabel": "Call",
+   "link": "http://www.parthpolyprint.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists disposable cups and glasses; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Parth%20Poly%20Print%2C%20Plot%20No.%2057%20%2C%20Road%20No.%205/B%2C%20Sardar%20Patel%20Ring%20Rd%2C%20Kathwada%20GIDC%2C%20Ahmedabad%2C%20Gujarat%20382430",
+   "sortOrder": 5161
+  },
+  {
+   "legId": "A33",
+   "id": "A33-themex-industries",
+   "name": "Themex Industries",
+   "addr": "Rd Number 5, Kathwada GIDC, Odhav Industrial Estate, Odhav, Ahmedabad, Kathwada, Gujarat 382430",
+   "makes": "Plastic laundry baskets, stools, buckets, mugs and storage bins",
+   "src": "https://www.indiamart.com/themex-industries/aboutus.html",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 96626 48816",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic laundry baskets, stools, buckets, mugs and storage bins; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Themex%20Industries%2C%20Rd%20Number%205%2C%20Kathwada%20GIDC%2C%20Odhav%20Industrial%20Estate%2C%20Odhav%2C%20Ahmedabad%2C%20Kathwada%2C%20Gujarat%20382430",
+   "sortOrder": 5162
+  },
+  {
+   "legId": "A33",
+   "id": "A33-giant-engineers-swastik-foil",
+   "name": "Giant Engineers (Swastik Foil)",
+   "addr": "Shed No. 82, Shreenath Ind. Park, Singarwa - Bhuvaladi Rd, nr. Hinglaj Mata mandir, Kathwada, Ahmedabad, Gujarat 382430",
+   "makes": "Non-woven grocery bags",
+   "src": "https://www.indiamart.com/giantengineers/aboutus.html",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 63511 38664",
+   "telLabel": "Call",
+   "link": "https://giantengineers.netlify.app/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists non-woven grocery bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Giant%20Engineers%20%28Swastik%20Foil%29%2C%20Shed%20No.%2082%2C%20Shreenath%20Ind.%20Park%2C%20Singarwa%20-%20Bhuvaladi%20Rd%2C%20nr.%20Hinglaj%20Mata%20mandir%2C%20Kathwada%2C%20Ahmedabad%2C%20Gujarat%20382430",
+   "sortOrder": 5163
+  },
+  {
+   "legId": "A33",
+   "id": "A33-crio-toys-pvt-ltd",
+   "name": "Crio Toys PVT LTD",
+   "addr": "118, KALP BUSINESS PARK Near Kia Showroom, Kathwada - Nikol Cross, Road, Sardar Patel Ring Rd, Nikol, Ahmedabad, Gujarat 382415",
+   "makes": "Toys",
+   "src": "https://www.justdial.com/Ahmedabad/Crio-Toys-Pvt-Ltd-Near-Kia-Showroom-Nikol-Gam/079PXX79-XX79-240805180806-Z8R7_BZDET",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "link": "https://www.criotoystudio.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists toys; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Crio%20Toys%20PVT%20LTD%2C%20118%2C%20KALP%20BUSINESS%20PARK%20Near%20Kia%20Showroom%2C%20Kathwada%20-%20Nikol%20Cross%2C%20Road%2C%20Sardar%20Patel%20Ring%20Rd%2C%20Nikol%2C%20Ahmedabad%2C%20Gujarat%20382415",
+   "sortOrder": 5164
+  },
+  {
+   "legId": "A33",
+   "id": "A33-hk-packaging",
+   "name": "HK Packaging",
+   "addr": "107, Rashmi growth hub 2, Near, Sardar Patel Ring Rd, opp. Vishal 111 Industrial Park, Odhav Industrial Estate, Odhav, Ahmedabad, Gujarat 382415",
+   "makes": "White polypropylene woven sacks and HDPE printed laminated bags",
+   "src": "https://www.indiamart.com/hkpackaging/profile.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 97272 89398",
+   "telLabel": "Call",
+   "link": "https://www.hkpackaging.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists white polypropylene woven sacks and HDPE printed laminated bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=HK%20Packaging%2C%20107%2C%20Rashmi%20growth%20hub%202%2C%20Near%2C%20Sardar%20Patel%20Ring%20Rd%2C%20opp.%20Vishal%20111%20Industrial%20Park%2C%20Odhav%20Industrial%20Estate%2C%20Odhav%2C%20Ahmedabad%2C%20Gujarat%20382415",
+   "sortOrder": 5165
+  },
+  {
+   "legId": "A33",
+   "id": "A33-abc-toys-industries",
+   "name": "ABC Toys Industries",
+   "addr": "Gopinath Industrial Park, 19, Bakrol Bujrang, Gujarat 382430",
+   "makes": "Wheeled toys, including plastic bicycles and tricycles",
+   "src": "https://www.thecompanycheck.com/org/abc-toys-industries/f8ca4c8057",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists wheeled toys, including plastic bicycles and tricycles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ABC%20Toys%20Industries%2C%20Gopinath%20Industrial%20Park%2C%2019%2C%20Bakrol%20Bujrang%2C%20Gujarat%20382430",
+   "sortOrder": 5166
+  },
+  {
+   "legId": "A33",
+   "id": "A33-leaf-bio-bagz",
+   "name": "Leaf Bio Bagz",
+   "addr": "oop.unja, raipur transport, 74, Shreeji charan industrial park, Bakrol Bujrang, Ahmedabad, Gujarat 382430",
+   "makes": "Grocery, carry, garbage, and shopping bags",
+   "src": "https://www.indiamart.com/leaf-bio-bagz/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 90676 74406",
+   "telLabel": "Call",
+   "link": "http://www.leafbiobagz.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists grocery, carry, garbage, and shopping bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Leaf%20Bio%20Bagz%2C%20oop.unja%2C%20raipur%20transport%2C%2074%2C%20Shreeji%20charan%20industrial%20park%2C%20Bakrol%20Bujrang%2C%20Ahmedabad%2C%20Gujarat%20382430",
+   "sortOrder": 5167
+  },
+  {
+   "legId": "A33",
+   "id": "A33-happy-toys-industries",
+   "name": "Happy Toys Industries",
+   "addr": "Gopalcharan Industrial Sopan, 3, Bakrol Bujrang, Ahmedabad, Gujarat 382430",
+   "makes": "Kids toys, including plastic ride-on toys",
+   "src": "https://www.indiamart.com/happy-toys-industry/",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists kids toys, including plastic ride-on toys; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Happy%20Toys%20Industries%2C%20Gopalcharan%20Industrial%20Sopan%2C%203%2C%20Bakrol%20Bujrang%2C%20Ahmedabad%2C%20Gujarat%20382430",
+   "sortOrder": 5168
+  },
+  {
+   "legId": "A33",
+   "id": "A33-sahara-industries",
+   "name": "Sahara Industries",
+   "addr": "Plot no : 14,15 Parmeshwar industrial park , Nr Ambe mataji temple, vanch- Dhamatvan road Dhamatvan, Ahmedabad, Gujarat 382435",
+   "makes": "Plastic ghamelas and buckets",
+   "src": "https://www.veerenterprise.in/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 97263 70383",
+   "telLabel": "Call",
+   "link": "https://www.veerenterprise.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plastic ghamelas and buckets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sahara%20Industries%2C%20Plot%20no%20%3A%2014%2C15%20Parmeshwar%20industrial%20park%20%2C%20Nr%20Ambe%20mataji%20temple%2C%20vanch-%20Dhamatvan%20road%20Dhamatvan%2C%20Ahmedabad%2C%20Gujarat%20382435",
+   "sortOrder": 5169
+  },
+  {
+   "legId": "A33",
+   "id": "A33-hifi-plastic-toys-industry",
+   "name": "Hifi Plastic Toys Industry",
+   "addr": "Ganesha industrial park, Plot No 14, Indore - Ahmedabad Hwy, Kuha, Gujarat 382433",
+   "makes": "Plastic toys, including push toys and kids' toy sets",
+   "src": "https://www.indiamart.com/hifi-plastic-toys-industry/aboutus.html",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 86106 78712",
+   "telLabel": "Call",
+   "link": "https://hifi-plastic-toys.grexa.site/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic toys, including push toys and kids' toy sets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hifi%20Plastic%20Toys%20Industry%2C%20Ganesha%20industrial%20park%2C%20Plot%20No%2014%2C%20Indore%20-%20Ahmedabad%20Hwy%2C%20Kuha%2C%20Gujarat%20382433",
+   "sortOrder": 5170
+  },
+  {
+   "legId": "A34",
+   "id": "A34-v-s-toy-industries",
+   "name": "V S TOY Industries",
+   "addr": "63,64, KALPATARU INDUSTIRAL PARK, 62, Indore - Ahmedabad Hwy, Chandial, Gujarat 382433",
+   "makes": "Toy trucks, board games and accessories",
+   "src": "https://www.indiamart.com/company/220150815/",
+   "tags": [
+    {
+     "t": "Toys",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94499 61810",
+   "telLabel": "Call",
+   "link": "https://leemotoys.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists toy trucks, board games and accessories; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=V%20S%20TOY%20Industries%2C%2063%2C64%2C%20KALPATARU%20INDUSTIRAL%20PARK%2C%2062%2C%20Indore%20-%20Ahmedabad%20Hwy%2C%20Chandial%2C%20Gujarat%20382433",
+   "sortOrder": 5171
+  },
+  {
+   "legId": "A34",
+   "id": "A34-plasto-tech-containers",
+   "name": "Plasto Tech Containers",
+   "addr": "SURVEY NO 377, PLOT NO. 4 & 5, PUMPING STATION, DIST:, near JALUNDRA, near RAJASHREE FARM, Zak, Gandhinagar, Gujarat 382305",
+   "makes": "Plastic containers and bottles",
+   "src": "https://www.exportersindia.com/plasto-tech-containers/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94080 58804",
+   "telLabel": "Call",
+   "link": "http://www.plastotechcontainer.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: ExportersIndia lists plastic containers and bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Plasto%20Tech%20Containers%2C%20SURVEY%20NO%20377%2C%20PLOT%20NO.%204%20%26%205%2C%20PUMPING%20STATION%2C%20DIST%3A%2C%20near%20JALUNDRA%2C%20near%20RAJASHREE%20FARM%2C%20Zak%2C%20Gandhinagar%2C%20Gujarat%20382305",
+   "sortOrder": 5172
+  },
+  {
+   "legId": "A34",
+   "id": "A34-isb-exim-pvt-ltd",
+   "name": "ISB Exim Pvt. LTD",
+   "addr": "Survey No. 221, Shade No - 8, Ashutosh Industrial Estate, Zank, Dahegam, Gujarat 382305",
+   "makes": "FIBC bags and HDPE/PP woven bags",
+   "src": "https://isbexim.com/about-us/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 70464 68484",
+   "telLabel": "Call",
+   "link": "http://isbexim.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists FIBC bags and HDPE/PP woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ISB%20Exim%20Pvt.%20LTD%2C%20Survey%20No.%20221%2C%20Shade%20No%20-%208%2C%20Ashutosh%20Industrial%20Estate%2C%20Zank%2C%20Dahegam%2C%20Gujarat%20382305",
+   "sortOrder": 5173
+  },
+  {
+   "legId": "A35",
+   "id": "A35-shree-sadhi-karupa",
+   "name": "Shree Sadhi Karupa",
+   "addr": "1306-1 / 2, GIDC, Phase 4, Naroda, Ahmedabad, Gujarat 382330",
+   "makes": "Woven bags, woven sacks and paper-laminated bags",
+   "src": "http://woven-fabric.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98250 71750",
+   "telLabel": "Call",
+   "link": "http://woven-fabric.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists woven bags, woven sacks and paper-laminated bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Sadhi%20Karupa%2C%201306-1%20/%202%2C%20GIDC%2C%20Phase%204%2C%20Naroda%2C%20Ahmedabad%2C%20Gujarat%20382330",
+   "sortOrder": 5174
+  },
+  {
+   "legId": "A35",
+   "id": "A35-clear-plast",
+   "name": "Clear Plast",
+   "addr": "3, Naroda GIDC Rd, Naroda, Ahmedabad, Gujarat 382330",
+   "makes": "PET jars and plastic bottles",
+   "src": "https://www.indiamart.com/clear-plast-container/profile.html",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PET jars and plastic bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Clear%20Plast%2C%203%2C%20Naroda%20GIDC%20Rd%2C%20Naroda%2C%20Ahmedabad%2C%20Gujarat%20382330",
+   "sortOrder": 5175
+  },
+  {
+   "legId": "A35",
+   "id": "A35-anin-packaging",
+   "name": "Anin Packaging",
+   "addr": "8/9/10/11, Ganga Estate B/H. Kachchh Samaj Wadi, Naroda, Ahmedabad, Gujarat 382330",
+   "makes": "PP bags and LDPE plastic bags",
+   "src": "https://www.indiamart.com/anin-packaging/aboutus.html",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98252 34842",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists PP bags and LDPE plastic bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Anin%20Packaging%2C%208/9/10/11%2C%20Ganga%20Estate%20B/H.%20Kachchh%20Samaj%20Wadi%2C%20Naroda%2C%20Ahmedabad%2C%20Gujarat%20382330",
+   "sortOrder": 5176
+  },
+  {
+   "legId": "A35",
+   "id": "A35-greenevon-bio-pvt-ltd-plantstiks",
+   "name": "Greenevon Bio Pvt. Ltd. (Plantstiks)",
+   "addr": "Office no. 3, Cradle EDII, Bhat Cir, Gandhinagar, Bhat, Ahmedabad, Gujarat 382428",
+   "makes": "Plant-based bottles and caps",
+   "src": "https://madeforplanet.com/resource/greenevon",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 93139 38006",
+   "telLabel": "Call",
+   "link": "https://www.plantstiksinternational.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plant-based bottles and caps; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Greenevon%20Bio%20Pvt.%20Ltd.%20%28Plantstiks%29%2C%20Office%20no.%203%2C%20Cradle%20EDII%2C%20Bhat%20Cir%2C%20Gandhinagar%2C%20Bhat%2C%20Ahmedabad%2C%20Gujarat%20382428",
+   "sortOrder": 5177
+  },
+  {
+   "legId": "A35",
+   "id": "A35-jiro-international",
+   "name": "Jiro International",
+   "addr": "C/305, Kameshwar Annexe, Motera Stadium Rd, opposite Sangath-2, Parvati Nagar, Acher, Ahmedabad, Gujarat 380005",
+   "makes": "Compostable and biodegradable carry bags",
+   "src": "https://jiro.co.in/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 88663 32974",
+   "telLabel": "Call",
+   "link": "https://jiro.co.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists compostable and biodegradable carry bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Jiro%20International%2C%20C/305%2C%20Kameshwar%20Annexe%2C%20Motera%20Stadium%20Rd%2C%20opposite%20Sangath-2%2C%20Parvati%20Nagar%2C%20Acher%2C%20Ahmedabad%2C%20Gujarat%20380005",
+   "sortOrder": 5178
+  },
+  {
+   "legId": "A35",
+   "id": "A35-adsum-eco-solution-pvt-ltd",
+   "name": "Adsum Eco Solution Pvt Ltd",
+   "addr": "North Plaza, 906, Sarkhej - Gandhinagar Hwy, near 4d square mall, Vistat, Ahmedabad, Gujarat 380005",
+   "makes": "Biodegradable and compostable carry bags",
+   "src": "https://in.linkedin.com/company/adsum-eco-solution-pvt-ltd",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 79909 26970",
+   "telLabel": "Call",
+   "link": "http://www.adsumindia.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: LinkedIn lists biodegradable and compostable carry bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Adsum%20Eco%20Solution%20Pvt%20Ltd%2C%20North%20Plaza%2C%20906%2C%20Sarkhej%20-%20Gandhinagar%20Hwy%2C%20near%204d%20square%20mall%2C%20Vistat%2C%20Ahmedabad%2C%20Gujarat%20380005",
+   "sortOrder": 5179
+  },
+  {
+   "legId": "A35",
+   "id": "A35-anirudh-agro-industries",
+   "name": "Anirudh Agro Industries",
+   "addr": "UNDERBRIDGE, MANSAROVAR NEXT TO RETINA FOUNDATION OPP SHIVALIK ENCLAVE, nr. SHAHIBAUG, Shahibag, Ahmedabad, Gujarat 380004",
+   "makes": "Plastic / PP tea cups",
+   "src": "https://www.anirudhagroindustries.com/product-category/paper-cup/tea-cup/",
+   "tags": [
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 97275 48440",
+   "telLabel": "Call",
+   "link": "https://www.anirudhagroindustries.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists plastic / PP tea cups; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Anirudh%20Agro%20Industries%2C%20UNDERBRIDGE%2C%20MANSAROVAR%20NEXT%20TO%20RETINA%20FOUNDATION%20OPP%20SHIVALIK%20ENCLAVE%2C%20nr.%20SHAHIBAUG%2C%20Shahibag%2C%20Ahmedabad%2C%20Gujarat%20380004",
+   "sortOrder": 5180
+  },
+  {
+   "legId": "A35",
+   "id": "A35-laxmi-bio-tech",
+   "name": "Laxmi Bio Tech",
+   "addr": "Abhishek estate, E-26, Jahangirpura, Asarwa, Ahmedabad, Gujarat 380016",
+   "makes": "Non-woven carry, D-cut, U-cut and W-cut bags",
+   "src": "https://www.laxmibiotech.com/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94286 88317",
+   "telLabel": "Call",
+   "link": "http://www.laxmibiotech.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists non-woven carry, D-cut, U-cut and W-cut bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Laxmi%20Bio%20Tech%2C%20Abhishek%20estate%2C%20E-26%2C%20Jahangirpura%2C%20Asarwa%2C%20Ahmedabad%2C%20Gujarat%20380016",
+   "sortOrder": 5181
+  },
+  {
+   "legId": "A35",
+   "id": "A35-knack-packaging-limited",
+   "name": "Knack Packaging Limited",
+   "addr": "Third Floor, Kalasagar Mall, 330/A, opp. Saibaba Temple, near Satadhar Cross Roads, Ghatlodiya, Ahmedabad, Gujarat 380061",
+   "makes": "PE/PP woven fabrics and bags, including printed and laminated PP woven bags",
+   "src": "http://www.knackpackaging.com/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 79 2745 1130",
+   "telLabel": "Call",
+   "link": "http://www.knackpackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists PE/PP woven fabrics and bags, including printed and laminated PP woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Knack%20Packaging%20Limited%2C%20Third%20Floor%2C%20Kalasagar%20Mall%2C%20330/A%2C%20opp.%20Saibaba%20Temple%2C%20near%20Satadhar%20Cross%20Roads%2C%20Ghatlodiya%2C%20Ahmedabad%2C%20Gujarat%20380061",
+   "sortOrder": 5182
+  },
+  {
+   "legId": "A35",
+   "id": "A35-gujarat-raffia-industries-limited",
+   "name": "Gujarat Raffia Industries Limited",
+   "addr": "TITANIUM SQUARE, C-401, Sarkhej - Gandhinagar Hwy, Patel Society, CrossRoad, Thaltej, Ahmedabad, Gujarat 380054",
+   "makes": "HDPE bags and PP bags",
+   "src": "https://www.indiamart.com/gujarat-raffia-inds-ltd/aboutus.html",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "link": "https://www.griltarp.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists HDPE bags and PP bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gujarat%20Raffia%20Industries%20Limited%2C%20TITANIUM%20SQUARE%2C%20C-401%2C%20Sarkhej%20-%20Gandhinagar%20Hwy%2C%20Patel%20Society%2C%20CrossRoad%2C%20Thaltej%2C%20Ahmedabad%2C%20Gujarat%20380054",
+   "sortOrder": 5183
+  },
+  {
+   "legId": "A35",
+   "id": "A35-shubh-propack-pvt-ltd",
+   "name": "Shubh ProPack Pvt. Ltd.",
+   "addr": "A-Square, KAVERI SANGAM, FF/4, near Shilaj Circle, above SBI Bank, Shilaj, Ahmedabad, Gujarat 380059",
+   "makes": "Cosmetic jars and primary packaging containers",
+   "src": "https://www.shubhpack.com/",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 99984 41845",
+   "telLabel": "Call",
+   "link": "https://www.shubhpack.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists cosmetic jars and primary packaging containers; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shubh%20ProPack%20Pvt.%20Ltd.%2C%20A-Square%2C%20KAVERI%20SANGAM%2C%20FF/4%2C%20near%20Shilaj%20Circle%2C%20above%20SBI%20Bank%2C%20Shilaj%2C%20Ahmedabad%2C%20Gujarat%20380059",
+   "sortOrder": 5184
+  },
+  {
+   "legId": "A35",
+   "id": "A35-multipack-plastic-industries",
+   "name": "Multipack Plastic Industries",
+   "addr": "H-701, Titanium City Centre 100 Feet Road, Anand Nagar Rd, Satellite, Ahmedabad, Gujarat 380015",
+   "makes": "PP woven bags and FIBC bags",
+   "src": "https://www.tradeindia.com/multipack-plastic-industries-32563670/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 97242 52421",
+   "telLabel": "Call",
+   "link": "http://www.multipackglobal.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: TradeIndia lists PP woven bags and FIBC bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Multipack%20Plastic%20Industries%2C%20H-701%2C%20Titanium%20City%20Centre%20100%20Feet%20Road%2C%20Anand%20Nagar%20Rd%2C%20Satellite%2C%20Ahmedabad%2C%20Gujarat%20380015",
+   "sortOrder": 5185
+  },
+  {
+   "legId": "A35",
+   "id": "A35-innovana-impex",
+   "name": "Innovana Impex",
+   "addr": "OFFICE, 3, Jivraj Park Vejalpur Rd, above GTPL OFFICE, near Ashapura Tample, Kadambari Society, Vibhavari Society, Jivraj Park, Ahmedabad, Gujarat 380051",
+   "makes": "Non-woven bags, along with canvas, cotton, and jute bags",
+   "src": "https://www.indiamart.com/innovanaimpex/",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 95129 19262",
+   "telLabel": "Call",
+   "link": "https://www.innovanaimpex.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists non-woven bags, along with canvas, cotton, and jute bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Innovana%20Impex%2C%20OFFICE%2C%203%2C%20Jivraj%20Park%20Vejalpur%20Rd%2C%20above%20GTPL%20OFFICE%2C%20near%20Ashapura%20Tample%2C%20Kadambari%20Society%2C%20Vibhavari%20Society%2C%20Jivraj%20Park%2C%20Ahmedabad%2C%20Gujarat%20380051",
+   "sortOrder": 5186
+  },
+  {
+   "legId": "A35",
+   "id": "A35-aura-plast",
+   "name": "Aura Plast",
+   "addr": "Ujala Circle, 19 PRIME ESTATE, Sarkhej-Bavla Rd, near V TRANS, behind EKTA HOTEL, Ahmedabad, Gujarat 382210",
+   "makes": "Plastic crates and ABS letterboxes",
+   "src": "https://www.indiamart.com/aura-plast/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 63542 05465",
+   "telLabel": "Call",
+   "link": "http://www.auraplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic crates and ABS letterboxes; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Aura%20Plast%2C%20Ujala%20Circle%2C%2019%20PRIME%20ESTATE%2C%20Sarkhej-Bavla%20Rd%2C%20near%20V%20TRANS%2C%20behind%20EKTA%20HOTEL%2C%20Ahmedabad%2C%20Gujarat%20382210",
+   "sortOrder": 5187
+  },
+  {
+   "legId": "A36",
+   "id": "A36-gopala-polyplast-limited",
+   "name": "Gopala Polyplast Limited.",
+   "addr": "Santej - Vadsar Rd, Ahmedabad, Gujarat 382722",
+   "makes": "PP woven sacks and bulk plastic bags",
+   "src": "https://www.exportersindia.com/gopala-polyplast-limited/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "link": "http://www.gopalapolyplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: ExportersIndia lists PP woven sacks and bulk plastic bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gopala%20Polyplast%20Limited.%2C%20Santej%20-%20Vadsar%20Rd%2C%20Ahmedabad%2C%20Gujarat%20382722",
+   "sortOrder": 5188
+  },
+  {
+   "legId": "A36",
+   "id": "A36-super-plastech-industries",
+   "name": "Super Plastech Industries",
+   "addr": "Plot no - 59, GIDC Rd, G.I.D.C. Estate, Kalol, Gujarat 382725",
+   "makes": "Injection-moulded plastic tubs (ghamela)",
+   "src": "https://www.superplastech.co.in/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 95865 50300",
+   "telLabel": "Call",
+   "link": "http://superplastech.co.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists injection-moulded plastic tubs (ghamela); Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Super%20Plastech%20Industries%2C%20Plot%20no%20-%2059%2C%20GIDC%20Rd%2C%20G.I.D.C.%20Estate%2C%20Kalol%2C%20Gujarat%20382725",
+   "sortOrder": 5189
+  },
+  {
+   "legId": "A36",
+   "id": "A36-shri-mahadev-industries",
+   "name": "Shri Mahadev Industries",
+   "addr": "Adarsh Industrial Park, Chhatral, Gujarat 382729",
+   "makes": "Cosmetics bottles and plastic bottles",
+   "src": "https://shrimahadevindustries.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm maker",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists cosmetics bottles and plastic bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shri%20Mahadev%20Industries%2C%20Adarsh%20Industrial%20Park%2C%20Chhatral%2C%20Gujarat%20382729",
+   "sortOrder": 5190
+  },
+  {
+   "legId": "A36",
+   "id": "A36-hem-packaging",
+   "name": "Hem Packaging",
+   "addr": "nr. Water Tank, Plot No. 3353, Phase 4, GIDC Chhatral, Chhatral, Gujarat 382729",
+   "makes": "PP/HDPE woven BOPP bags",
+   "src": "https://www.instagram.com/packaginghem/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Instagram lists PP/HDPE woven BOPP bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hem%20Packaging%2C%20nr.%20Water%20Tank%2C%20Plot%20No.%203353%2C%20Phase%204%2C%20GIDC%20Chhatral%2C%20Chhatral%2C%20Gujarat%20382729",
+   "sortOrder": 5191
+  },
+  {
+   "legId": "A36",
+   "id": "A36-can-industries",
+   "name": "CAN Industries",
+   "addr": "PLOT No. 114, Phase 1, GIDC Chhatral, Chhatral, Gujarat 382729",
+   "makes": "RO water purifier and Aqua Grand cabinet bodies",
+   "src": "https://www.canindustries.co.in/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 96871 00651",
+   "telLabel": "Call",
+   "link": "https://www.canindustries.in/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists RO water purifier and Aqua Grand cabinet bodies; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=CAN%20Industries%2C%20PLOT%20No.%20114%2C%20Phase%201%2C%20GIDC%20Chhatral%2C%20Chhatral%2C%20Gujarat%20382729",
+   "sortOrder": 5192
+  },
+  {
+   "legId": "A36",
+   "id": "A36-kalpana-plast-industries",
+   "name": "Kalpana Plast Industries",
+   "addr": "Survey No-87, Parshwanath Industrial Estate, Plot No-G 6, Taluka, Phase 2, GIDC Chhatral, Chhatral, Gujarat 382729",
+   "makes": "Plastic dust pans and bath mugs",
+   "src": "https://www.indiamart.com/kalpanaplastindustries-chhatral/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 95602 60153",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic dust pans and bath mugs; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Kalpana%20Plast%20Industries%2C%20Survey%20No-87%2C%20Parshwanath%20Industrial%20Estate%2C%20Plot%20No-G%206%2C%20Taluka%2C%20Phase%202%2C%20GIDC%20Chhatral%2C%20Chhatral%2C%20Gujarat%20382729",
+   "sortOrder": 5193
+  },
+  {
+   "legId": "A37",
+   "id": "A37-aneeta-plastpack-llp",
+   "name": "Aneeta Plastpack LLP",
+   "addr": "A-29, GIDC Electronic Estate, Sector 25, Gandhinagar, Gujarat 382016",
+   "makes": "HDPE bottles",
+   "src": "https://www.indiamart.com/aneeta-plastpack-llp/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists HDPE bottles; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Aneeta%20Plastpack%20LLP%2C%20A-29%2C%20GIDC%20Electronic%20Estate%2C%20Sector%2025%2C%20Gandhinagar%2C%20Gujarat%20382016",
+   "sortOrder": 5194
+  },
+  {
+   "legId": "A37",
+   "id": "A37-vortex-technoplast-industries",
+   "name": "Vortex Technoplast Industries",
+   "addr": "E 213, GIDC Rd, Sector 26, Gandhinagar, Gujarat 382028",
+   "makes": "Plastic crates, dustbins, flower pots, tanks and pallets",
+   "src": "https://www.indiamart.com/vortextechnoplastindustries/about-us.html",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94092 90106",
+   "telLabel": "Call",
+   "link": "http://www.vortextechnoplast.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists plastic crates, dustbins, flower pots, tanks and pallets; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Vortex%20Technoplast%20Industries%2C%20E%20213%2C%20GIDC%20Rd%2C%20Sector%2026%2C%20Gandhinagar%2C%20Gujarat%20382028",
+   "sortOrder": 5195
+  },
+  {
+   "legId": "A37",
+   "id": "A37-dhrosubi",
+   "name": "Dhrosubi",
+   "addr": "Gujarat Garment Zone, B-03, nr. Hotel Management College, Koba, Gandhinagar, Gujarat 382426",
+   "makes": "Non-woven bags",
+   "src": "https://www.justdial.com/Gandhinagar-Gujarat/Dhrosubi-Non-Woven-Bags-Manufacturer-Near-Hotel-Management-College-Bhaijipura/9999PXX79-XX79-240827212626-A9G1_BZDET",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 91731 44109",
+   "telLabel": "Call",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: Justdial lists non-woven bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dhrosubi%2C%20Gujarat%20Garment%20Zone%2C%20B-03%2C%20nr.%20Hotel%20Management%20College%2C%20Koba%2C%20Gandhinagar%2C%20Gujarat%20382426",
+   "sortOrder": 5196
+  },
+  {
+   "legId": "A37",
+   "id": "A37-platinium-tie-up-pvt-ltd",
+   "name": "Platinium Tie-up Pvt Ltd",
+   "addr": "Sokali, Gujarat 382150",
+   "makes": "Garbage bags",
+   "src": "https://www.indiamart.com/platanium-tieup-ltd/",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 97373 87444",
+   "telLabel": "Call",
+   "link": "http://www.modernsacks.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: IndiaMART lists garbage bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Platinium%20Tie-up%20Pvt%20Ltd%2C%20Sokali%2C%20Gujarat%20382150",
+   "sortOrder": 5197
+  },
+  {
+   "legId": "A37",
+   "id": "A37-modweave-international-pvt-ltd",
+   "name": "Modweave International Pvt Ltd",
+   "addr": "Block no 264, Sokli, Viramgam, Gujarat 382150",
+   "makes": "FIBC and industrial packaging bags",
+   "src": "https://arvcompanies.com/modweave-international-pvt-ltd/",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 79 3533 3497",
+   "telLabel": "Call",
+   "link": "http://www.arvcompanies.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "fit": "good",
+   "why": "Checked 11/12/2026: its own website lists FIBC and industrial packaging bags; Google Maps gives this address.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Modweave%20International%20Pvt%20Ltd%2C%20Block%20no%20264%2C%20Sokli%2C%20Viramgam%2C%20Gujarat%20382150",
+   "sortOrder": 5198
   }
  ],
  "retired": [
