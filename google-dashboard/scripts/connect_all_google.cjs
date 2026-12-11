@@ -142,22 +142,22 @@ async function tryAddSearchConsoleViaADC() {
   }
 }
 
-// ── 3. CHECK RENDER DEPLOYMENT ──────────────────────────────────────────
-async function checkRenderDeployment() {
-  console.log('\n[3/3] Checking Render deployment...');
+// ── 3. CHECK THE LIVE API (Hostinger VPS) ───────────────────────────────
+async function checkLiveApi() {
+  console.log('\n[3/3] Checking the live API on the Hostinger VPS...');
   const https = require('https');
   
   return new Promise((resolve) => {
-    const req = https.get('https://whitedot-limex-backend.onrender.com/health', (res) => {
+    const req = https.get('https://api.whitedotindia.in/api/health', (res) => {
       let body = '';
       res.on('data', chunk => body += chunk);
       res.on('end', () => {
         try {
           const data = JSON.parse(body);
-          if (data.success) {
-            console.log('  ✅ Render backend is LIVE and healthy');
+          if (data.status === 'ok') {
+            console.log('  ✅ Live API (api.whitedotindia.in) is healthy');
           } else {
-            console.log('  ⚠️  Render backend responded but not healthy:', body);
+            console.log('  ⚠️  Live API responded but not healthy:', body);
           }
         } catch {
           console.log('  ⚠️  Unexpected response:', body);
@@ -166,11 +166,11 @@ async function checkRenderDeployment() {
       });
     });
     req.on('error', (e) => {
-      console.log(`  ❌ Render backend unreachable: ${e.message}`);
+      console.log(`  ❌ Live API unreachable: ${e.message}`);
       resolve(false);
     });
     req.setTimeout(10000, () => {
-      console.log('  ⚠️  Render backend timeout (may be spinning up on free tier)');
+      console.log('  ⚠️  Live API timed out');
       req.destroy();
       resolve(false);
     });
@@ -181,14 +181,14 @@ async function checkRenderDeployment() {
 async function main() {
   const ga4Ok = await testGA4();
   const gscOk = await connectSearchConsole();
-  await checkRenderDeployment();
+  const apiOk = await checkLiveApi();
 
   console.log('\n' + '='.repeat(60));
   console.log('  SUMMARY');
   console.log('='.repeat(60));
   console.log(`  GA4 Analytics:    ${ga4Ok ? '✅ Connected' : '❌ Not connected'}`);
   console.log(`  Search Console:   ${gscOk ? '✅ Connected' : '⚠️  Manual step needed (see above)'}`);
-  console.log(`  Render Backend:   ✅ Deployed`);
+  console.log(`  Live API (VPS):   ${apiOk ? '✅ Healthy' : '❌ Not reachable'}`);
   console.log('='.repeat(60));
 
   if (!gscOk) {
@@ -201,10 +201,10 @@ async function main() {
     console.log('');
   }
 
-  console.log('\n📋 RENDER ENV VAR (if not already set):');
+  console.log('\n📋 VPS ENV VAR (if not already set):');
   console.log('──────────────────────────────────────────');
-  console.log('Go to Render Dashboard → whitedot-limex-backend → Environment');
-  console.log('Set GOOGLE_SERVICE_ACCOUNT_JSON to the contents of your service account key file.');
+  console.log('On the Hostinger VPS, set GOOGLE_SERVICE_ACCOUNT_JSON in the backend .env');
+  console.log('to the contents of your service account key file, then restart the API.');
   console.log('');
 }
 
