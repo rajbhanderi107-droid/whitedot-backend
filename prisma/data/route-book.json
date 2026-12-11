@@ -2749,6 +2749,46 @@
    "belt": "Sanand-Viramgam Highway, Vasna-Iyava estates · 10/12/2026 · woven sacks, liners, pouches and bags",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Priyanka%20Carbon%20%26%20Chemicals%20Industries%20Pvt.%20Ltd.%2C%20193%2C%20Vasna-Iyava%20village%2C%20Sanand-Viramgam%20Highway%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382110&destination=Prabhu%20Krupa%20Packaging%2C%20Plot%206%2FB%2C%20Ajanta%20Industrial%20Estate%2C%20Vasna%20%28Iyava%29%2C%20Ta.%20Sanand%2C%20Ahmedabad%20382170",
    "sortOrder": 177
+  },
+  {
+   "id": "S28",
+   "familyId": "S",
+   "name": "Junagadh GIDC-2 & Sabalpur: new plastics makers from Google Maps",
+   "belt": "Junagadh GIDC-2, Sabalpur · 11/12/2026 · found on Google Maps, products to confirm on the call",
+   "nav": "",
+   "sortOrder": 178
+  },
+  {
+   "id": "S29",
+   "familyId": "S",
+   "name": "Junagadh city edge: Sukhpur, Makhiyala, Dolatpara, GIDC-1 and town",
+   "belt": "Junagadh outskirts and town · 11/12/2026 · found on Google Maps, products to confirm on the call",
+   "nav": "",
+   "sortOrder": 179
+  },
+  {
+   "id": "S30",
+   "familyId": "S",
+   "name": "Junagadh district towns: Keshod, Manavadar, Bhesan",
+   "belt": "Keshod, Manavadar, Bhesan · 11/12/2026 · found on Google Maps, products to confirm on the call",
+   "nav": "",
+   "sortOrder": 180
+  },
+  {
+   "id": "S31",
+   "familyId": "S",
+   "name": "Nearby Junagadh: Dhoraji GIDC",
+   "belt": "Dhoraji (Rajkot district), about 40 km from Junagadh · 11/12/2026 · found on Google Maps, products to confirm",
+   "nav": "",
+   "sortOrder": 181
+  },
+  {
+   "id": "S32",
+   "familyId": "S",
+   "name": "Nearby Junagadh: Upleta, Jetpur, Kutiyana",
+   "belt": "Upleta, Jetpur, Navi Sankali, Kutiyana · 11/12/2026 · found on Google Maps, products to confirm",
+   "nav": "",
+   "sortOrder": 182
   }
  ],
  "stops": [
@@ -70949,6 +70989,2413 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house cup forming and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Shreeji%20Packaging%2C%20Vapi%20396191%2C%20Gujarat"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-b-p-polymers",
+   "name": "B & P Polymers",
+   "addr": "Plot -6, Street No. 2, Jay Bhavani Estate, opposite GIDC-2, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Blow-moulded HDPE/PP bottles and containers.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5020,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=B%20%26%20P%20Polymers%2C%20Plot%20-6%2C%20Street%20No.%202%2C%20Jay%20Bhavani%20Estate%2C%20opposite%20GIDC-2%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-evergreen-polymers",
+   "name": "Evergreen Polymers",
+   "addr": "Junagadh, Gujarat",
+   "makes": "Blow-moulded HDPE/PP bottles and containers.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Address needed",
+     "c": "warn"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 94272 59820",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5021,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Evergreen%20Polymers%2C%20Junagadh%2C%20Gujarat"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-sarvoday-beverages",
+   "name": "Sarvoday Beverages",
+   "addr": "Plot No - 1610, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Packaged drinks maker; may blow its own bottles in-house.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 73838 85308",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5022,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Sarvoday%20Beverages%2C%20Plot%20No%20-%201610%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-shree-bhagwati-enterprise",
+   "name": "Shree Bhagwati Enterprise",
+   "addr": "Dolatpara, Plot No.219, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Blow-moulded HDPE/PP bottles and containers.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99250 32602",
+   "telLabel": "Call",
+   "link": "http://shreebhagwatienterprise.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5023,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Bhagwati%20Enterprise%2C%20Dolatpara%2C%20Plot%20No.219%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S30",
+   "id": "S30-hmc-paper-industry-bhesan",
+   "name": "HMC Paper Industry Bhesan",
+   "addr": "Krishna Industrial, Parab Road, Bhesan-362020 Tal:, Bhesan, Gujarat 362020",
+   "makes": "Paper cups and disposables (LIMEX can replace paper).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 81601 82020",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5024,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=HMC%20Paper%20Industry%20Bhesan%2C%20Krishna%20Industrial%2C%20Parab%20Road%2C%20Bhesan-362020%20Tal%3A%2C%20Bhesan%2C%20Gujarat%20362020"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-avkar-plastic-industries",
+   "name": "AVKAR PLASTIC INDUSTRIES",
+   "addr": "8, Gidc Phase 2, GIDC 2, Junagadh, Sukhpur, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5025,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=AVKAR%20PLASTIC%20INDUSTRIES%2C%208%2C%20Gidc%20Phase%202%2C%20GIDC%202%2C%20Junagadh%2C%20Sukhpur%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-hala-plastic",
+   "name": "Hala Plastic",
+   "addr": "HF7G+7F8, 1673, Gidc Phase 2, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5026,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Hala%20Plastic%2C%20HF7G%2B7F8%2C%201673%2C%20Gidc%20Phase%202%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-hanumant-plastic-industries",
+   "name": "HANUMANT PLASTIC INDUSTRIES",
+   "addr": "HFR6+8X, Junagadh, Sukhpur, Gujarat 362310",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    }
+   ],
+   "tel": "+91 98252 21584",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5027,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=HANUMANT%20PLASTIC%20INDUSTRIES%2C%20HFR6%2B8X%2C%20Junagadh%2C%20Sukhpur%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-ishwar-plastics-industries",
+   "name": "ISHWAR Plastics industries",
+   "addr": "HF7F+WR8, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5028,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ISHWAR%20Plastics%20industries%2C%20HF7F%2BWR8%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-jalaram-plastic-industries",
+   "name": "Jalaram Plastic industries",
+   "addr": "plot no. 303, Nr.Water tank,, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94282 42828",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5029,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Jalaram%20Plastic%20industries%2C%20plot%20no.%20303%2C%20Nr.Water%20tank%2C%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-lazmin-plastic",
+   "name": "Lazmin plastic",
+   "addr": "Plot no. 811, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 98252 22141",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5030,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Lazmin%20plastic%2C%20Plot%20no.%20811%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-paradise-plastic-products",
+   "name": "Paradise plastic products",
+   "addr": "1210, Gidc Phase 2, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5031,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Paradise%20plastic%20products%2C%201210%2C%20Gidc%20Phase%202%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-shiv-plastics-industries",
+   "name": "SHIV Plastics industries",
+   "addr": "HF7G+R36, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5032,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SHIV%20Plastics%20industries%2C%20HF7G%2BR36%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-ambit-polymers",
+   "name": "AMBIT POLYMERS",
+   "addr": "Bhesan chowkdi, near Annapurna Seeds, GIDC 2, Junagadh, Sukhpur, Gujarat 362310",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5033,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=AMBIT%20POLYMERS%2C%20Bhesan%20chowkdi%2C%20near%20Annapurna%20Seeds%2C%20GIDC%202%2C%20Junagadh%2C%20Sukhpur%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-ashirvad-industries",
+   "name": "Ashirvad Industries",
+   "addr": "Plot No.1711, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98799 09915",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5034,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ashirvad%20Industries%2C%20Plot%20No.1711%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-bharat-plastic",
+   "name": "Bharat plastic",
+   "addr": "Dolatpara, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5035,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bharat%20plastic%2C%20Dolatpara%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-datar-polymers",
+   "name": "Datar Polymers",
+   "addr": "GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5036,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Datar%20Polymers%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-falcon-plastic",
+   "name": "FALCON PLASTIC",
+   "addr": "Junagadh, Gujarat",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Address needed",
+     "c": "warn"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 88669 92999",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5037,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=FALCON%20PLASTIC%2C%20Junagadh%2C%20Gujarat"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-galaxy-manufacture",
+   "name": "Galaxy Manufacture",
+   "addr": "GIDC 2 plot no.1716, near navarang proteins, Sabalpur, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 97260 66180",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5038,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Galaxy%20Manufacture%2C%20GIDC%202%20plot%20no.1716%2C%20near%20navarang%20proteins%2C%20Sabalpur%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S30",
+   "id": "S30-gayatari-enterprise",
+   "name": "Gayatari Enterprise",
+   "addr": "F4RQ+MC2, Mitadi - Manavadar Rd, Bavavadi, Manavadar, Gujarat 362630",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5039,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gayatari%20Enterprise%2C%20F4RQ%2BMC2%2C%20Mitadi%20-%20Manavadar%20Rd%2C%20Bavavadi%2C%20Manavadar%2C%20Gujarat%20362630"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-gokul-polymers-process",
+   "name": "Gokul polymers & process",
+   "addr": "Dhoraji road , sukhpur, near vinay solvent, Junagadh, Gujarat 362310",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 83202 91398",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5040,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gokul%20polymers%20%26%20process%2C%20Dhoraji%20road%20%2C%20sukhpur%2C%20near%20vinay%20solvent%2C%20Junagadh%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-mizan-plastic",
+   "name": "Mizan plastic",
+   "addr": "GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5041,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mizan%20plastic%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-neom-polyplast",
+   "name": "NEOM POLYPLAST",
+   "addr": "Junagdh - Bhesan Rd, near vaku na, Junagadh, Kharachiya, Gujarat 362030",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5042,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=NEOM%20POLYPLAST%2C%20Junagdh%20-%20Bhesan%20Rd%2C%20near%20vaku%20na%2C%20Junagadh%2C%20Kharachiya%2C%20Gujarat%20362030"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-optex-industries",
+   "name": "OPTEX INDUSTRIES",
+   "addr": "Jai Industrial Park (Part-6, Plot no. 2, Dhoraji Rd, Hignway, Makhiyala, Junagadh, Gujarat 362310",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 92748 81757",
+   "telLabel": "Call",
+   "link": "http://www.optexindustries.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5043,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=OPTEX%20INDUSTRIES%2C%20Jai%20Industrial%20Park%20%28Part-6%2C%20Plot%20no.%202%2C%20Dhoraji%20Rd%2C%20Hignway%2C%20Makhiyala%2C%20Junagadh%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-patidar-products",
+   "name": "Patidar Products",
+   "addr": "Plot no. 1402, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5044,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Patidar%20Products%2C%20Plot%20no.%201402%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-perfect-plastics-industries",
+   "name": "Perfect Plastics industries",
+   "addr": "GIDC 1, Khwaja Nagar, Dolatpara, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 94277 36557",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5045,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Perfect%20Plastics%20industries%2C%20GIDC%201%2C%20Khwaja%20Nagar%2C%20Dolatpara%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-pride-polymers",
+   "name": "PRIDE POLYMERS",
+   "addr": "Jay Industrial park 19-D, Junagadh, Gujarat 362310",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99743 09570",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5046,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=PRIDE%20POLYMERS%2C%20Jay%20Industrial%20park%2019-D%2C%20Junagadh%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-radhe-plastic-industries",
+   "name": "Radhe Plastic Industries",
+   "addr": "Dhoraji Rd, near vinay solvent, Sukhpur, Junagadh, Gujarat 362310",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 76238 05856",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5047,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Radhe%20Plastic%20Industries%2C%20Dhoraji%20Rd%2C%20near%20vinay%20solvent%2C%20Sukhpur%2C%20Junagadh%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-raju-polymers",
+   "name": "Raju Polymers",
+   "addr": "Junagadh, Gujarat",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Address needed",
+     "c": "warn"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 90998 09037",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5048,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Raju%20Polymers%2C%20Junagadh%2C%20Gujarat"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-rameshwar-plastic-industries",
+   "name": "RAMESHWAR PLASTIC INDUSTRIES",
+   "addr": "HF98+27G, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 95093 94248",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5049,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=RAMESHWAR%20PLASTIC%20INDUSTRIES%2C%20HF98%2B27G%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-rudra-polymer",
+   "name": "Rudra polymer",
+   "addr": "HF69+3J4, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5050,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rudra%20polymer%2C%20HF69%2B3J4%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-trimurti-plastic",
+   "name": "Trimurti plastic",
+   "addr": "Trimurti plastic, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 87804 27022",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5051,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Trimurti%20plastic%2C%20Trimurti%20plastic%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-vijay-plastic-industry",
+   "name": "vijay plastic industry",
+   "addr": "807, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5052,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=vijay%20plastic%20industry%2C%20807%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-vivek-plastics",
+   "name": "Vivek Plastics",
+   "addr": "HF6C+FC5, Unnamed Road, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5053,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Vivek%20Plastics%2C%20HF6C%2BFC5%2C%20Unnamed%20Road%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-win-plastics-ind",
+   "name": "Win plastics Ind.",
+   "addr": "Junagadh, Gujarat",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Address needed",
+     "c": "warn"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 94287 06796",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5054,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Win%20plastics%20Ind.%2C%20Junagadh%2C%20Gujarat"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-arjun-packaging",
+   "name": "Arjun Packaging",
+   "addr": "PLOT NO 1208, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Thin-wall food containers (injection / thermoforming).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 94268 02888",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5055,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Arjun%20Packaging%2C%20PLOT%20NO%201208%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-natural-packaging",
+   "name": "Natural packaging",
+   "addr": "Ambavadi, Saibaba Society, Junagadh, Gujarat 362001",
+   "makes": "Packaging maker (type not listed).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99988 84781",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5056,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Natural%20packaging%2C%20Ambavadi%2C%20Saibaba%20Society%2C%20Junagadh%2C%20Gujarat%20362001"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-nissan-packaging-industries",
+   "name": "Nissan packaging industries",
+   "addr": "MG4P+WXJ, Junagadh, Gujarat 362315",
+   "makes": "Packaging maker (type not listed).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5057,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nissan%20packaging%20industries%2C%20MG4P%2BWXJ%2C%20Junagadh%2C%20Gujarat%20362315"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-radhe-krishna-industries",
+   "name": "Radhe Krishna Industries",
+   "addr": "Vadla Fatak, Vanthali Rd, Moti Palace Twp, Junagadh, Gujarat 362205",
+   "makes": "Packaging maker (type not listed).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5058,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Radhe%20Krishna%20Industries%2C%20Vadla%20Fatak%2C%20Vanthali%20Rd%2C%20Moti%20Palace%20Twp%2C%20Junagadh%2C%20Gujarat%20362205"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-radheshyam-packaging",
+   "name": "Radheshyam Packaging",
+   "addr": "HFMM+QV9, Sukhpur, Gujarat 362310",
+   "makes": "Thin-wall food containers (injection / thermoforming).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99984 38142",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5059,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Radheshyam%20Packaging%2C%20HFMM%2BQV9%2C%20Sukhpur%2C%20Gujarat%20362310"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-weston-packaging",
+   "name": "Weston Packaging",
+   "addr": "Plot No - 1659, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Packaging maker (type not listed).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 285 266 1384",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5060,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Weston%20Packaging%2C%20Plot%20No%20-%201659%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-nextstep-packaging-pvt-ltd",
+   "name": "NextStep Packaging Pvt. Ltd.",
+   "addr": "Plot No. - 1668, Apple Cool Industries, B B/h, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Plastic jars, bottles and containers.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 76000 43626",
+   "telLabel": "Call",
+   "link": "http://www.nextsteppackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5061,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=NextStep%20Packaging%20Pvt.%20Ltd.%2C%20Plot%20No.%20-%201668%2C%20Apple%20Cool%20Industries%2C%20B%20B/h%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-national-packaging",
+   "name": "National packaging",
+   "addr": "PLOT NO.1 AND 2, HDFC BANK STREET, opposite SAKKAR BAUG, near TVS SHOWROOM, Dolatpara, Junagadh, Gujarat 362037",
+   "makes": "Plastic jars and containers.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.nationalpackaging.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5062,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=National%20packaging%2C%20PLOT%20NO.1%20AND%202%2C%20HDFC%20BANK%20STREET%2C%20opposite%20SAKKAR%20BAUG%2C%20near%20TVS%20SHOWROOM%2C%20Dolatpara%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-pushti-international",
+   "name": "Pushti International",
+   "addr": "Central Plaza, Aangan Park, 113, Bypass Road, near Madhuram, Sri Nagar Society, Junagadh, Gujarat 362015",
+   "makes": "Plastic jars and containers.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 76006 17401",
+   "telLabel": "Call",
+   "link": "https://pushtiinternational.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5063,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pushti%20International%2C%20Central%20Plaza%2C%20Aangan%20Park%2C%20113%2C%20Bypass%20Road%2C%20near%20Madhuram%2C%20Sri%20Nagar%20Society%2C%20Junagadh%2C%20Gujarat%20362015"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-mastram-bioplast",
+   "name": "Mastram Bioplast",
+   "addr": "Junagadh, Gujarat",
+   "makes": "Bio-plastic carry bags.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Address needed",
+     "c": "warn"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 90815 01313",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5064,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mastram%20Bioplast%2C%20Junagadh%2C%20Gujarat"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-new-sagar-packaging-industries",
+   "name": "NEW SAGAR PACKAGING INDUSTRIES",
+   "addr": "Plot No.1716, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98255 92403",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5065,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=NEW%20SAGAR%20PACKAGING%20INDUSTRIES%2C%20Plot%20No.1716%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-pavan-bag",
+   "name": "Pavan Bag",
+   "addr": "Shyam B App, opp. Shidheswar Mahadev Mandir, Adarsh Nagar, Junagadh, Gujarat 362002",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98796 43868",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5066,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pavan%20Bag%2C%20Shyam%20B%20App%2C%20opp.%20Shidheswar%20Mahadev%20Mandir%2C%20Adarsh%20Nagar%2C%20Junagadh%2C%20Gujarat%20362002"
+  },
+  {
+   "legId": "S30",
+   "id": "S30-yasho-plast",
+   "name": "Yasho Plast",
+   "addr": "Junagadh Road, near Rajoo Engineers, Ratanpara, Manavadar, Gujarat 362630",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98258 20878",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5067,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Yasho%20Plast%2C%20Junagadh%20Road%2C%20near%20Rajoo%20Engineers%2C%20Ratanpara%2C%20Manavadar%2C%20Gujarat%20362630"
+  },
+  {
+   "legId": "S28",
+   "id": "S28-parth-poly-woven-pvt-ltd",
+   "name": "Parth Poly Woven Pvt Ltd",
+   "addr": "1601& 1602, Sabalpur, GIDC 2, Junagadh, Gujarat 362037",
+   "makes": "PP woven sacks / FIBC jumbo bags (tape line).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94267 17500",
+   "telLabel": "Call",
+   "link": "http://parthpoly.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5068,
+   "fit": "prime",
+   "why": "Found on Google Maps 11/12/2026 with its own website; a woven-sack plant in Junagadh GIDC-2.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Parth%20Poly%20Woven%20Pvt%20Ltd%2C%201601%26%201602%2C%20Sabalpur%2C%20GIDC%202%2C%20Junagadh%2C%20Gujarat%20362037"
+  },
+  {
+   "legId": "S30",
+   "id": "S30-kartavy-polytex-industries",
+   "name": "Kartavy Polytex Industries",
+   "addr": "Plot No. 3, Survey No. 38 Jayco Udhyog Nagar, Veraval Road Sondarda, Ta :, Keshod, Gujarat 362227",
+   "makes": "PP woven sacks / FIBC jumbo bags (tape line).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
+    }
+   ],
+   "tel": "+91 94274 33797",
+   "telLabel": "Call",
+   "link": "https://kartavypolytex.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5069,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026, listed as a manufacturer; confirm its products on the call.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Kartavy%20Polytex%20Industries%2C%20Plot%20No.%203%2C%20Survey%20No.%2038%20Jayco%20Udhyog%20Nagar%2C%20Veraval%20Road%20Sondarda%2C%20Ta%20%3A%2C%20Keshod%2C%20Gujarat%20362227"
+  },
+  {
+   "legId": "S29",
+   "id": "S29-gir-eco-enterprise",
+   "name": "Gir Eco enterprise",
+   "addr": "madhuram Ma Khodal, Greenville narsary, near vadala, fatak, Junagadh, Gujarat 362015",
+   "makes": "Non-woven PP fabric or bags.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99989 73909",
+   "telLabel": "Call",
+   "link": "https://gireco.in/#Home",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5070,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gir%20Eco%20enterprise%2C%20madhuram%20Ma%20Khodal%2C%20Greenville%20narsary%2C%20near%20vadala%2C%20fatak%2C%20Junagadh%2C%20Gujarat%20362015"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-aadhya-plastic",
+   "name": "AADHYA PLASTIC",
+   "addr": "P6FM+P99, Upleta, Isra, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5071,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=AADHYA%20PLASTIC%2C%20P6FM%2BP99%2C%20Upleta%2C%20Isra%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-archan-polyplast",
+   "name": "ARCHAN POLYPLAST",
+   "addr": "AT. TANASVA, Upleta, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5072,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ARCHAN%20POLYPLAST%2C%20AT.%20TANASVA%2C%20Upleta%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-asian-plastic-industries",
+   "name": "Asian plastic industries",
+   "addr": "Junagadh Rd, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5073,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Asian%20plastic%20industries%2C%20Junagadh%20Rd%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-darshan-plastic-industries",
+   "name": "Darshan Plastic Industries",
+   "addr": "Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99254 64707",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5074,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Darshan%20Plastic%20Industries%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-dhananjay-plastic-industries",
+   "name": "Dhananjay Plastic Industries",
+   "addr": "62, Gidc, Vegadi, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 90998 84916",
+   "telLabel": "Call",
+   "link": "https://dhananjayplasticindustries.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5075,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dhananjay%20Plastic%20Industries%2C%2062%2C%20Gidc%2C%20Vegadi%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-dhyey-polymers",
+   "name": "Dhyey Polymers",
+   "addr": "Junagadh Rd, opp. Dhorivav, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98986 76954",
+   "telLabel": "Call",
+   "link": "http://www.agriculturewires.com/",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5076,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dhyey%20Polymers%2C%20Junagadh%20Rd%2C%20opp.%20Dhorivav%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-giriraj-polymer",
+   "name": "Giriraj Polymer",
+   "addr": "Paiki 2, Giriraj Petrolium, Near, Plot No 1, opp. Rajani Tea, Navi Sankali, Gujarat 360360",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 84692 89188",
+   "telLabel": "Call",
+   "link": "https://girirajpoly.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5077,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Giriraj%20Polymer%2C%20Paiki%202%2C%20Giriraj%20Petrolium%2C%20Near%2C%20Plot%20No%201%2C%20opp.%20Rajani%20Tea%2C%20Navi%20Sankali%2C%20Gujarat%20360360"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-guru-ashish-plastic",
+   "name": "GURU ASHISH PLASTIC",
+   "addr": "Kohinoor way bridge, National high way, Near, Dhoraji Road, Upleta, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99136 88004",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5078,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=GURU%20ASHISH%20PLASTIC%2C%20Kohinoor%20way%20bridge%2C%20National%20high%20way%2C%20Near%2C%20Dhoraji%20Road%2C%20Upleta%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-j-s-plastic",
+   "name": "J.s.plastic",
+   "addr": "PCMM+6XJ, old road, Upleta, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 93754 12687",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5079,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=J.s.plastic%2C%20PCMM%2B6XJ%2C%20old%20road%2C%20Upleta%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-madhav-plastic",
+   "name": "Madhav Plastic",
+   "addr": "vadala road, near vijay oil mill, Sonal Nagar, Upleta, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99090 60600",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5080,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Madhav%20Plastic%2C%20vadala%20road%2C%20near%20vijay%20oil%20mill%2C%20Sonal%20Nagar%2C%20Upleta%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-narayan-polymers",
+   "name": "Narayan Polymers",
+   "addr": "Kanbapa hotel street, Junagadh Rd, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 76001 81712",
+   "telLabel": "Call",
+   "link": "https://www.narayanpolymers.com/",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5081,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Narayan%20Polymers%2C%20Kanbapa%20hotel%20street%2C%20Junagadh%20Rd%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-poonam-plastic-ind",
+   "name": "Poonam Plastic Ind",
+   "addr": "Opp dhorivav, Junagadh Rd, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 80 4547 5217",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5082,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Poonam%20Plastic%20Ind%2C%20Opp%20dhorivav%2C%20Junagadh%20Rd%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-pramukhman-polymers",
+   "name": "Pramukhman Polymers",
+   "addr": "Sojitra khandsari compound, Junagadh Rd, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 92650 05147",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5083,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pramukhman%20Polymers%2C%20Sojitra%20khandsari%20compound%2C%20Junagadh%20Rd%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-raghav-industries",
+   "name": "RAGHAV INDUSTRIES",
+   "addr": "khandsari compound, Shojitra, Junagadh Rd, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 94277 22398",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5084,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=RAGHAV%20INDUSTRIES%2C%20khandsari%20compound%2C%20Shojitra%2C%20Junagadh%20Rd%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-rudra-plastic",
+   "name": "Rudra plastic",
+   "addr": "Kutiyana, Gujarat 362650",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5085,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rudra%20plastic%2C%20Kutiyana%2C%20Gujarat%20362650"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-rushi-polymer",
+   "name": "RUSHI POLYMER",
+   "addr": "Junagadh Rd, near Asian pipe, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98793 14324",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5086,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=RUSHI%20POLYMER%2C%20Junagadh%20Rd%2C%20near%20Asian%20pipe%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-sanskar-polymers",
+   "name": "SANSKAR POLYMERS",
+   "addr": "Tanasava, road, chowkdi, Ganod, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5087,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SANSKAR%20POLYMERS%2C%20Tanasava%2C%20road%2C%20chowkdi%2C%20Ganod%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-shree-gurudevam-plastic",
+   "name": "SHREE GURUDEVAM PLASTIC",
+   "addr": "National highway, Dhoraji Road, Upleta, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 77790 91804",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5088,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SHREE%20GURUDEVAM%20PLASTIC%2C%20National%20highway%2C%20Dhoraji%20Road%2C%20Upleta%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-shree-momai-plastic-ind",
+   "name": "Shree momai plastic ind",
+   "addr": "GIDC Plot No 12, Upleta, Gujarat 360490",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 90333 36067",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5089,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20momai%20plastic%20ind%2C%20GIDC%20Plot%20No%2012%2C%20Upleta%2C%20Gujarat%20360490"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-shreenathji-process",
+   "name": "SHREENATHJI PROCESS",
+   "addr": "Junagadh Rd, opposite Dhorivav, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98980 30455",
+   "telLabel": "Call",
+   "link": "http://shreenathjiprocess.com/",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5090,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SHREENATHJI%20PROCESS%2C%20Junagadh%20Rd%2C%20opposite%20Dhorivav%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-shubhlaxmi-plastic-industries",
+   "name": "Shubhlaxmi Plastic industries",
+   "addr": "Near, Power House Rd, New Dhoraji, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5091,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shubhlaxmi%20Plastic%20industries%2C%20Near%2C%20Power%20House%20Rd%2C%20New%20Dhoraji%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-the-great-polymers",
+   "name": "The Great Polymers",
+   "addr": "Jetpur Rd, opp. Atul Oil Cake, Utpan Nagar, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 81603 45999",
+   "telLabel": "Call",
+   "link": "https://thegreatpolymers.com/",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5092,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=The%20Great%20Polymers%2C%20Jetpur%20Rd%2C%20opp.%20Atul%20Oil%20Cake%2C%20Utpan%20Nagar%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-zeal-polymers-private-limited",
+   "name": "ZEAL Polymers Private Limited",
+   "addr": "P.B. No. 10, Junagadh Rd, opp. Dhorivav, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Google Maps lists it as a plastics manufacturer but not its products; filed under injection moulding until the call confirms what it makes.",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Injection moulding (to confirm)",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98254 67044",
+   "telLabel": "Call",
+   "link": "https://zealpolymers.com/",
+   "linkLabel": "Website",
+   "precise": true,
+   "sortOrder": 5093,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ZEAL%20Polymers%20Private%20Limited%2C%20P.B.%20No.%2010%2C%20Junagadh%20Rd%2C%20opp.%20Dhorivav%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S32",
+   "id": "S32-balaji-pack-plast-manufacturer-pvc-heat-shrink-film-sleeve",
+   "name": "Balaji Pack Plast - Manufacturer Pvc Heat Shrink Film & Sleeve",
+   "addr": "Hari Om Apartment, Park, Junagadh Rd, near Dharmbhakti Gaushala, Jetpur, Gujarat 360360",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 78786 18618",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5094,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Balaji%20Pack%20Plast%20-%20Manufacturer%20Pvc%20Heat%20Shrink%20Film%20%26%20Sleeve%2C%20Hari%20Om%20Apartment%2C%20Park%2C%20Junagadh%20Rd%2C%20near%20Dharmbhakti%20Gaushala%2C%20Jetpur%2C%20Gujarat%20360360"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-bhakti-polymers",
+   "name": "Bhakti polymers",
+   "addr": "Plot no.6, Giriraj udhyog nagar, Junagadh Rd, Dhoraji, Gujarat 360410",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 99740 40940",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5095,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bhakti%20polymers%2C%20Plot%20no.6%2C%20Giriraj%20udhyog%20nagar%2C%20Junagadh%20Rd%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-dharm-multipack",
+   "name": "DHARM MULTIPACK",
+   "addr": "JETPUR ROAD, Dhoraji, Gujarat 360370",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 91737 43303",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5096,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=DHARM%20MULTIPACK%2C%20JETPUR%20ROAD%2C%20Dhoraji%2C%20Gujarat%20360370"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-k-k-polymers",
+   "name": "K K POLYMERS",
+   "addr": "GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    },
+    {
+     "t": "Similar name retired before",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98252 31612",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5097,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting. A company with a similar name was removed from the Route Book earlier; check it is not the same one.",
+   "map": "https://www.google.com/maps/search/?api=1&query=K%20K%20POLYMERS%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-lk-polymers",
+   "name": "LK POLYMERS",
+   "addr": "GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": false,
+   "sortOrder": 5098,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=LK%20POLYMERS%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-nilkanth-polymers-polypack",
+   "name": "NILKANTH POLYMERS & POLYPACK",
+   "addr": "SURVEY NO 268/269, Junagadh Rd, opp. DHORIVAV, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 98982 66066",
+   "telLabel": "Call",
+   "link": "",
+   "linkLabel": "",
+   "precise": true,
+   "sortOrder": 5099,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=NILKANTH%20POLYMERS%20%26%20POLYPACK%2C%20SURVEY%20NO%20268/269%2C%20Junagadh%20Rd%2C%20opp.%20DHORIVAV%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
+  },
+  {
+   "legId": "S31",
+   "id": "S31-vivanta-multipack",
+   "name": "Vivanta Multipack",
+   "addr": "B/H DHORIVAV, Junagadh Rd, GIDC, Dhoraji, Gujarat 360410",
+   "makes": "Plastic, garbage and carry bags (blown film).",
+   "src": "Google Maps listing, 11/12/2026",
+   "tags": [
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
+    },
+    {
+     "t": "Plot needed",
+     "c": ""
+    },
+    {
+     "t": "Confirm plant",
+     "c": "warn"
+    }
+   ],
+   "tel": "+91 75758 79792",
+   "telLabel": "Call",
+   "link": "http://www.vivantamultipack.com/",
+   "linkLabel": "Website",
+   "precise": false,
+   "sortOrder": 5100,
+   "fit": "good",
+   "why": "Found on Google Maps 11/12/2026; may be a trader or office, so confirm a plant and its products before visiting.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Vivanta%20Multipack%2C%20B/H%20DHORIVAV%2C%20Junagadh%20Rd%2C%20GIDC%2C%20Dhoraji%2C%20Gujarat%20360410"
   }
  ],
  "retired": [
