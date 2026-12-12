@@ -3085,6 +3085,14 @@
    "belt": "Odhav GIDC, Bakrol, Kathwada-Singarva · 11/12/2026 · PP crates, flip-top caps, toys, HDPE bottles",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=ACM%20Industries%2C%20Industrial%20Estate%2C%20east%2C%20Sardar%20Patel%20Ring%20Rd%2C%20Odhav%2C%20Ahmedabad&destination=Shree%20Rajeshwar%20Industries%2C%20Viva%202%20Estate%2C%2001%2C%20Khoinur%20Estate%2C%20Bakrol%2C%20Bakrol%20Bujrang%2C%20Ahmedabad&waypoints=DRK%20Plastic%20Technologies%20Private%20Limited%2C%2023%2C%20Sainath%20Industrial%20Estate%2C%20GIDC%2C%20Odhav%2C%20Ahmedabad|Kiran%20Enterprises%2C%20Adarsh%20Gold%20Ind%20Park%2C%2066%2C%20nr.%20CISF%20Camp%2C%20Odhav%2C%20Ahmedabad|MDH%20PLAST%2C%20NEELKANTH%20ESTATE%2C%205%2F6%2F7%2C%20ROAD%20NO%2045%2C%20Odhav%2C%20Ahmedabad|Parth%20manufacturers%20and%20suppliers%2C%20Kailash%20Estate%2C%2059%2C%20Part%202%2C%20Odhav%2C%20Ahmedabad%20382415|Push%20Pack%20India%2C%20G%20I%20D%20C%20Industrial%20Area%2C%20Odhav%2C%20Ahmedabad%20382415|Royal%20Toys%20Industrial%2C%2043%2C%20Gopinath%20Industrial%20Hub%20Karm%20Gas%20Agency%2C%20Road%2C%20Odhav%2C%20Ahmedabad|Shri%20Ram%20Plastics%2C%20B%2Fh.%20Pushpatinath%20Mandir%2C%2042%2C%20Dev%20Bhumi%20Estate%2C%20Odhav%2C%20Ahmedabad|Brother%20Toys%2C%20Shed%20No%20%3A%2018%2C%20Earthbhoomi%20Industrial%20Park%2C%20Bakrol%2C%20Ahmedabad",
    "sortOrder": 198
+  },
+  {
+   "id": "A44",
+   "familyId": "A",
+   "name": "Changodar to Amraiwadi · industrial plastics",
+   "belt": "Ahmedabad · confirm process before visiting",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Cubein%20Technologies%20Pvt.%20Ltd.%2C%2055%2F2%20Pancharatna%20Industrial%20Estate%2C%20behind%20Laxmi%20Narayan%20Petrol%20Pump%2C%20Sarkhej-Bavala%20Highway%2C%20Changodar%2C%20Ahmedabad%20382213&destination=Krish%20Plastic%20Industries%2C%20Vaghjibhai%20Khimjibhai%20Street%2C%20opposite%20Bhagirath%20Estate%201%2C%20Amraiwadi%2C%20Ahmedabad%20380026",
+   "sortOrder": 199
   }
  ],
  "stops": [
@@ -78493,6 +78501,60 @@
    "fit": "good",
    "why": "Added 11/12/2026 from the Sanand-area prospects sheet (Google Maps). Not yet confirmed on a company site: confirm the product and plot at the gate. Material: HDPE, PP.",
    "map": "https://www.google.com/maps/search/?api=1&query=PARTH%20PLASTIC%20INDUSTRIES%2C%20Industrial%20Estate%2C%2069%20SHYAM%2C%20Kathwada%2C%20Ahmedabad%20382430"
+  },
+  {
+   "legId": "A44",
+   "id": "A44-cubein-technologies-pvt-ltd",
+   "name": "Cubein Technologies Pvt. Ltd.",
+   "addr": "55/2 Pancharatna Industrial Estate, behind Laxmi Narayan Petrol Pump, Sarkhej-Bavala Highway, Changodar, Ahmedabad 382213",
+   "makes": "Injection tooling and production services, prototyping and contract manufacturing.",
+   "src": "https://www.cubein.io/services/injection-tooling-production/",
+   "link": "https://www.cubein.io/services/injection-tooling-production/",
+   "linkLabel": "Company website",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cubein%20Technologies%20Pvt.%20Ltd.%2C%2055%2F2%20Pancharatna%20Industrial%20Estate%2C%20behind%20Laxmi%20Narayan%20Petrol%20Pump%2C%20Sarkhej-Bavala%20Highway%2C%20Changodar%2C%20Ahmedabad%20382213",
+   "tel": "8849554035",
+   "telLabel": "Call",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm fit",
+     "c": "warn"
+    }
+   ],
+   "fit": "weak",
+   "precise": true,
+   "sortOrder": 5414,
+   "why": "Website checked 12 Dec 2026. Company infrastructure page lists the Changodar site. Confirm which presses run locally and whether an opaque PP job is available before visiting."
+  },
+  {
+   "legId": "A44",
+   "id": "A44-krish-plastic-industries",
+   "name": "Krish Plastic Industries",
+   "addr": "Vaghjibhai Khimjibhai Street, opposite Bhagirath Estate 1, Amraiwadi, Ahmedabad 380026",
+   "makes": "Industrial polypropylene rods and sheets, HDPE rods and sheets.",
+   "src": "https://krish-plastic.com/",
+   "link": "https://krish-plastic.com/",
+   "linkLabel": "Company website",
+   "map": "https://www.google.com/maps/search/?api=1&query=Krish%20Plastic%20Industries%2C%20Vaghjibhai%20Khimjibhai%20Street%2C%20opposite%20Bhagirath%20Estate%201%2C%20Amraiwadi%2C%20Ahmedabad%20380026",
+   "tel": "9974701038",
+   "telLabel": "Call",
+   "tags": [
+    {
+     "t": "PP sheets",
+     "c": "big"
+    },
+    {
+     "t": "Confirm fit",
+     "c": "warn"
+    }
+   ],
+   "fit": "weak",
+   "precise": true,
+   "sortOrder": 5415,
+   "why": "Website checked 12 Dec 2026. Manufacturer lists PP products and this Amraiwadi address. Confirm production entrance, process and non-critical opaque grades before visiting."
   }
  ],
  "retired": [
