@@ -3093,6 +3093,30 @@
    "belt": "Ahmedabad · confirm process before visiting",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Cubein%20Technologies%20Pvt.%20Ltd.%2C%2055%2F2%20Pancharatna%20Industrial%20Estate%2C%20behind%20Laxmi%20Narayan%20Petrol%20Pump%2C%20Sarkhej-Bavala%20Highway%2C%20Changodar%2C%20Ahmedabad%20382213&destination=Krish%20Plastic%20Industries%2C%20Vaghjibhai%20Khimjibhai%20Street%2C%20opposite%20Bhagirath%20Estate%201%2C%20Amraiwadi%2C%20Ahmedabad%20380026",
    "sortOrder": 199
+  },
+  {
+   "id": "A45",
+   "familyId": "A",
+   "name": "Changodar to Ramol · bottles and bags",
+   "belt": "Changodar, Gomtipur, Bapunagar, Memco and Naroda",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Aston%20Pack%2C%2049%2C%20Changodar%20Industrial%20Estate%2C%20Changodar%2C%20Ahmedabad%20382213&destination=Shayonam%20Polymers%2C%20Shed%2071%2C%20Parisikhar%20Industrial%20Estate%20Part%201%2C%20near%20Ramol%20Toll%20Plaza%2C%20S%20P%20Ring%20Road%2C%20Ramol%2C%20Ahmedabad%20382449&waypoints=Kaleidoscope%20Printing%20Studio%20Pvt%20Ltd%2C%20D-108%2C%20Ram%20Krishna%20Industrial%20Estate%2C%20opposite%20Shital%20Cinema%2C%20Gomtipur%2C%20Ahmedabad%20380021|Shree%20Mahakali%20Plastic%2C%2062%2C%20Pushpdip%20Industrial%20Estate%2C%20Bapunagar%2C%20Ahmedabad%20380018|Shree%20Siddhivinayak%20Technoplast%2C%2042%2C%20Amarnath%20Estate%2C%20near%20Krishna%20Gopal%20Estate%2C%20Memco%20Road%2C%20Ahmedabad%20382345|Apco%20Plast%2C%20411%2F1%2FC%2C%20Premier%20Synthetic%20Compound%2C%20Naroda%2C%20Ahmedabad%20382330",
+   "sortOrder": 200
+  },
+  {
+   "id": "A46",
+   "familyId": "A",
+   "name": "Odhav to Singarva · moulded goods",
+   "belt": "Odhav, Kathwada and Singarva",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=HK%20Industries%2C%2047%2C%20Abhishilp%20Industrial%20Estate%2C%20behind%20GVMM%2C%20near%20Kathwada%20GIDC%2C%20Odhav%2C%20Ahmedabad%20382415&destination=Nilkanth%20Home%20Appliances%2C%20Mahavir%20Estate%2C%20near%20Shubh%20Estate%2C%20Kathwada%2C%20Ahmedabad%20382430&waypoints=See%20Inside%2C%20A-6%2C%20Zaveri%20Estate%2C%20Singarwa%E2%80%93Kathwada%20Road%2C%20near%20Shubh%20Industrial%20Estate%2C%20Kathwada%2C%20Ahmedabad%20382430|Shrey%20Engineers%2C%2068%2C%20Panchratna%20Industrial%20Estate%2C%20near%20Zaveri%20Estate%2C%20Singarva%E2%80%93Kathwada%20Road%2C%20Ahmedabad%20382430|Bhaveshplastic%2C%20S-46%2C%20Mahavir%20Estate%2C%20Singarva%20Road%2C%20Kathwada%2C%20Ahmedabad%20382430",
+   "sortOrder": 201
+  },
+  {
+   "id": "A47",
+   "familyId": "A",
+   "name": "Bhuvaldi to Bakrol · rigid plastics",
+   "belt": "Bhuvaldi, Kubadthal and Bakrol Bujrang",
+   "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Payal%20Irrigation%20Pvt%20Ltd%2C%20Survey%20589%2F2%2C%20Jorana%20Tekra%20Road%2C%20behind%20Kathwada%20Maize%20Product%2C%20near%20Singarvagam%2C%20Bhuvaldi%2C%20Ahmedabad%20382430&destination=Anand%20Agro%20Polymer%2C%2010%2C%20Shivbhumi%20Industrial%20Park%2C%20Bakrol%2C%20Ahmedabad%20382430&waypoints=Shreeji%20Trading%20%26%20Manufacturing%2C%20C-43%2C%20Krishna%20Industrial%20Park%202%2C%20Kubadthal%2C%20Ahmedabad%20382430",
+   "sortOrder": 202
   }
  ],
  "stops": [
@@ -78678,6 +78702,512 @@
      "tataautocompcomtataficosa"
     ],
     "siteKey": "tataautocompcomtataficosa"
+   }
+  },
+  {
+   "id": "A45-aston-pack",
+   "legId": "A45",
+   "name": "Aston Pack",
+   "addr": "49, Changodar Industrial Estate, Changodar, Ahmedabad 382213",
+   "makes": "White 85 ml HDPE tablet bottles, 38-400 neck.",
+   "src": "https://www.exportersindia.com/aston-pack/",
+   "link": "https://www.exportersindia.com/product-detail/aston-pack-85ml-hdpe-tablet-pill-capsule-packer-bottles-6154363.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "HDPE bottles",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Aston%20Pack%2C%2049%2C%20Changodar%20Industrial%20Estate%2C%20Changodar%2C%20Ahmedabad%20382213",
+   "tel": "",
+   "telLabel": "",
+   "fit": "weak",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD23 small round bottle is a comparison only. Check who blows the bottle. Start with non-drug packs only. Require barrier, closure and regulatory review before any pharmaceutical use.",
+   "sortOrder": 5417,
+   "recheck": {
+    "keys": [
+     "astonpack",
+     "49changodar",
+     "49changodarindestate"
+    ],
+    "siteKey": "exportersindiacomastonpack"
+   }
+  },
+  {
+   "id": "A45-kaleidoscope-printing-studio-pvt-ltd",
+   "legId": "A45",
+   "name": "Kaleidoscope Printing Studio Pvt Ltd",
+   "addr": "D-108, Ram Krishna Industrial Estate, opposite Shital Cinema, Gomtipur, Ahmedabad 380021",
+   "makes": "Printed black non-woven carry bags with handles.",
+   "src": "https://www.exportersindia.com/kaleidoscope-printing-studio/",
+   "link": "https://www.exportersindia.com/product-detail/non-woven-carry-bag-4172633496.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Non-woven bags",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Kaleidoscope%20Printing%20Studio%20Pvt%20Ltd%2C%20D-108%2C%20Ram%20Krishna%20Industrial%20Estate%2C%20opposite%20Shital%20Cinema%2C%20Gomtipur%2C%20Ahmedabad%20380021",
+   "tel": "",
+   "telLabel": "",
+   "fit": "weak",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD31 non-woven bag is a comparison only. Ask whether they extrude PP web or only print and stitch. For purchased fabric, approach the web producer. Check handle load and print adhesion.",
+   "sortOrder": 5418,
+   "recheck": {
+    "keys": [
+     "kaleidoscopeprinting",
+     "d108ramkrishna",
+     "d108ramkrushna",
+     "24aahck2942d1zu"
+    ],
+    "siteKey": "exportersindiacomkaleidoscopeprintingstudio"
+   }
+  },
+  {
+   "id": "A45-shree-mahakali-plastic",
+   "legId": "A45",
+   "name": "Shree Mahakali Plastic",
+   "addr": "62, Pushpdip Industrial Estate, Bapunagar, Ahmedabad 380018",
+   "makes": "Milky white HDPE pigment bottles with coloured caps, 100 and 200 ml.",
+   "src": "https://www.exportersindia.com/shreemahakaliplastic/",
+   "link": "https://www.exportersindia.com/product-detail/plain-hdpe-stainer-pigment-bottle-6228256.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Milky HDPE bottles",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Mahakali%20Plastic%2C%2062%2C%20Pushpdip%20Industrial%20Estate%2C%20Bapunagar%2C%20Ahmedabad%20380018",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD23 small round bottle is a comparison only. Ask for the current HDPE blow grade and an empty sample. Test squeeze, drop, leak and pigment compatibility before proposing a blend.",
+   "sortOrder": 5419,
+   "recheck": {
+    "keys": [
+     "mahakaliplastic",
+     "mahakaliplastics",
+     "62pushpdip",
+     "62pushpdeep",
+     "24atmpp3248e1zn"
+    ],
+    "siteKey": "exportersindiacomshreemahakaliplastic"
+   }
+  },
+  {
+   "id": "A45-shree-siddhivinayak-technoplast",
+   "legId": "A45",
+   "name": "Shree Siddhivinayak Technoplast",
+   "addr": "42, Amarnath Estate, near Krishna Gopal Estate, Memco Road, Ahmedabad 382345",
+   "makes": "Black LDPE garbage bags. The listing also offers red, blue and yellow.",
+   "src": "https://www.exportersindia.com/shree-sidhivinayak-industries/",
+   "link": "https://www.exportersindia.com/product-detail/disposable-garbage-bag-6343448.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Garbage bags",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Siddhivinayak%20Technoplast%2C%2042%2C%20Amarnath%20Estate%2C%20near%20Krishna%20Gopal%20Estate%2C%20Memco%20Road%2C%20Ahmedabad%20382345",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD32 courier film is a comparison only. Ask for the non-medical black line and confirm in-house blown film. Check seal, puncture and tear strength. Exclude regulated waste applications.",
+   "sortOrder": 5420,
+   "recheck": {
+    "keys": [
+     "siddhivinayaktechnoplast",
+     "sidhivinayaktechnoplast",
+     "42amarnathestate",
+     "42amarnathind",
+     "24apkpk1642p1zl"
+    ],
+    "siteKey": "exportersindiacomshreesidhivinayakindustries"
+   }
+  },
+  {
+   "id": "A45-apco-plast",
+   "legId": "A45",
+   "name": "Apco Plast",
+   "addr": "411/1/C, Premier Synthetic Compound, Naroda, Ahmedabad 382330",
+   "makes": "White PP bottles in several sizes. Also lists HDPE bottles and child-resistant closures.",
+   "src": "https://www.exportersindia.com/apco-plast/",
+   "link": "https://www.exportersindia.com/product-detail/polypropylene-bottles-5968663496.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Opaque bottle screening",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Apco%20Plast%2C%20411%2F1%2FC%2C%20Premier%20Synthetic%20Compound%2C%20Naroda%2C%20Ahmedabad%20382330",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD04 hand wash bottle is a comparison only. Ask for an opaque household PP bottle and its process. Check neck dimensions, leakage and drop strength. Exclude clear grades and safety closures.",
+   "sortOrder": 5421,
+   "recheck": {
+    "keys": [
+     "apcoplastnaroda",
+     "4111cpremier",
+     "4111premier",
+     "4111cnearpre"
+    ],
+    "siteKey": "exportersindiacomapcoplast"
+   }
+  },
+  {
+   "id": "A45-shayonam-polymers",
+   "legId": "A45",
+   "name": "Shayonam Polymers",
+   "addr": "Shed 71, Parisikhar Industrial Estate Part 1, near Ramol Toll Plaza, S P Ring Road, Ramol, Ahmedabad 382449",
+   "makes": "White 5 L HDPE jerry can with a moulded handle. Photo shows a milky finish.",
+   "src": "https://www.exportersindia.com/shayonam-polymers/",
+   "link": "https://www.exportersindia.com/product-detail/plain-5ltr-hdpe-can-6424595.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "HDPE jerry cans",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shayonam%20Polymers%2C%20Shed%2071%2C%20Parisikhar%20Industrial%20Estate%20Part%201%2C%20near%20Ramol%20Toll%20Plaza%2C%20S%20P%20Ring%20Road%2C%20Ramol%2C%20Ahmedabad%20382449",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD08 oil can is a comparison only. Confirm the customer accepts opacity and the can needs no level window. Confirm blow line, handle strength, drop and leak performance for the actual contents.",
+   "sortOrder": 5422,
+   "recheck": {
+    "keys": [
+     "shayonampoly",
+     "shayonamplast",
+     "71parisikhar",
+     "71parishikhar",
+     "71parishikar",
+     "24adrfs7836c1zr"
+    ],
+    "siteKey": "exportersindiacomshayonampolymers"
+   }
+  },
+  {
+   "id": "A46-hk-industries",
+   "legId": "A46",
+   "name": "HK Industries",
+   "addr": "47, Abhishilp Industrial Estate, behind GVMM, near Kathwada GIDC, Odhav, Ahmedabad 382415",
+   "makes": "Injection moulded plastic pallets. The product photo shows a blue deck.",
+   "src": "https://www.exportersindia.com/hk-industries-ahmedabad/",
+   "link": "https://www.exportersindia.com/product-detail/black-grey-injection-moulded-plastic-pallets-5726826.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Injection moulding",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=HK%20Industries%2C%2047%2C%20Abhishilp%20Industrial%20Estate%2C%20behind%20GVMM%2C%20near%20Kathwada%20GIDC%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "",
+   "fit": "weak",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD16 appliance tray is a comparison only. Confirm own presses and PP or HDPE grade. Screen a non-load-bearing accessory first. Never substitute a load deck without rack, impact and creep qualification.",
+   "sortOrder": 5423,
+   "recheck": {
+    "keys": [
+     "47abhishilp",
+     "47abhishilpa",
+     "hkindustriesodhav",
+     "hkindustriesahmedabad",
+     "24crvpp0874k1z1"
+    ],
+    "siteKey": "exportersindiacomhkindustriesahmedabad"
+   }
+  },
+  {
+   "id": "A46-see-inside",
+   "legId": "A46",
+   "name": "See Inside",
+   "addr": "A-6, Zaveri Estate, Singarwa–Kathwada Road, near Shubh Industrial Estate, Kathwada, Ahmedabad 382430",
+   "makes": "Terracotta-coloured round plastic planter, 25 cm diameter.",
+   "src": "https://www.exportersindia.com/seeinside/",
+   "link": "https://www.exportersindia.com/product-detail/plastic-planter-6368122.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Confirm injection moulding",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=See%20Inside%2C%20A-6%2C%20Zaveri%20Estate%2C%20Singarwa%E2%80%93Kathwada%20Road%2C%20near%20Shubh%20Industrial%20Estate%2C%20Kathwada%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. TBM flowerpots is a comparison only. Confirm own moulding line and opaque PP grade. Check UV exposure, rim cracking and drainage holes on a small trial.",
+   "sortOrder": 5424,
+   "recheck": {
+    "keys": [
+     "seeinside",
+     "a6zaveri",
+     "a6zaveriestate",
+     "a6javeri"
+    ],
+    "siteKey": "exportersindiacomseeinside"
+   }
+  },
+  {
+   "id": "A46-shrey-engineers",
+   "legId": "A46",
+   "name": "Shrey Engineers",
+   "addr": "68, Panchratna Industrial Estate, near Zaveri Estate, Singarva–Kathwada Road, Ahmedabad 382430",
+   "makes": "Red plastic bath mugs with an integral handle.",
+   "src": "https://www.exportersindia.com/shrey-engineers/",
+   "link": "https://www.exportersindia.com/product-detail/red-plastic-bath-mug-8453274887.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Confirm injection moulding",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shrey%20Engineers%2C%2068%2C%20Panchratna%20Industrial%20Estate%2C%20near%20Zaveri%20Estate%2C%20Singarva%E2%80%93Kathwada%20Road%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD07 soap stand is a comparison only. Ask for opaque PP bathware and confirm own press. Test handle flex, drop strength, warm water exposure and colour.",
+   "sortOrder": 5425,
+   "recheck": {
+    "keys": [
+     "shreyengineer",
+     "68panchratna",
+     "68pancharatna",
+     "24adgpp9036q1zv"
+    ],
+    "siteKey": "exportersindiacomshreyengineers"
+   }
+  },
+  {
+   "id": "A46-bhaveshplastic",
+   "legId": "A46",
+   "name": "Bhaveshplastic",
+   "addr": "S-46, Mahavir Estate, Singarva Road, Kathwada, Ahmedabad 382430",
+   "makes": "Coloured plastic mugs in 500, 1,000 and 1,500 ml sizes.",
+   "src": "https://www.exportersindia.com/bhaveshplastic/",
+   "link": "https://www.exportersindia.com/product-detail/plastic-mugs-4848981759.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Confirm injection moulding",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bhaveshplastic%2C%20S-46%2C%20Mahavir%20Estate%2C%20Singarva%20Road%2C%20Kathwada%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD07 soap stand is a comparison only. Confirm virgin resin type and own moulding. Start with a non-food mug. Check handle cracking, colour and drop resistance.",
+   "sortOrder": 5426,
+   "recheck": {
+    "keys": [
+     "bhaveshplastic",
+     "s46mahavir",
+     "s46mahaveer"
+    ],
+    "siteKey": "exportersindiacombhaveshplastic"
+   }
+  },
+  {
+   "id": "A46-nilkanth-home-appliances",
+   "legId": "A46",
+   "name": "Nilkanth Home Appliances",
+   "addr": "Mahavir Estate, near Shubh Estate, Kathwada, Ahmedabad 382430",
+   "makes": "White plastic suit hangers.",
+   "src": "https://www.exportersindia.com/nilkanth-home-appliances/",
+   "link": "https://www.exportersindia.com/product-detail/plain-clothing-suit-hangers-6068764.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Confirm injection moulding",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Nilkanth%20Home%20Appliances%2C%20Mahavir%20Estate%2C%20near%20Shubh%20Estate%2C%20Kathwada%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "",
+   "fit": "good",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. TBM garment display hangers is a comparison only. Get the shed number first. Confirm in-house PP moulding, then test hook load, long-term sag and surface finish.",
+   "sortOrder": 5427,
+   "recheck": {
+    "keys": [
+     "nilkanthhome",
+     "neelkanthhome",
+     "nilkanthappliances"
+    ],
+    "siteKey": "exportersindiacomnilkanthhomeappliances"
+   }
+  },
+  {
+   "id": "A47-payal-irrigation-pvt-ltd",
+   "legId": "A47",
+   "name": "Payal Irrigation Pvt Ltd",
+   "addr": "Survey 589/2, Jorana Tekra Road, behind Kathwada Maize Product, near Singarvagam, Bhuvaldi, Ahmedabad 382430",
+   "makes": "PP solid ball valves. Catalogue shows a white body with black lever and red detail.",
+   "src": "https://www.ppvalve.com/contact.htm",
+   "link": "https://www.ppvalve.com/solid-ball-valve.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Confirm injection moulding",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Payal%20Irrigation%20Pvt%20Ltd%2C%20Survey%20589%2F2%2C%20Jorana%20Tekra%20Road%2C%20behind%20Kathwada%20Maize%20Product%2C%20near%20Singarvagam%2C%20Bhuvaldi%2C%20Ahmedabad%20382430",
+   "tel": "9687328822",
+   "telLabel": "Call",
+   "fit": "weak",
+   "why": "Photo and company catalogue checked 12 Dec 2026. White Dot WD37 PP valve is a comparison only. Ask whether the coloured external trim is moulded in PP here. Screen trim only. Exclude the pressure body, ball, seals and operating lever.",
+   "sortOrder": 5428,
+   "recheck": {
+    "keys": [
+     "payalirrigation",
+     "5892jorana",
+     "5892joranatekra",
+     "9687328822"
+    ],
+    "siteKey": "ppvalvecom"
+   }
+  },
+  {
+   "id": "A47-shreeji-trading-manufacturing",
+   "legId": "A47",
+   "name": "Shreeji Trading & Manufacturing",
+   "addr": "C-43, Krishna Industrial Park 2, Kubadthal, Ahmedabad 382430",
+   "makes": "Black HDPE protein jar with screw lid, 3 kg format.",
+   "src": "https://www.exportersindia.com/shreeji-trading-manufacturing/",
+   "link": "https://www.exportersindia.com/product-detail/hdpe-proteins-jar-6214472186.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "HDPE jars",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shreeji%20Trading%20%26%20Manufacturing%2C%20C-43%2C%20Krishna%20Industrial%20Park%202%2C%20Kubadthal%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "",
+   "fit": "weak",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD21 protein container is a comparison only. Confirm which jars they mould in-house. The case used PP. Obtain HDPE grade, food-contact clearance, migration, odour and seal results before use.",
+   "sortOrder": 5429,
+   "recheck": {
+    "keys": [
+     "shreejitradingmanufactur",
+     "shreejitradingandmanufactur",
+     "c43krishnaindustrial",
+     "c43krishnaind"
+    ],
+    "siteKey": "exportersindiacomshreejitradingmanufacturing"
+   }
+  },
+  {
+   "id": "A47-anand-agro-polymer",
+   "legId": "A47",
+   "name": "Anand Agro Polymer",
+   "addr": "10, Shivbhumi Industrial Park, Bakrol, Ahmedabad 382430",
+   "makes": "Madhav PP solid ball valves, grey body with blue lever.",
+   "src": "https://www.exportersindia.com/anand-agro-polymer/",
+   "link": "https://www.exportersindia.com/product-detail/iso-9001-2015-pp-solid-ball-valve-5028014.htm",
+   "linkLabel": "Product photo",
+   "tags": [
+    {
+     "t": "Confirm injection moulding",
+     "c": ""
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Anand%20Agro%20Polymer%2C%2010%2C%20Shivbhumi%20Industrial%20Park%2C%20Bakrol%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "",
+   "fit": "weak",
+   "why": "Photo and manufacturer listing checked 12 Dec 2026. White Dot WD37 PP valve is a comparison only. Ask about non-pressure decorative covers moulded in-house. Exclude the pressure body, seals and operating lever. Stop if no separate trim exists.",
+   "sortOrder": 5430,
+   "recheck": {
+    "keys": [
+     "anandagropoly",
+     "madhavvalve",
+     "10shivbhumi",
+     "10shivbhoomi"
+    ],
+    "siteKey": "exportersindiacomanandagropolymer"
    }
   }
  ],
