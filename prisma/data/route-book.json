@@ -3349,6 +3349,48 @@
    "sortOrder": 23
   },
   {
+   "id": "N3-accura-multiplast-llp",
+   "legId": "N3",
+   "name": "Accura Multiplast LLP",
+   "addr": "Survey 437, Shed 5, Sanket Industrial Estate, Moraiya, Sanand, Ahmedabad 382213",
+   "tel": "8140430440",
+   "telLabel": "Call",
+   "src": "https://www.accuramultiplastllp.com/about-us",
+   "link": "https://www.accuramultiplastllp.com/products/hdpe-bottles",
+   "linkLabel": "Manufacturer catalogue",
+   "makes": "Blow moulded HDPE bottles. White 100 ml shampoo bottle pictured in the HDPE range.",
+   "why": "Checked 12 Dec 2026. Target the white HDPE body only. WhiteDot hand wash bottle is a PP reference, not an HDPE recipe. TBM lists blow moulding. Confirm opacity, local line, resin and compatibility with the contents before a trial.",
+   "tags": [
+    {
+     "t": "HDPE bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm grade",
+     "c": "warn"
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Accura%20Multiplast%20LLP%2C%20Survey%20437%2C%20Shed%205%2C%20Sanket%20Industrial%20Estate%2C%20Moraiya%2C%20Sanand%2C%20Ahmedabad%20382213",
+   "precise": true,
+   "fit": "good",
+   "sortOrder": 24,
+   "recheck": {
+    "before": "2026-12-12T04:00:00Z",
+    "keys": [
+     "accuramulti",
+     "acuramulti",
+     "accuraplast",
+     "accuratemultiplast",
+     "8140430440",
+     "437shed5sanket",
+     "437shedno5sanket",
+     "shed5sanketindustrial",
+     "shedno5sanketindustrial"
+    ],
+    "siteKey": "accuramultiplast"
+   }
+  },
+  {
    "id": "N3-moldking-packaging-pvt-ltd",
    "legId": "N3",
    "name": "Moldking Packaging Pvt. Ltd.",
@@ -3424,6 +3466,49 @@
    "fit": "prime",
    "why": "Opaque formed article — this is the LIMEX sell",
    "sortOrder": 28
+  },
+  {
+   "id": "N4-tata-autocomp-systems-ltd-interiors-plastics-div",
+   "legId": "N4",
+   "name": "Tata AutoComp Systems Ltd – Interiors and Plastics Division",
+   "addr": "Plot A-2, Survey 1, Tata Motors Vendor Park, North Kotpura, Sanand, PO Virochannagar, Ahmedabad 382178",
+   "tel": "",
+   "telLabel": "",
+   "src": "https://www.tataautocomp.com/ipd/",
+   "link": "https://www.tataautocomp.com/ipd/products/",
+   "linkLabel": "Manufacturer catalogue",
+   "makes": "Automotive plastic centre consoles and door trims. Division lists injection moulding and pre-coloured moulding.",
+   "why": "Checked 12 Dec 2026. Screen opaque non-safety trim only. WhiteDot motor cover is an injection process reference only. Confirm local part, PP grade, finish, OEM requirements and validation. Khoda Unit II belongs to the same division.",
+   "tags": [
+    {
+     "t": "Injection moulding",
+     "c": "big"
+    },
+    {
+     "t": "Confirm grade",
+     "c": "warn"
+    }
+   ],
+   "map": "https://www.google.com/maps/search/?api=1&query=Tata%20AutoComp%20Systems%20Ltd%20%E2%80%93%20Interiors%20and%20Plastics%20Division%2C%20Plot%20A-2%2C%20Survey%201%2C%20Tata%20Motors%20Vendor%20Park%2C%20North%20Kotpura%2C%20Sanand%2C%20PO%20Virochannagar%2C%20Ahmedabad%20382178",
+   "precise": true,
+   "fit": "weak",
+   "sortOrder": 29,
+   "recheck": {
+    "before": "2026-12-12T04:00:00Z",
+    "keys": [
+     "tataautocomp",
+     "tataautokomp",
+     "tataipd",
+     "tacoipd",
+     "tacointerior",
+     "tataautoplastic",
+     "autocompsystems",
+     "a2survey1tatamotorsvendorpark",
+     "a2surveyno1northkotpura",
+     "a2surveyno01northkothpura"
+    ],
+    "siteKey": "tataautocompcomipd"
+   }
   },
   {
    "id": "N4-company-plast",
@@ -78555,6 +78640,45 @@
    "precise": true,
    "sortOrder": 5415,
    "why": "Website checked 12 Dec 2026. Manufacturer lists PP products and this Amraiwadi address. Confirm production entrance, process and non-critical opaque grades before visiting."
+  },
+  {
+   "id": "A40-tata-ficosa-automotive-systems",
+   "legId": "A40",
+   "name": "Tata Ficosa Automotive Systems Pvt Ltd",
+   "addr": "Plot E-256, Hirapur, Bol GIDC, Sanand, Ahmedabad 382110",
+   "makes": "Injection-moulded and blow-moulded windshield washer systems. Catalogue shows a dark cap on a milky reservoir.",
+   "src": "https://www.tataautocomp.com/tata-ficosa/",
+   "link": "https://www.tataautocomp.com/tata-ficosa/products/",
+   "linkLabel": "Washer systems",
+   "tags": [
+    {
+     "t": "Injection moulding",
+     "c": "big"
+    },
+    {
+     "t": "Confirm cap production",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Tata%20Ficosa%20Automotive%20Systems%20Pvt%20Ltd%2C%20Plot%20E-256%2C%20Hirapur%2C%20Bol%20GIDC%2C%20Sanand%2C%20Ahmedabad%20382110",
+   "tel": "",
+   "telLabel": "",
+   "fit": "weak",
+   "why": "Checked 12 Dec 2026. Separate joint venture at E-256. Screen only the opaque cap against WhiteDot’s bottle cap case. Confirm Sanand makes the cap in-house, resin, sealing and OEM approval before trial. Exclude tanks requiring fluid visibility.",
+   "sortOrder": 5416,
+   "recheck": {
+    "keys": [
+     "ficosa",
+     "fikosa",
+     "e256hirapur",
+     "e256villagehirapur",
+     "e256bolgidc",
+     "e256sanand",
+     "tataautocompcomtataficosa"
+    ],
+    "siteKey": "tataautocompcomtataficosa"
+   }
   }
  ],
  "retired": [
@@ -78741,14 +78865,6 @@
   {
    "id": "N3-time-technoplast-ltd-changodar-unit",
    "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "N3-accura-multiplast-llp",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "N4-tata-autocomp-systems-ltd-interiors-plastics-div",
-   "reason": "Pruned 08/12/2026 at the owner's request: Trader, machinery or raw material. Kept automatically if anyone has marked or visited it."
   },
   {
    "id": "N4-polyplastics-india-sanand-unit",

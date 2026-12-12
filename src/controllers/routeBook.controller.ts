@@ -1,3 +1,4 @@
+import { hasOtherMatch, type Recheck } from "../services/registerRecheck.js";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,6 +31,7 @@ import { applyImport } from "../services/routeBookImport.service.js";
 interface SeedFamily { id: string; name: string; blurb?: string; sortOrder: number }
 interface SeedLeg { id: string; familyId: string; name: string; belt?: string; nav?: string; sortOrder: number }
 interface SeedStop {
+  recheck?: Recheck;
   id: string; legId: string; name: string; addr?: string; makes?: string; src?: string;
   tags?: { t: string; c: string }[]; precise?: boolean; map?: string; tel?: string; telLabel?: string;
   link?: string; linkLabel?: string; fit?: string; why?: string; sortOrder: number;
@@ -83,8 +85,21 @@ export async function applySeed(mode: "create" | "upsert") {
       stops += r.count;
     }
   } else {
-    for (let i = 0; i < seed.stops.length; i += 100) {
-      const chunk = seed.stops.slice(i, i + 100);
+    // Check the live register, including entries made since the last release.
+    const candidates = seed.stops.filter(s => s.recheck);
+    const others = candidates.length ? await prisma.routeBookStop.findMany({
+      select: { id: true, name: true, addr: true, tel: true, link: true, src: true, userAdded: true },
+    }) : [];
+    const eligible = seed.stops.filter(s => {
+      if (!s.recheck) return true;
+      if (others.some(r => r.id === s.id && r.userAdded) || hasOtherMatch(s.id, s.recheck, others)) {
+        console.info("Skipping possible register duplicate", s.id);
+        return false;
+      }
+      return true;
+    });
+    for (let i = 0; i < eligible.length; i += 100) {
+      const chunk = eligible.slice(i, i + 100);
       await prisma.$transaction(chunk.map((s) => {
         const data = seedStopData(s);
         const { id, userAdded, ...update } = data;
@@ -92,6 +107,17 @@ export async function applySeed(mode: "create" | "upsert") {
         return prisma.routeBookStop.upsert({ where: { id: s.id }, update, create: data });
       }));
       stops += chunk.length;
+      for (const s of chunk) {
+        if (!s.recheck?.before) continue;
+        // The December register cleanup only retired untouched seed rows.
+        // A later manual deletion must survive subsequent deployments.
+        const restored = await prisma.routeBookStop.updateMany({
+          where: { id: s.id, userAdded: false, mark: { is: null }, events: { none: {} },
+            deletedAt: { gte: new Date("2026-12-08T00:00:00+05:30"), lt: new Date(s.recheck.before) } },
+          data: { deletedAt: null },
+        });
+        console.info("Register recheck", s.id, restored.count ? "restored" : "no restoration");
+      }
     }
   }
   /* Soft delete, as the portal's own delete does, so marks and visits stay
