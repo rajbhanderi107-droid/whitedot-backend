@@ -3276,7 +3276,7 @@
    "legId": "N2",
    "name": "Plastene India Ltd.",
    "addr": "Regd. office: H.B. Jirawala House, 13 Nav Bharat Society, Opp. Panchsheel Bus Stand, Usmanpura, Ahmedabad 380013 · 10 plants across Gujarat (incl. Nani Chirai, Kutch)",
-   "makes": "Opaque PP woven sacks, FIBC/jumbo bags, tarpaulin, multilayer films. Supplies cement & fertiliser majors — very high tonnage of filled opaque PP.",
+   "makes": "Opaque PP woven sacks, FIBC/jumbo bags, tarpaulin, multilayer films. Supplies cement & fertiliser majors — very high tonnage of filled opaque PP. IndiaMART catalogue lists: Printed Woven Bag; Jumbo Bags; Woven Bag.",
    "src": "Verified: Kompass + IndiaMART company profile; 10 Gujarat manufacturing locations",
    "tags": [
     {
@@ -3290,14 +3290,18 @@
     {
      "t": "Opaque PP",
      "c": ""
+    },
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
     }
    ],
    "precise": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Plastene%20India%20Limited%2C%20Nav%20Bharat%20Society%2C%20Usmanpura%2C%20Ahmedabad%20380013",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/plastene-india-limited-gujarat/",
+   "linkLabel": "IndiaMART",
    "fit": "weak",
    "why": "Pipe, tank, tape or cable work — a filled compound fits badly",
    "sortOrder": 16
@@ -3465,7 +3469,7 @@
    "legId": "N3",
    "name": "Euphoria Packaging",
    "addr": "396 & 403, Moraiya Village, Sarkhej–Bavla Highway, Ta. Sanand, Ahmedabad 382213",
-   "makes": "Plastic bags and packaging films — Moraiya village, right on the highway between Changodar and Sanand.",
+   "makes": "Plastic bags and packaging films — Moraiya village, right on the highway between Changodar and Sanand. GSPMA product record lists: COURIER BAG. IndiaMART catalogue lists: LDPE Plain Coex Poly Bags, For Packaging.",
    "src": "Verified: euphoriapackaging.com, Moraiya village survey numbers",
    "tags": [
     {
@@ -3479,14 +3483,18 @@
     {
      "t": "Opaque PE",
      "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
     }
    ],
    "precise": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Euphoria%20Packaging%2C%20396%20Moraiya%20Village%2C%20Sarkhej%20Bavla%20Highway%2C%20Sanand%2C%20Ahmedabad%20382213",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.euphoriapack.in/",
+   "linkLabel": "IndiaMART",
    "fit": "prime",
    "why": "Opaque formed article — this is the LIMEX sell",
    "sortOrder": 28
@@ -3690,7 +3698,7 @@
    "legId": "R1",
    "name": "Goldcoin Plastic",
    "addr": "Plot 2006, Phase IV, near Torrent Power Station, GIDC Vatva, Ahmedabad 382445",
-   "makes": "IndiaMART catalogue lists: 1 L PP Jar; 35L Plastic Jerry Cans; 50L Plastic Jerry Can; 35L Water Plastic Jerry Can. IndiaMART catalogue lists: 5 Ltr Jerry Can.",
+   "makes": "IndiaMART catalogue lists: 1 L PP Jar; 35L Plastic Jerry Cans; 50L Plastic Jerry Can; 35L Water Plastic Jerry Can. IndiaMART catalogue lists: 5 Ltr Jerry Can. GSPMA product record lists: CARBOY. Opacity not stated — confirm on the call.",
    "src": "product from the company's own IndiaMART catalogue (https://www.indiamart.com/goldcoin-polyplast-gujarat/) · product from the company's own IndiaMART catalogue (https://www.indiamart.com/gold-coin-plastic-india/)",
    "tags": [
     {
@@ -3704,6 +3712,10 @@
     {
      "t": "Blow-moulded bottles",
      "c": "big"
+    },
+    {
+     "t": "Plastics",
+     "c": ""
     }
    ],
    "precise": true,
@@ -4395,20 +4407,32 @@
    "legId": "R8",
    "name": "Nexus Polyplast",
    "addr": "472/3 Bhagyalaxmi Estate, Rakanpur, Santej, Ahmedabad 382721",
-   "makes": "",
+   "makes": "IndiaMART catalogue lists: 200 mL Plastic Salsa Jars; Plastic Food Containers, Capacity: 1000 mL; Plastic Food Container, Type: Disposable. IndiaMART catalogue lists: Fridge Bottle.",
    "src": "Source: nexuspolyplast.com / mfg.com",
    "tags": [
     {
      "t": "Thin Wall",
      "c": ""
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
     }
    ],
    "precise": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Nexus%20Polyplast%2C%20472%2F3%20Bhagyalaxmi%20Estate%2C%20Rakanpur%2C%20Santej%2C%20Ahmedabad%20382721",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.nexuspolyplast.in/",
+   "linkLabel": "IndiaMART",
    "fit": "prime",
    "why": "Opaque formed article — this is the LIMEX sell",
    "sortOrder": 102
@@ -4418,7 +4442,7 @@
    "legId": "R8",
    "name": "Shree Rama Multi-Tech Ltd. (SRMTL)",
    "addr": "Block No. 1557, Village Moti-Bhoyan, Kalol–Khatraj Road, Ta. Kalol, Dist. Gandhinagar 382721 · 2nd unit: Kadi–Thol Rd, Kadi 382715",
-   "makes": "Opaque laminated & plastic tubes, injection-moulded caps/closures, plastic disposable cups. 2nd-largest laminated-tube maker in India, 4th largest worldwide. Listed; ROC status Active.",
+   "makes": "Opaque laminated & plastic tubes, injection-moulded caps/closures, plastic disposable cups. 2nd-largest laminated-tube maker in India, 4th largest worldwide. Listed; ROC status Active. IndiaMART catalogue lists: Plastic Disposable Cups.",
    "src": "Verified: srmtl.com + ZaubaCorp CIN L25200GJ1993PLC020880 (status: Active)",
    "tags": [
     {
@@ -4432,14 +4456,18 @@
     {
      "t": "Opaque laminate",
      "c": ""
+    },
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
     }
    ],
    "precise": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Rama%20Multi-Tech%20Ltd%2C%20Moti%20Bhoyan%2C%20Kalol%20Khatraj%20Road%2C%20Kalol%2C%20Gandhinagar%20382721",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/shreeramamultitech/",
+   "linkLabel": "IndiaMART",
    "fit": "prime",
    "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
    "sortOrder": 107
@@ -4925,7 +4953,7 @@
    "legId": "T1",
    "name": "Satguru Plasticpack LLP (Satguru IML)",
    "addr": "15, Sankalp Industrial Park, Bakrol Road, Ta. Daskroi, Ahmedabad 382433",
-   "makes": "IML thin-wall containers from 80 ml to 1000 ml - ice cream, sweets, dates, dairy. ISO 9001:2015, ISO 22000:2018 and HACCP certified. IndiaMART catalogue lists: Iml Plastic Ice Cream Container, Capacity: 500ml to 650ml, Size/Dimension: L185 X W132 X H55 mm; Ice Cream - Iml Packing Oval Container; Iml Plastic Ice Cream Container.",
+   "makes": "IML thin-wall containers from 80 ml to 1000 ml - ice cream, sweets, dates, dairy. ISO 9001:2015, ISO 22000:2018 and HACCP certified. IndiaMART catalogue lists: Iml Plastic Ice Cream Container, Capacity: 500ml to 650ml, Size/Dimension: L185 X W132 X H55 mm; Ice Cream - Iml Packing Oval Container; Iml Plastic Ice Cream Container. Injection-moulds IML ice-cream containers and cups, IML sweet boxes and food containers. LLP since 2017.",
    "src": "Verified: satguruiml.com + GSPMA member record GSPMA2645 · product from the company's own IndiaMART catalogue (https://www.indiamart.com/satguru-plasticpack/)",
    "tags": [
     {
@@ -5119,7 +5147,7 @@
    "legId": "T3",
    "name": "Star Plast Industries Pvt. Ltd.",
    "addr": "Shed 92, Makarpura GIDC, Vadodara 390010",
-   "makes": "HDPE bottles 10 ml to 1000 ml, HDPE lock-type jars and containers, child-safe containers, food containers and pharmaceutical jars. Established 1981.",
+   "makes": "HDPE bottles 10 ml to 1000 ml, HDPE lock-type jars and containers, child-safe containers, food containers and pharmaceutical jars. Established 1981. IndiaMART catalogue lists: 1000 ML Plastic Food Container; Hdpe Pharmaceutical Bottles 500 ML.",
    "src": "Verified: starplasticindustries.com - cold email already drafted in the 2026-07-27 lead batch, so this is a follow-up",
    "tags": [
     {
@@ -5133,14 +5161,22 @@
     {
      "t": "Food + Pharma",
      "c": ""
+    },
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
     }
    ],
    "precise": true,
    "map": "https://www.google.com/maps/search/?api=1&query=Shed%2092%2C%20Makarpura%20GIDC%2C%20Vadodara%20390010",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.starplasticindustries.com/",
+   "linkLabel": "IndiaMART",
    "fit": "prime",
    "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
    "sortOrder": 168
@@ -5398,7 +5434,7 @@
    "legId": "T5",
    "name": "Miracle Plastics Pvt. Ltd.",
    "addr": "G-2712, GIDC Lodhika Industrial Estate, Kalawad Road, Metoda, Rajkot 360021",
-   "makes": "Disposables plus PP and HIPS sheet - the thermoforming feedstock side of the thin-wall trade.",
+   "makes": "Disposables plus PP and HIPS sheet - the thermoforming feedstock side of the thin-wall trade. IndiaMART catalogue lists: Curd Glass 130ml.",
    "src": "Verified: GIDC Lodhika estate directory (gidclodhika.com)",
    "tags": [
     {
@@ -5408,14 +5444,18 @@
     {
      "t": "PP / HIPS sheet",
      "c": ""
+    },
+    {
+     "t": "Ice-cream & curd tubs",
+     "c": "big"
     }
    ],
    "precise": true,
    "map": "https://www.google.com/maps/search/?api=1&query=G-2712%20GIDC%20Lodhika%20Industrial%20Estate%2C%20Metoda%2C%20Rajkot%20360021",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/miracle-plastics/",
+   "linkLabel": "IndiaMART",
    "fit": "prime",
    "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
    "sortOrder": 178
@@ -5576,7 +5616,7 @@
    "legId": "T6",
    "name": "Regent Plast Pvt. Ltd.",
    "addr": "Umargam, Valsad, Gujarat",
-   "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call.",
+   "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. IndiaMART catalogue lists: 100 ML Wide Neck HDPE Jars.",
    "src": "regentplast.com + Plastemart thin-wall container index · product from the association's own product_manufactured record",
    "tags": [
     {
@@ -5590,14 +5630,18 @@
     {
      "t": "Blow-moulded bottles",
      "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
     }
    ],
    "precise": false,
    "map": "https://www.google.com/maps/search/?api=1&query=Regent%20Plast%2C%20Umargam%2C%20Valsad%2C%20Gujarat",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.regentplast.in/",
+   "linkLabel": "IndiaMART",
    "fit": "prime",
    "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
    "sortOrder": 184
@@ -6266,7 +6310,7 @@
    "legId": "K2",
    "name": "Shri Raj Rajendra (Shree Bioware)",
    "addr": "A/35, Patel Sizing Estate, opp. Jay Chemical Industries, GIDC Odhav, Ahmedabad 382415",
-   "makes": "Disposable plastic food containers, disposable and biodegradable spoons and cutlery. Trades as Shree Bioware. IndiaMART catalogue lists: 500 ml Disposable Plastic Food Container.",
+   "makes": "Disposable plastic food containers, disposable and biodegradable spoons and cutlery. Trades as Shree Bioware. IndiaMART catalogue lists: 500 ml Disposable Plastic Food Container. Makes disposable plastic food containers (500 ml), glasses, spoons, forks, stirrers and shakers; also wooden cutlery and paper straws. Since 1999.",
    "src": "Verified: shreebioware.com + IndiaMART Odhav profile · product from the company's own IndiaMART catalogue (https://www.indiamart.com/shree-raj-rajendra/)",
    "tags": [
     {
@@ -6284,6 +6328,10 @@
     {
      "t": "Thin wall",
      "c": "big"
+    },
+    {
+     "t": "Thin Wall",
+     "c": ""
     }
    ],
    "precise": true,
@@ -7759,68 +7807,6 @@
    "fit": "good",
    "why": "Plastics processor — opaque grades very likely, confirm on the call",
    "sortOrder": 451
-  },
-  {
-   "id": "G12-goldcoin-plastic-india",
-   "legId": "G12",
-   "name": "Goldcoin Plastic (india)",
-   "addr": "Vatva GIDC phases 1-4, 382445 · plot not published",
-   "makes": "GSPMA product record lists: CARBOY. Opacity not stated — confirm on the call.",
-   "src": "Vatva GIDC company register (gidc.co.in) — name confirmed, plot not listed · product from the association's own product_manufactured record",
-   "tags": [
-    {
-     "t": "Plastics",
-     "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
-    },
-    {
-     "t": "Blow-moulded bottles",
-     "c": "big"
-    }
-   ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Goldcoin%20Plastic%20%28india%29%2C%20Vatva%20GIDC%20Estate%2C%20Ahmedabad%20382445",
-   "tel": "",
-   "telLabel": "",
-   "link": "",
-   "linkLabel": "",
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "sortOrder": 453
-  },
-  {
-   "id": "G12-j-b-packaging",
-   "legId": "G12",
-   "name": "J B Packaging",
-   "addr": "Vatva GIDC phases 1-4, 382445 · plot not published",
-   "makes": "GSPMA product record lists: PP WOVEN, WOVEN BAG, WOVEN.",
-   "src": "Vatva GIDC company register (gidc.co.in) — name confirmed, plot not listed · product from the association's own product_manufactured record",
-   "tags": [
-    {
-     "t": "Packaging",
-     "c": ""
-    },
-    {
-     "t": "Plot needed",
-     "c": "warn"
-    },
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    }
-   ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=J%20B%20Packaging%2C%20Vatva%20GIDC%20Estate%2C%20Ahmedabad%20382445",
-   "tel": "",
-   "telLabel": "",
-   "link": "",
-   "linkLabel": "",
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "sortOrder": 454
   },
   {
    "id": "G13-nandishwari-packaging",
@@ -9353,7 +9339,7 @@
    "legId": "S17",
    "name": "Muscat Polymers Pvt Ltd",
    "addr": "Shapar-Veraval, Rajkot 360024 · plot not published",
-   "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN.",
+   "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN. IndiaMART catalogue lists: FIBC Packaging Bags; PP (Polypropylene) Woven Laminated Bags; Woven Sacks & Bag.",
    "src": "Shapar / Veraval GIDC company register (gidc.co.in) — name confirmed, plot not listed; machinery, toolroom, trading and PET names were filtered out before this list was built · product from the association's own product_manufactured record",
    "tags": [
     {
@@ -9373,8 +9359,8 @@
    "map": "https://www.google.com/maps/search/?api=1&query=Muscat%20Polymers%20Pvt%20Ltd%2C%20Shapar%20Veraval%20Industrial%20Area%2C%20Rajkot%20360024",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/muscatpolymers/",
+   "linkLabel": "IndiaMART",
    "fit": "good",
    "why": "Plastics processor — opaque grades very likely, confirm on the call",
    "sortOrder": 987
@@ -11959,7 +11945,7 @@
   {
    "legId": "GS5",
    "id": "GS5-blacksmith-woven-conversion-pvt-ltd",
-   "name": "Blacksmith Woven Conversion Pvt.. Ltd..",
+   "name": "Blacksmith Woven Conversion Pvt. Ltd.",
    "addr": "PLOT NO. 64/1/F, PHASE - I, GIDC, OPP. CANARA BANK, NR. GUJARAT FOUNDRY, VATVA GIDC, Ahmedabad",
    "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: WOVEN BAG, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Jaydeep Panchal · product from the association's own product_manufactured record",
@@ -12128,7 +12114,7 @@
    "id": "GS7-poly-plast-industries",
    "name": "Poly Plast Industries",
    "addr": "C/O. SHIVANGI PACKAGING98, ADARSH IND. ESTATEOPP.CHAKUDIA MAHADEVRAKHIAL, Ahmedabad",
-   "makes": "GSPMA product record lists: HM BAGS, HM BAG.",
+   "makes": "GSPMA product record lists: HM BAGS, HM BAG. GSPMA product record lists: HM BAG.",
    "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Ketan Shah · product from the association's own product_manufactured record",
    "tags": [
     {
@@ -13015,7 +13001,7 @@
    "id": "GS11-p-r-polymers",
    "name": "P. R. Polymers",
    "addr": "190, SHANKAR ESTATENEAR RENUBHAI ESTATECTMAMRAIWADI, Ahmedabad",
-   "makes": "GSPMA product record lists: JARS, JAR. Opacity not stated — confirm on the call. IndiaMART catalogue lists: Plastic Bag; Oil Bottle; EMPTY Lubricant Oil Bottle; Lubricant Oil Bottles.",
+   "makes": "GSPMA product record lists: JARS, JAR. Opacity not stated — confirm on the call. IndiaMART catalogue lists: Plastic Bag; Oil Bottle; EMPTY Lubricant Oil Bottle; Lubricant Oil Bottles. GSPMA product record lists: JAR. Opacity not stated — confirm on the call.",
    "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Ghanshyambhai Patel · product from the association's own product_manufactured record · product from the company's own IndiaMART catalogue (https://www.indiamart.com/pr-polymers/)",
    "tags": [
     {
@@ -13964,7 +13950,7 @@
    "id": "GS24-k-d-enterprise",
    "name": "K. D. Enterprise",
    "addr": "80, VISHALA IND. ESTATENR. MADHURAM ESTATEB/H. SAHJANAND BUSINESS PARKS.P. RING ROAD, NIKOL, Ahmedabad",
-   "makes": "GSPMA product record lists: GARBAGE BAG, GARBAGE. IndiaMART catalogue lists: Black Bin Garbage Bag, Capacity: 5kg; Without Handle Oxo Biodegradable Garbage Bag; Compostable Garbage Bag.",
+   "makes": "GSPMA product record lists: GARBAGE BAG, GARBAGE. IndiaMART catalogue lists: Black Bin Garbage Bag, Capacity: 5kg; Without Handle Oxo Biodegradable Garbage Bag; Compostable Garbage Bag. GSPMA product record lists: GARBAGE BAG.",
    "src": "GSPMA members directory (gspma.in) — company name, plant address and proprietor as filed with the association. Contact on file: Dahyabhai Mohanbhai Prajapati · product from the association's own product_manufactured record · product from the company's own IndiaMART catalogue (https://www.indiamart.com/kdenterprise-ahmedabad/)",
    "tags": [
     {
@@ -14098,7 +14084,7 @@
   {
    "legId": "GP1",
    "id": "GP1-mj-plastic-industries-pvt-ltd",
-   "name": "Mj Plastic Industries Pvt.. Ltd..",
+   "name": "Mj Plastic Industries Pvt. Ltd.",
    "addr": "SURVEY NO. 2065",
    "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. GSPMA product record lists: BOTTLE, HDPE BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: M. S. Harsoliya",
@@ -14175,7 +14161,7 @@
   {
    "legId": "GP1",
    "id": "GP1-denis-chem-lab-ltd",
-   "name": "Denis Chem Lab Ltd..",
+   "name": "Denis Chem Lab Ltd.",
    "addr": "401, \"ABHISHREE\", OPP.OM TOWERNR.BIDIWALA PARKSATELLITE",
    "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. GSPMA product record lists: BOTTLES, BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Drhimanshu C Patel",
@@ -14202,7 +14188,7 @@
   {
    "legId": "GP1",
    "id": "GP1-packwell-industries-valsad-pvt-ltd",
-   "name": "Packwell Industries(Valsad)Pvt..Ltd..",
+   "name": "Packwell Industries(Valsad)Pvt.Ltd.",
    "addr": "SHED NO.A-1/58, GIDC INDUSTRIAL AREAKILLA-PARDI",
    "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. GSPMA product record lists: BOTTLES, BOTTLE, HDPE BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. IndiaMART catalogue lists: White 2ltr HDPE Plastic Square Jar; 500ml HDPE Plastic Square Jar; 650ml HDPE Plastic Round Jar; 30ml Pharma Bottle.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Bakul Gor · product from the company's own IndiaMART catalogue (https://www.indiamart.com/packwellindustriesvalsad/)",
@@ -14449,7 +14435,7 @@
   {
    "legId": "GP1",
    "id": "GP1-asia-woven-sacks-pvt-ltd",
-   "name": "Asia Woven Sacks Pvt..Ltd..",
+   "name": "Asia Woven Sacks Pvt.Ltd.",
    "addr": "C/O. ASIA BULK SACKS PVT. LD.408, TITANIUM ONE, NR. RAJPATH CLUB, S.G. HIGHWAYBODAKDEV",
    "makes": "GSPMA product record lists: HDPE BAG.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Ajit Chaudhari",
@@ -14553,7 +14539,7 @@
   {
    "legId": "GP1",
    "id": "GP1-soni-polyplast-p-ltd",
-   "name": "Soni Polyplast (P) Ltd..",
+   "name": "Soni Polyplast (P) Ltd.",
    "addr": "C/O. KAMLESH H. MAHESHWARIBUNGLOW NO.12, SHUKAN PALACE-2, SCIENCE CITY ROAD",
    "makes": "GSPMA product record lists: JAR. Opacity not stated — confirm on the call. GSPMA product record lists: JARS, JAR. Opacity not stated — confirm on the call.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Kamlesh Maheshwari",
@@ -14676,20 +14662,24 @@
   {
    "legId": "GP1",
    "id": "GP1-koshambh-multitred-pvt-ltd",
-   "name": "Koshambh Multitred Pvt.. Ltd..",
+   "name": "Koshambh Multitred Pvt. Ltd.",
    "addr": "PLOT NO-E-12GIDC MANJUSARSAVLI",
-   "makes": "GSPMA product record lists: PLASTIC BAG.",
+   "makes": "GSPMA product record lists: PLASTIC BAG. IndiaMART catalogue lists: Yellow Pp Woven Laminated Bag, For Packaging.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Amrish Patel",
    "tags": [
     {
      "t": "Carry & garbage bags",
      "c": "big"
+    },
+    {
+     "t": "Woven bags & sacks",
+     "c": "big"
     }
    ],
    "tel": "",
    "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.koshambhmultitred.com/",
+   "linkLabel": "IndiaMART",
    "precise": true,
    "sortOrder": 2074,
    "fit": "good",
@@ -15146,7 +15136,7 @@
   {
    "legId": "GP2",
    "id": "GP2-varad-bulk-packaging-pvt-ltd",
-   "name": "Varad Bulk Packaging Pvt.. Ltd..",
+   "name": "Varad Bulk Packaging Pvt. Ltd.",
    "addr": "364/A, GIDC ROAD \" A\" CHITRA, NR. MADHULI CHOWK",
    "makes": "GSPMA product record lists: JUMBO BAG. GSPMA product record lists: JUMBO BAG, JUMBO.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Amit K. Raval",
@@ -15173,7 +15163,7 @@
   {
    "legId": "GP2",
    "id": "GP2-neptune-polymers-pvt-ltd",
-   "name": "Neptune Polymers Pvt.. Ltd..",
+   "name": "Neptune Polymers Pvt. Ltd.",
    "addr": "529 \\ 10\\1, OLD DALIA BUILDING, OPP. TOWN HALL, ELLISBRIDGE",
    "makes": "GSPMA product record lists: JUMBO BAG, WOVEN BAG. GSPMA product record lists: JUMBO BAG, JUMBO, PP WOVEN, WOVEN BAG, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Dipak A. Shah",
@@ -15200,7 +15190,7 @@
   {
    "legId": "GP2",
    "id": "GP2-jagannath-industries-pvt-ltd",
-   "name": "Jagannath Industries Pvt.. Ltd..",
+   "name": "Jagannath Industries Pvt. Ltd.",
    "addr": "PLOT NO. 222, JDA INDUSTRIAL AREA, JAITPURA",
    "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: PP WOVEN, WOVEN BAG, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Mohit Agrawal",
@@ -15373,9 +15363,9 @@
   {
    "legId": "GP2",
    "id": "GP2-promact-plastics-ltd",
-   "name": "Promact Plastics Ltd..",
+   "name": "Promact Plastics Ltd.",
    "addr": "391-404, G.I.D.CMODHERA ROADDEDIASAN",
-   "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: WOVEN BAG, WOVEN.",
+   "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: WOVEN BAG, WOVEN. IndiaMART catalogue lists: Carry Bag; PP Woven Bags; PP Woven Sacks Bags; HDPE Woven Sacks Bags.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Jigneshbhai Vyas",
    "tags": [
     {
@@ -15385,12 +15375,16 @@
     {
      "t": "Plot needed",
      "c": ""
+    },
+    {
+     "t": "Carry & garbage bags",
+     "c": "big"
     }
    ],
    "tel": "",
    "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/ppltd/",
+   "linkLabel": "IndiaMART",
    "precise": false,
    "sortOrder": 2101,
    "fit": "good",
@@ -15400,7 +15394,7 @@
   {
    "legId": "GP2",
    "id": "GP2-gujarat-dyestuff-industries-pvt-ltd",
-   "name": "Gujarat Dyestuff Industries Pvt.. Ltd..",
+   "name": "Gujarat Dyestuff Industries Pvt. Ltd.",
    "addr": "16, AARYAN CORPORATE PARKNR. SHILAJ RAILWAY CROSSINGTHALTEJ",
    "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: PP WOVEN, SACK, WOVEN BAG, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Rajesh Tibrewal",
@@ -15427,7 +15421,7 @@
   {
    "legId": "GP2",
    "id": "GP2-veeshna-polypack-pvt-ltd",
-   "name": "Veeshna Polypack Pvt..Ltd..",
+   "name": "Veeshna Polypack Pvt.Ltd.",
    "addr": "9, SHWETA PARK SOCIETYPART- IINR. MANEKBAUG HALLAMBAWADI",
    "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: HDPE WOVEN, WOVEN BAG, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Minesh A Shah",
@@ -15454,7 +15448,7 @@
   {
    "legId": "GP2",
    "id": "GP2-gujarat-ambuja-exports-ltd",
-   "name": "Gujarat Ambuja Exports Ltd..",
+   "name": "Gujarat Ambuja Exports Ltd.",
    "addr": "\"AMBUJA TOWER\"OPP. SINDHU BHAWANSINDHU BHAWAN ROADBODAKDEV, PO.THALTEJ",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Rahul Sharma",
@@ -15558,7 +15552,7 @@
   {
    "legId": "GP2",
    "id": "GP2-technology-plastomech-pvt-ltd",
-   "name": "Technology Plastomech Pvt..Ltd.",
+   "name": "Technology Plastomech Pvt.Ltd.",
    "addr": "7, AMAN BUNGLOWS, B/H. MCDONALDS RESTAURANT, PRAHLADNAGAR",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Dipesh Shah",
@@ -15585,7 +15579,7 @@
   {
    "legId": "GP2",
    "id": "GP2-mayur-wovens-pvt-ltd",
-   "name": "Mayur Wovens Pvt..Ltd..",
+   "name": "Mayur Wovens Pvt.Ltd.",
    "addr": "7, ABHISHREE CORPORATE PARKOPP. SHELL PETROL PUMPISCON-AMBLI ROADBOPAL",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Shyam Tibrewal",
@@ -15639,7 +15633,7 @@
   {
    "legId": "GP2",
    "id": "GP2-bhagwati-polyweave-pvt-ltd",
-   "name": "Bhagwati Polyweave Pvt..Ltd..",
+   "name": "Bhagwati Polyweave Pvt.Ltd.",
    "addr": "PLOT NO.B-14/20, HOJIWALA IND.ESTATE, VILLAGE VANZ, SACHIN PALSANA ROAD",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Kishan L. Agarwal",
@@ -15662,7 +15656,7 @@
   {
    "legId": "GP2",
    "id": "GP2-shamco-plastics-pvt-ltd",
-   "name": "Shamco Plastics Pvt. Ltd..",
+   "name": "Shamco Plastics Pvt. Ltd.",
    "addr": "503, SKYLINE EPITOME, OPP.FATIMA HIGH SCHOOLNEXT TO JOLLY GYMKHANAKIROL ROADVIDYAVIHAR(W)",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: PP WOVEN, SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Haridas Bhanushali",
@@ -15689,7 +15683,7 @@
   {
    "legId": "GP2",
    "id": "GP2-olympic-synthetic-sacks-p-ltd",
-   "name": "Olympic Synthetic Sacks P. Ltd..",
+   "name": "Olympic Synthetic Sacks P. Ltd.",
    "addr": "154/155, GIDC ESTATE, PHASE-1, NAGALPUR",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: PP WOVEN, SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Dipak Patel",
@@ -15716,7 +15710,7 @@
   {
    "legId": "GP2",
    "id": "GP2-indralok-fabrics-p-ltd",
-   "name": "Indralok Fabrics P.Ltd..",
+   "name": "Indralok Fabrics P.Ltd.",
    "addr": "4A, VARDAN EXCLUSIVE, NR.VIMAL HOUSE, VITTHALBHAI PATELCOLONY, STADIUM ROAD, NAVRANGPURA",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Nirmalkumar Karnani",
@@ -15739,33 +15733,6 @@
    "fit": "good",
    "why": "Plastics processor — opaque grades very likely, confirm on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Indralok%20Fabrics%20P.Ltd..%2C%204A%2C%20VARDAN%20EXCLUSIVE%2C%20NR.VIMAL%20HOUSE%2C%20VITTHALBHAI%20PATELCOLONY%2C%20STADIUM%20ROAD%2C%20NAVRANGPURA%2C%20Gujarat"
-  },
-  {
-   "legId": "GP3",
-   "id": "GP3-poly-plast-industries",
-   "name": "Poly Plast Industries",
-   "addr": "C/O. SHIVANGI PACKAGING98, ADARSH IND. ESTATEOPP.CHAKUDIA MAHADEVRAKHIAL",
-   "makes": "GSPMA product record lists: HM BAG.",
-   "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Ketan Shah",
-   "tags": [
-    {
-     "t": "HM / HDPE bags",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 2115,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Poly%20Plast%20Industries%2C%20C%2FO.%20SHIVANGI%20PACKAGING98%2C%20ADARSH%20IND.%20ESTATEOPP.CHAKUDIA%20MAHADEVRAKHIAL%2C%20Gujarat"
   },
   {
    "legId": "GP3",
@@ -15797,7 +15764,7 @@
   {
    "legId": "GP3",
    "id": "GP3-eewa-engineering-co-pvt-ltd",
-   "name": "Eewa Engineering Co.Pvt..Ltd..",
+   "name": "Eewa Engineering Co.Pvt.Ltd.",
    "addr": "1, ANANT IND. ESTATE, OPP.COMET ESTATE, NAGARWEL HANUMAN ROADRAKHIAL",
    "makes": "GSPMA product record lists: PLASTIC BAG.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Anish Y. Patel",
@@ -15951,7 +15918,7 @@
   {
    "legId": "GP5",
    "id": "GP5-ginza-machinery-mfg-co",
-   "name": "Ginza Machinery Mfg.. Co.",
+   "name": "Ginza Machinery Mfg. Co.",
    "addr": "Plot No. 1106/07, PHASE-3, D-Road, GUDC, Vatva",
    "makes": "GSPMA product record lists: FIBC, WOVEN SACK.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Das Panchal",
@@ -15976,12 +15943,16 @@
    "id": "GP5-j-b-packaging",
    "name": "J. B. Packaging",
    "addr": "PLOT NO-123/B-1, GIDC PH-I, OPP. TORRENT LAB LTD., VATVA",
-   "makes": "GSPMA product record lists: WOVEN BAG.",
+   "makes": "GSPMA product record lists: WOVEN BAG. GSPMA product record lists: PP WOVEN, WOVEN BAG, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Hitesh V Patel",
    "tags": [
     {
      "t": "Woven bags & sacks",
      "c": "big"
+    },
+    {
+     "t": "Packaging",
+     "c": ""
     }
    ],
    "tel": "",
@@ -16026,7 +15997,7 @@
    "id": "GP6-swastik-multipack",
    "name": "Swastik Multipack",
    "addr": "SURVEY/F.P. NO. 2171, B/H. SUPER ESTATE, SANTEJ",
-   "makes": "GSPMA product record lists: JUMBO BAG, WOVEN BAG. GSPMA product record lists: JUMBO BAG, JUMBO, PP WOVEN, WOVEN BAG, WOVEN.",
+   "makes": "GSPMA product record lists: JUMBO BAG, WOVEN BAG. GSPMA product record lists: JUMBO BAG, JUMBO, PP WOVEN, WOVEN BAG, WOVEN. IndiaMART catalogue lists: Multicolor Pp Woven Bags; Polypropylene Woven Sacks, 150 Kg; White,Brown Hdpe Woven Bag, For Packaging.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Viralbhai D. Ruparelia",
    "tags": [
     {
@@ -16036,8 +16007,8 @@
    ],
    "tel": "",
    "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/swastikmultipack/",
+   "linkLabel": "IndiaMART",
    "precise": true,
    "sortOrder": 2126,
    "fit": "good",
@@ -16074,7 +16045,7 @@
   {
    "legId": "GP7",
    "id": "GP7-suman-industrial-product-p-ltd",
-   "name": "Suman Industrial Product P.Ltd..",
+   "name": "Suman Industrial Product P.Ltd.",
    "addr": "PLOT NO.3424/25, GIDC, ANKLESHWAR",
    "makes": "GSPMA product record lists: POLYTHENE BAG. GSPMA product record lists: POLYTHENE BAG, POLYTHENE.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Hanuman Parikh",
@@ -16149,7 +16120,7 @@
    "id": "GP9-shri-navkar-blowpack-private-limited",
    "name": "Shri Navkar Blowpack Private Limited",
    "addr": "UNIT-II, PLOT NO.120-121/11 & 12, GIDC ESTATE, DIST-BHARUCH",
-   "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. GSPMA product record lists: BOTTLES, BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call.",
+   "makes": "GSPMA product record lists: BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. GSPMA product record lists: BOTTLES, BOTTLE. Blow-moulded; PET or HDPE not stated. Opacity not stated — confirm on the call. IndiaMART catalogue lists: 5 Litre Half Round Jerry Can; Euro Neck HDPE Bottles; GLYPHOSATE SHAPE BOTTLE.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Deepak S. Nahar",
    "tags": [
     {
@@ -16159,8 +16130,8 @@
    ],
    "tel": "",
    "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.indiamart.com/shrinavkar-blowpack/",
+   "linkLabel": "IndiaMART",
    "precise": true,
    "sortOrder": 2131,
    "fit": "good",
@@ -16193,87 +16164,6 @@
    "fit": "good",
    "why": "Plastics processor — opaque grades very likely, confirm on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Shreeji%20Plasto-Pack(India)%2C%20D-II%20E-251%2C%20GIDC%20DAHEJ-II%2C%20NR.%20MRF%20LTD%2C%20RAHIYAD%20TO%20VAGRA%20ROADGALENDATA.%20VAGRA%2C%20Gujarat"
-  },
-  {
-   "legId": "GP11",
-   "id": "GP11-p-r-polymers",
-   "name": "P. R. Polymers",
-   "addr": "190, SHANKAR ESTATENEAR RENUBHAI ESTATECTMAMRAIWADI",
-   "makes": "GSPMA product record lists: JAR. Opacity not stated — confirm on the call.",
-   "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Ghanshyambhai Patel",
-   "tags": [
-    {
-     "t": "Jars",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 2133,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=P.%20R.%20Polymers%2C%20190%2C%20SHANKAR%20ESTATENEAR%20RENUBHAI%20ESTATECTMAMRAIWADI%2C%20Gujarat"
-  },
-  {
-   "legId": "GP12",
-   "id": "GP12-euphoria-packaging-pvt-ltd",
-   "name": "Euphoria Packaging Pvt.. Ltd..",
-   "addr": "BLOCK A/3, SURVEY 396, PAIKI 4, GSL NOVA COMPOUND, SARKHEJ-BAWLA ROAD, MORAIYA",
-   "makes": "GSPMA product record lists: COURIER BAG.",
-   "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Vinayak Sunilkumar Gupta",
-   "tags": [
-    {
-     "t": "Carry & garbage bags",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 2134,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Euphoria%20Packaging%20Pvt..%20Ltd..%2C%20BLOCK%20A%2F3%2C%20SURVEY%20396%2C%20PAIKI%204%2C%20GSL%20NOVA%20COMPOUND%2C%20SARKHEJ-BAWLA%20ROAD%2C%20MORAIYA%2C%20Gujarat"
-  },
-  {
-   "legId": "GP13",
-   "id": "GP13-k-d-enterprise",
-   "name": "K. D. Enterprise",
-   "addr": "80, VISHALA IND. ESTATENR. MADHURAM ESTATEB/H. SAHJANAND BUSINESS PARKS.P. RING ROAD, NIKOL",
-   "makes": "GSPMA product record lists: GARBAGE BAG.",
-   "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Dahyabhai Mohanbhai Prajapati",
-   "tags": [
-    {
-     "t": "Carry & garbage bags",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
-   "precise": false,
-   "sortOrder": 2135,
-   "fit": "good",
-   "why": "Plastics processor — opaque grades very likely, confirm on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=K.%20D.%20Enterprise%2C%2080%2C%20VISHALA%20IND.%20ESTATENR.%20MADHURAM%20ESTATEB%2FH.%20SAHJANAND%20BUSINESS%20PARKS.P.%20RING%20ROAD%2C%20NIKOL%2C%20Gujarat"
   },
   {
    "legId": "GP14",
@@ -16332,7 +16222,7 @@
   {
    "legId": "GP16",
    "id": "GP16-pruthvi-poly-pack-pvt-ltd",
-   "name": "Pruthvi Poly Pack Pvt..Ltd..",
+   "name": "Pruthvi Poly Pack Pvt.Ltd.",
    "addr": "C/O ZEALOT BALL INDUSTIRESK1/86, GIDC AREA, SANALA ROADMORBI",
    "makes": "GSPMA product record lists: WOVEN SACK. GSPMA product record lists: HDPE WOVEN, SACK, WOVEN SACK, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Mansukh Patel",
@@ -16694,7 +16584,7 @@
   {
    "legId": "GP17",
    "id": "GP17-chipco-bonding-systems-i-pvt-ltd",
-   "name": "Chipco Bonding Systems (I) Pvt..Ltd..",
+   "name": "Chipco Bonding Systems (I) Pvt.Ltd.",
    "addr": "\"SHREEKUNJ\"APT., 4TH FLOORKRUSHNA SOC.NR. SANCHAR FLATSOPP.GUJ.COLLEGE CRICKET GROUNDELLISBRIDGE",
    "makes": "GSPMA product record lists: LDPE BAG.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Parthiv P. Mehta",
@@ -16976,7 +16866,7 @@
   {
    "legId": "GP17",
    "id": "GP17-parko-plast-pvt-ltd",
-   "name": "Parko Plast Pvt..Ltd..",
+   "name": "Parko Plast Pvt.Ltd.",
    "addr": "32-33, SUKURT INDUSTRIAL ESTATNR. MEMCO TOLNAKA, X-ROADNARODA ROAD",
    "makes": "GSPMA product record lists: PRINTED BAG.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Harish Patel",
@@ -17030,7 +16920,7 @@
   {
    "legId": "GP17",
    "id": "GP17-basuri-industries-pvt-ltd",
-   "name": "Basuri Industries Pvt.. Ltd..",
+   "name": "Basuri Industries Pvt. Ltd.",
    "addr": "SHED NO.146, SHYAM INDUSTRIAL PARK, BAKROL-BUJRANG, TA-DASKROI",
    "makes": "GSPMA product record lists: FOOD CONTAINER, TAKEAWAY.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Vishal Agrawal",
@@ -17246,7 +17136,7 @@
   {
    "legId": "GP17",
    "id": "GP17-ranasaria-polypack-pvt-ltd",
-   "name": "Ranasaria Polypack Pvt..Ltd..",
+   "name": "Ranasaria Polypack Pvt.Ltd.",
    "addr": "83, NUTAN CLOTH MARKET, O/S RAIPUR GATERAIPUR",
    "makes": "GSPMA product record lists: HDPE WOVEN, SACK, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Sunil Ranasaria",
@@ -17273,7 +17163,7 @@
   {
    "legId": "GP17",
    "id": "GP17-shri-jagdamba-polymers-ltd",
-   "name": "Shri Jagdamba Polymers Ltd..",
+   "name": "Shri Jagdamba Polymers Ltd.",
    "addr": "\"HARMONY\"-15/A, 4TH FLOOR, SHREE VIDHYANAGAR CO. OP. HOU. SOC. LTD., OPP. NABARD OFFICE, NR. USMANPURA GARDEN, USMANPURA",
    "makes": "GSPMA product record lists: HDPE WOVEN, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Vikas Agarwal",
@@ -17431,7 +17321,7 @@
   {
    "legId": "GP17",
    "id": "GP17-shri-ambica-polymer-pvt-ltd",
-   "name": "Shri Ambica Polymer Pvt..Ltd..",
+   "name": "Shri Ambica Polymer Pvt.Ltd.",
    "addr": "A/3, 1ST FLOORSAFAL PROFITAIRENR. AUDA GARDENPRAHLADNAGAR",
    "makes": "GSPMA product record lists: PP WOVEN, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Jyotika Nagri",
@@ -17485,7 +17375,7 @@
   {
    "legId": "GP17",
    "id": "GP17-gurukrupa-polyplast-ltd",
-   "name": "Gurukrupa Polyplast Ltd..",
+   "name": "Gurukrupa Polyplast Ltd.",
    "addr": "D-411SHIROMANI COMPLEXNEHRU NAGARSATELLITE ROAD",
    "makes": "GSPMA product record lists: PP WOVEN, SACK, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Gopal Agarwalla",
@@ -17566,7 +17456,7 @@
   {
    "legId": "GP18",
    "id": "GP18-lincon-polymers-pvt-ltd",
-   "name": "Lincon Polymers Pvt..Ltd..",
+   "name": "Lincon Polymers Pvt.Ltd.",
    "addr": "308, SHANTI MALL, NR.SATADHAR CHAR RASTAOPP NAVRANG TOWER, N/R BHARAT PETROL PUMPGHATLODIA",
    "makes": "GSPMA product record lists: PP WOVEN, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Paresh B Patel",
@@ -17620,7 +17510,7 @@
   {
    "legId": "GP18",
    "id": "GP18-svar-synthetics-pvt-ltd",
-   "name": "Svar Synthetics Pvt.. Ltd..",
+   "name": "Svar Synthetics Pvt. Ltd.",
    "addr": "31, MADHUBAN TOWER, BD. TOWN HALL, ELLISBRIDGE",
    "makes": "GSPMA product record lists: PP WOVEN, SACK, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: B. M. Rungta",
@@ -17647,7 +17537,7 @@
   {
    "legId": "GP18",
    "id": "GP18-dura-syntex-ltd",
-   "name": "Dura Syntex Ltd..",
+   "name": "Dura Syntex Ltd.",
    "addr": "C/O. HAMI ENTERPRISE LTD., 905, RATNANJALI SQUARE-NR. GLORIA, PRERNA TIRTH DERASAR ROAD, JODHOUR VILLAGE, PRAHLADNAGAR",
    "makes": "GSPMA product record lists: PP WOVEN, SACK, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: Surender Choudhary",
@@ -17697,7 +17587,7 @@
   {
    "legId": "GP18",
    "id": "GP18-veer-plastics-pvt-ltd",
-   "name": "Veer Plastics Pvt.. Ltd..",
+   "name": "Veer Plastics Pvt. Ltd.",
    "addr": "104, SARDAR PATEL COLONY(1ST FSTADIUM ROAD, P.O.NAVJIVANINCOME TAX",
    "makes": "GSPMA product record lists: SACK, WOVEN FABRIC, WOVEN.",
    "src": "GSPMA members directory (gspma.in) — matched on the association's own product_manufactured record. Contact on file: K. S. Arora",
@@ -18481,7 +18371,7 @@
   {
    "legId": "IM1",
    "id": "IM1-sumiran-foods-pvt-ltd",
-   "name": "Sumiran Foods Pvt.. Ltd..",
+   "name": "Sumiran Foods Pvt. Ltd.",
    "addr": "Ahmedabad 380008, Gujarat",
    "makes": "IndiaMART catalogue lists: Shreeji Dairy Cashew Walnut Matho Shrikhand, Size Available: Regular, Packaging Type: Sweet Box; Shreeji Dairy Cookie Cream Matho Shrikhand, Size Available: Regular, Packaging Type: Sweet Box.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Karan Desai (Director)",
@@ -18717,33 +18607,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Deep%20Worldwide%20LLP%2C%20Ahmedabad%20380013%2C%20Gujarat"
-  },
-  {
-   "legId": "IM1",
-   "id": "IM1-plastene-india-limited",
-   "name": "Plastene India Limited",
-   "addr": "Ahmedabad 380013, Gujarat",
-   "makes": "IndiaMART catalogue lists: Printed Woven Bag; Jumbo Bags; Woven Bag.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Pritesh Ltd (Manager)",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/plastene-india-limited-gujarat/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 2226,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Plastene%20India%20Limited%2C%20Ahmedabad%20380013%2C%20Gujarat"
   },
   {
    "legId": "IM1",
@@ -18999,7 +18862,7 @@
   {
    "legId": "IM2",
    "id": "IM2-siddhi-ploymers-pvt-ltd",
-   "name": "Siddhi Ploymers Pvt.. Ltd..",
+   "name": "Siddhi Ploymers Pvt. Ltd.",
    "addr": "Ahmedabad 380016, Gujarat",
    "makes": "IndiaMART catalogue lists: HDPE Printed Woven Bag; Printed BOPP Bag; Plain BOPP Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Dhruvesh Shah (Manager)",
@@ -20855,37 +20718,6 @@
   },
   {
    "legId": "IM3",
-   "id": "IM3-promact-plastics-limited",
-   "name": "Promact Plastics Limited",
-   "addr": "Ahmedabad 380060, Gujarat",
-   "makes": "IndiaMART catalogue lists: Carry Bag; PP Woven Bags; PP Woven Sacks Bags; HDPE Woven Sacks Bags.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
-   "tags": [
-    {
-     "t": "Carry & garbage bags",
-     "c": "big"
-    },
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/ppltd/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 2299,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Promact%20Plastics%20Limited%2C%20Ahmedabad%20380060%2C%20Gujarat"
-  },
-  {
-   "legId": "IM3",
    "id": "IM3-seal-pack-industries",
    "name": "Seal Pack Industries",
    "addr": "Ahmedabad 380060, Gujarat",
@@ -20941,7 +20773,7 @@
   {
    "legId": "IM3",
    "id": "IM3-barnett-polypet-pvt-ltd",
-   "name": "Barnett Polypet Pvt.. Ltd..",
+   "name": "Barnett Polypet Pvt. Ltd.",
    "addr": "Ahmedabad 380061, Gujarat",
    "makes": "IndiaMART catalogue lists: Unigreen Green Compostable Cornstarch Garbage Bag, 32*42 (inch); Biodegradable and Compostable Bags, Size/Dimension: 11x14 inch; Unigreen Compostable Bag On Roll.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Mr.Urvish Patel (Managing Director)",
@@ -22278,7 +22110,7 @@
   {
    "legId": "IM4",
    "id": "IM4-apex-gujarat-plasto-chem-pvt-ltd",
-   "name": "Apex Gujarat Plasto Chem Pvt.. Ltd..",
+   "name": "Apex Gujarat Plasto Chem Pvt. Ltd.",
    "addr": "14, Rajkamal Estate, near G.D. High School, Naroda Memco Road, Ahmedabad 382345",
    "makes": "Makes HDPE bottles, IBM tablet containers and plastic jars, including protein jars.",
    "src": "https://www.exportersindia.com/apex-gujarat-plasto-chem-pvt-ltd/about-us.htm",
@@ -24311,7 +24143,7 @@
   {
    "legId": "IM6",
    "id": "IM6-shubh-polyfab-pvt-ltd",
-   "name": "Shubh Polyfab Pvt.. Ltd..",
+   "name": "Shubh Polyfab Pvt. Ltd.",
    "addr": "Ahmedabad 382425, Gujarat",
    "makes": "IndiaMART catalogue lists: Export Quality Fibc Bags; Full Loop Jumbo Bags 500kgs/750kgs/1000kgs/1500kg; 500Kg Jumbo Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Parshwa Bhansali (Manager)",
@@ -26128,7 +25960,7 @@
   {
    "legId": "IM8",
    "id": "IM8-joylax-nonwoven-fabrics-pvt-ltd",
-   "name": "Joylax Nonwoven Fabrics Pvt.. Ltd..",
+   "name": "Joylax Nonwoven Fabrics Pvt. Ltd.",
    "addr": "Ahmedabad 382443, Gujarat",
    "makes": "IndiaMART catalogue lists: W- Cut JOYLAX Non Woven Plain W Cut Bags; U- Cut JOYLAX Non Woven U Cut Bags; JOYLAX Non Woven Shoes Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Paresh Thakkar (Managing Director)",
@@ -27399,33 +27231,6 @@
   },
   {
    "legId": "IM9",
-   "id": "IM9-euphoria-packaging-private-limited",
-   "name": "Euphoria Packaging Private Limited",
-   "addr": "Ahmedabad, Gujarat",
-   "makes": "IndiaMART catalogue lists: LDPE Plain Coex Poly Bags, For Packaging.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
-   "tags": [
-    {
-     "t": "Carry & garbage bags",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.euphoriapack.in/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 2530,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Euphoria%20Packaging%20Private%20Limited%2C%20Ahmedabad%2C%20Gujarat"
-  },
-  {
-   "legId": "IM9",
    "id": "IM9-ajay-techno-world",
    "name": "Ajay Techno World",
    "addr": "Ahmedabad - 380008, Gujarat",
@@ -28160,33 +27965,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Kalpesh%20Packaging%2C%20Rajkot%20360001%2C%20Gujarat"
-  },
-  {
-   "legId": "IM11",
-   "id": "IM11-muscat-polymers-private-limited",
-   "name": "Muscat Polymers Private Limited",
-   "addr": "Rajkot 360001, Gujarat",
-   "makes": "IndiaMART catalogue lists: FIBC Packaging Bags; PP (Polypropylene) Woven Laminated Bags; Woven Sacks & Bag.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Shrenik Doshi (Manager)",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/muscatpolymers/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 2558,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Muscat%20Polymers%20Private%20Limited%2C%20Rajkot%20360001%2C%20Gujarat"
   },
   {
    "legId": "IM11",
@@ -31550,7 +31328,7 @@
   {
    "legId": "IM14",
    "id": "IM14-atulya-polypack-pvt-ltd",
-   "name": "Atulya Polypack Pvt.. Ltd..",
+   "name": "Atulya Polypack Pvt. Ltd.",
    "addr": "Rajkot 360006, Gujarat",
    "makes": "IndiaMART catalogue lists: HDPE D Cut Bag; Hdpe Pp Fabric Roll; HDPE Cement Bag; Pp Woven Fabric.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Dhavan Gokani (Owner)",
@@ -31778,33 +31556,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Almighty%20Agrotech%20Private%20Limited%2C%20Rajkot%20360021%2C%20Gujarat"
-  },
-  {
-   "legId": "IM14",
-   "id": "IM14-miracle-plastics-private-limited",
-   "name": "Miracle Plastics Private Limited",
-   "addr": "Rajkot 360021, Gujarat",
-   "makes": "IndiaMART catalogue lists: Curd Glass 130ml.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Alok R. Patel (Director)",
-   "tags": [
-    {
-     "t": "Ice-cream & curd tubs",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/miracle-plastics/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 2687,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Miracle%20Plastics%20Private%20Limited%2C%20Rajkot%20360021%2C%20Gujarat"
   },
   {
    "legId": "IM14",
@@ -32122,7 +31873,7 @@
   {
    "legId": "IM14",
    "id": "IM14-rototon-poly-pack-pvt-ltd",
-   "name": "Rototon Poly Pack Pvt.. Ltd..",
+   "name": "Rototon Poly Pack Pvt. Ltd.",
    "addr": "Rajkot 360021, Gujarat",
    "makes": "IndiaMART catalogue lists: Courier Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Devang Gadesha (Manager)",
@@ -33996,7 +33747,7 @@
   {
    "legId": "IM16",
    "id": "IM16-rajoo-bausano-extrusion-pvt-ltd",
-   "name": "Rajoo Bausano Extrusion Pvt.. Ltd..",
+   "name": "Rajoo Bausano Extrusion Pvt. Ltd.",
    "addr": "Rajkot 360024, Gujarat",
    "makes": "IndiaMART catalogue lists: MultiFoil Lite Shopping and courier bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Samir Padhiyar (Owner)",
@@ -35916,7 +35667,7 @@
   {
    "legId": "IM18",
    "id": "IM18-karam-multipack-pvt-ltd",
-   "name": "Karam Multipack Pvt.. Ltd..",
+   "name": "Karam Multipack Pvt. Ltd.",
    "addr": "Rajkot - 360024, Gujarat",
    "makes": "IndiaMART catalogue lists: Non Woven Colorful Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Himanshu Marvania (Managing Director)",
@@ -36800,7 +36551,7 @@
   {
    "legId": "IM19",
    "id": "IM19-geotex-textile-pvt-ltd",
-   "name": "Geotex Textile Pvt.. Ltd..",
+   "name": "Geotex Textile Pvt. Ltd.",
    "addr": "Surat 394110, Gujarat",
    "makes": "IndiaMART catalogue lists: Printed Non Woven Rice Bag; Non Woven Rice Bag; PP Woven Bag; White Polypropylene Woven Sack.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -38285,7 +38036,7 @@
   {
    "legId": "IM20",
    "id": "IM20-gopikishan-polyplast-pvt-ltd",
-   "name": "Gopikishan Polyplast Pvt.. Ltd..",
+   "name": "Gopikishan Polyplast Pvt. Ltd.",
    "addr": "Surat 394210, Gujarat",
    "makes": "IndiaMART catalogue lists: PP Woven Bags; 2000 Kg Plastic FIBC Bag, For Packaging; >2 ton U Panel Jumbo Bag, For Packaging.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Manoj Agarwal (CEO)",
@@ -39692,7 +39443,7 @@
   {
    "legId": "IM21",
    "id": "IM21-arham-poly-prints-i-pvt-ltd",
-   "name": "Arham Poly Prints I Pvt.. Ltd..",
+   "name": "Arham Poly Prints I Pvt. Ltd.",
    "addr": "Surat 395002, Gujarat",
    "makes": "IndiaMART catalogue lists: Hm Roll Bag; Hm Handy Carry Bag; BOPP Plastic Bag; BOPP Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Deepak Baid (Owner)",
@@ -44973,7 +44724,7 @@
   {
    "legId": "IM26",
    "id": "IM26-nature-packwell-pvt-ltd",
-   "name": "Nature Packwell Pvt.. Ltd..",
+   "name": "Nature Packwell Pvt. Ltd.",
    "addr": "Vadodara 390020, Gujarat",
    "makes": "IndiaMART catalogue lists: Round Container. IndiaMART catalogue lists: Disposable Plastic Cup; Disposable Plastic Glass.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -45738,7 +45489,7 @@
   {
    "legId": "IM27",
    "id": "IM27-bullion-flexi-pack-pvt-ltd",
-   "name": "Bullion Flexi Pack Pvt.. Ltd..",
+   "name": "Bullion Flexi Pack Pvt. Ltd.",
    "addr": "Vadodara 391510, Gujarat",
    "makes": "IndiaMART catalogue lists: Compostable Carry Bag; Printed Courier Bag; Oxo Biodegradable Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -46055,7 +45806,7 @@
   {
    "legId": "IM27",
    "id": "IM27-dhruv-packaging-pvt-ltd",
-   "name": "Dhruv Packaging Pvt.. Ltd..",
+   "name": "Dhruv Packaging Pvt. Ltd.",
    "addr": "Vadodara 391775, Gujarat",
    "makes": "IndiaMART catalogue lists: 1-6 Plies Multiwall Brown Paper Sack.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Vishnu Patel (Owner)",
@@ -46278,37 +46029,6 @@
   },
   {
    "legId": "IM27",
-   "id": "IM27-star-plast-industries-private-limited",
-   "name": "Star Plast Industries Private Limited",
-   "addr": "Vadodara - 390010, Gujarat",
-   "makes": "IndiaMART catalogue lists: 1000 ML Plastic Food Container; Hdpe Pharmaceutical Bottles 500 ML.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Ashish Arun Gajjar (Partner)",
-   "tags": [
-    {
-     "t": "Thin wall",
-     "c": "big"
-    },
-    {
-     "t": "Blow-moulded bottles",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.starplasticindustries.com/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3197,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Star%20Plast%20Industries%20Private%20Limited%2C%20Vadodara%20-%20390010%2C%20Gujarat"
-  },
-  {
-   "legId": "IM27",
    "id": "IM27-merlin-dentifrices-private-limited",
    "name": "Merlin Dentifrices Private Limited",
    "addr": "Vadodara, Gujarat",
@@ -46418,33 +46138,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Sona%20Flex%20Industries%2C%20Vadodara%20-%20391775%2C%20Gujarat"
-  },
-  {
-   "legId": "IM28",
-   "id": "IM28-koshambh-multitred-private-limited",
-   "name": "Koshambh Multitred Private Limited",
-   "addr": "Vadodara, Gujarat",
-   "makes": "IndiaMART catalogue lists: Yellow Pp Woven Laminated Bag, For Packaging.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.koshambhmultitred.com/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3202,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Koshambh%20Multitred%20Private%20Limited%2C%20Vadodara%2C%20Gujarat"
   },
   {
    "legId": "IM28",
@@ -46611,7 +46304,7 @@
   {
    "legId": "IM28",
    "id": "IM28-new-century-filaments-pvt-ltd",
-   "name": "New Century Filaments Pvt.. Ltd..",
+   "name": "New Century Filaments Pvt. Ltd.",
    "addr": "Vadodara, Gujarat",
    "makes": "IndiaMART catalogue lists: White 1.0- 1.5 Ton PP Woven FIBC Bag, Storage Capacity: 500 To 2000 Kg; PP White Cement Jumbo Bag, Storage Capacity: 500 Kg To 2000 Kg; Polypropylene Woven Sacks, 10 Kg.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Mr. F.H. Khatri (Director)",
@@ -48461,7 +48154,7 @@
   {
    "legId": "IM30",
    "id": "IM30-sunbond-ceramic-pvt-ltd",
-   "name": "Sunbond Ceramic Pvt.. Ltd..",
+   "name": "Sunbond Ceramic Pvt. Ltd.",
    "addr": "Morbi 363642, Gujarat",
    "makes": "IndiaMART catalogue lists: Non woven Fabric & Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Manoj Patel (Director)",
@@ -48569,7 +48262,7 @@
   {
    "legId": "IM30",
    "id": "IM30-lexicon-ceramic-pvt-ltd",
-   "name": "Lexicon Ceramic Pvt.. Ltd..",
+   "name": "Lexicon Ceramic Pvt. Ltd.",
    "addr": "Morbi 363642, Gujarat",
    "makes": "IndiaMART catalogue lists: Fibc Jumbo Bag; Pp Woven Shopping Bags; PP Woven Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Rajnikant Bhagiya (Director)",
@@ -48800,35 +48493,8 @@
   },
   {
    "legId": "IM31",
-   "id": "IM31-swastik-multipack",
-   "name": "Swastik Multipack",
-   "addr": "Kalol 382721, Gujarat",
-   "makes": "IndiaMART catalogue lists: Multicolor Pp Woven Bags; Polypropylene Woven Sacks, 150 Kg; White,Brown Hdpe Woven Bag, For Packaging.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Viral R (Partner)",
-   "tags": [
-    {
-     "t": "Woven bags & sacks",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/swastikmultipack/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3287,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Swastik%20Multipack%2C%20Kalol%20382721%2C%20Gujarat"
-  },
-  {
-   "legId": "IM31",
    "id": "IM31-wadhwa-polyfilms-pvt-ltd",
-   "name": "Wadhwa Polyfilms Pvt.. Ltd..",
+   "name": "Wadhwa Polyfilms Pvt. Ltd.",
    "addr": "Kalol 382721, Gujarat",
    "makes": "IndiaMART catalogue lists: HDPE Shopping Bags; HDPE Garbage Bags; LDPE Shopping Bags; Tamper Proof Courier Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Sukhbir Singh Wadhwa (Managing Director)",
@@ -49628,7 +49294,7 @@
   {
    "legId": "IM31",
    "id": "IM31-shree-matangi-woven-sack-pvt-ltd",
-   "name": "Shree Matangi Woven Sack Pvt.. Ltd..",
+   "name": "Shree Matangi Woven Sack Pvt. Ltd.",
    "addr": "Kalol 382721, Gujarat",
    "makes": "IndiaMART catalogue lists: PP Woven Sacks; PP Sugar Bag; HDPE Woven Sacks.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Matangi Woven Sack Private Limited (Owner)",
@@ -50509,33 +50175,6 @@
   },
   {
    "legId": "IM33",
-   "id": "IM33-nexus-polyplast-private-limited",
-   "name": "Nexus Polyplast Private Limited",
-   "addr": "Gandhinagar 382721, Gujarat",
-   "makes": "IndiaMART catalogue lists: Fridge Bottle.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Yogin Patel (Owner)",
-   "tags": [
-    {
-     "t": "Blow-moulded bottles",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/nexus-polyplast/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3346,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Nexus%20Polyplast%20Private%20Limited%2C%20Gandhinagar%20382721%2C%20Gujarat"
-  },
-  {
-   "legId": "IM33",
    "id": "IM33-atharva-bio-products",
    "name": "Atharva Bio Products",
    "addr": "Gandhinagar 382721, Gujarat",
@@ -50791,37 +50430,6 @@
   },
   {
    "legId": "IM33",
-   "id": "IM33-nexus-polyplast-pvt-ltd",
-   "name": "Nexus Polyplast Pvt.. Ltd..",
-   "addr": "Kalol - 382721, Gandhinagar, Gujarat",
-   "makes": "IndiaMART catalogue lists: 200 mL Plastic Salsa Jars; Plastic Food Containers, Capacity: 1000 mL; Plastic Food Container, Type: Disposable.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: NEXUS POLYPLAST PVT. LTD. (Director)",
-   "tags": [
-    {
-     "t": "Jars",
-     "c": "big"
-    },
-    {
-     "t": "Thin wall",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.nexuspolyplast.in/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3356,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Nexus%20Polyplast%20Pvt..%20Ltd..%2C%20Kalol%20-%20382721%2C%20Gandhinagar%2C%20Gujarat"
-  },
-  {
-   "legId": "IM33",
    "id": "IM33-packagerr",
    "name": "Packagerr",
    "addr": "Gandhinagar, Gujarat",
@@ -50877,7 +50485,7 @@
   {
    "legId": "IM33",
    "id": "IM33-tilak-polypackpvt-ltd",
-   "name": "Tilak Polypackpvt Ltd..",
+   "name": "Tilak Polypackpvt Ltd.",
    "addr": "Kalol - 382721, Gandhinagar, Gujarat",
    "makes": "IndiaMART catalogue lists: Mailing Poly Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Agam Shah (Director)",
@@ -51720,7 +51328,7 @@
   {
    "legId": "IM35",
    "id": "IM35-guardian-plasticote-ltd",
-   "name": "Guardian Plasticote Ltd..",
+   "name": "Guardian Plasticote Ltd.",
    "addr": "Vapi 396195, Gujarat",
    "makes": "IndiaMART catalogue lists: Plastic Jars.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -52370,7 +51978,7 @@
   {
    "legId": "IM36",
    "id": "IM36-shresth-bags-pvt-ltd",
-   "name": "Shresth Bags Pvt.. Ltd..",
+   "name": "Shresth Bags Pvt. Ltd.",
    "addr": "Valsad 396155, Gujarat",
    "makes": "IndiaMART catalogue lists: Plain Polythene Bags; Polythene Bags; Jumbo Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: RAJENDRA MISHRA (Owner)",
@@ -52691,33 +52299,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=E%20R%20H%20India%20Polymers%2C%20Valsad%20396195%2C%20Gujarat"
-  },
-  {
-   "legId": "IM36",
-   "id": "IM36-regent-plast-private-limited",
-   "name": "Regent Plast Private Limited",
-   "addr": "Valsad, Gujarat",
-   "makes": "IndiaMART catalogue lists: 100 ML Wide Neck HDPE Jars.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
-   "tags": [
-    {
-     "t": "Jars",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.regentplast.in/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3424,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Regent%20Plast%20Private%20Limited%2C%20Valsad%2C%20Gujarat"
   },
   {
    "legId": "IM36",
@@ -53104,7 +52685,7 @@
   {
    "legId": "IM37",
    "id": "IM37-shako-flexipack-pvt-ltd",
-   "name": "Shako Flexipack Pvt.. Ltd..",
+   "name": "Shako Flexipack Pvt. Ltd.",
    "addr": "Kadi 382715, Gujarat",
    "makes": "IndiaMART catalogue lists: Gusset Poly Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Vivek Kothari (Director)",
@@ -53788,7 +53369,7 @@
   {
    "legId": "IM38",
    "id": "IM38-indralok-fabrics-p-ltd",
-   "name": "Indralok Fabrics (P)Ltd..",
+   "name": "Indralok Fabrics (P)Ltd.",
    "addr": "Mahesana 384001, Gujarat",
    "makes": "IndiaMART catalogue lists: Pp Woven Sacks; Pp Woven Bags; Woven Sacks Jumbo Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -54116,33 +53697,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Duumvir%20Industries%20Private%20Limited%2C%20Ankleshwar%20393001%2C%20Gujarat"
-  },
-  {
-   "legId": "IM39",
-   "id": "IM39-shri-navkar-blowpack-pvt-ltd",
-   "name": "Shri Navkar Blowpack Pvt.. Ltd..",
-   "addr": "Ankleshwar 393002, Gujarat",
-   "makes": "IndiaMART catalogue lists: 5 Litre Half Round Jerry Can; Euro Neck HDPE Bottles; GLYPHOSATE SHAPE BOTTLE.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Deepak Nahar (Owner)",
-   "tags": [
-    {
-     "t": "Blow-moulded bottles",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/shrinavkar-blowpack/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 3475,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Shri%20Navkar%20Blowpack%20Pvt..%20Ltd..%2C%20Ankleshwar%20393002%2C%20Gujarat"
   },
   {
    "legId": "IM39",
@@ -54506,7 +54060,7 @@
   {
    "legId": "IM39",
    "id": "IM39-bhavi-bulkpack-pvt-ltd",
-   "name": "Bhavi Bulkpack Pvt.. Ltd..",
+   "name": "Bhavi Bulkpack Pvt. Ltd.",
    "addr": "Ankleshwar 393002, Gujarat",
    "makes": "IndiaMART catalogue lists: LDPE Polythene Bags; PP Woven Bag; PP Woven Sack; PP Woven Coated Fabric.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Jayesh Buch (Owner)",
@@ -54688,7 +54242,7 @@
   {
    "legId": "IM39",
    "id": "IM39-navjivan-polyfab-pvt-ltd",
-   "name": "Navjivan Polyfab Pvt.. Ltd..",
+   "name": "Navjivan Polyfab Pvt. Ltd.",
    "addr": "Ankleshwar 393002, Gujarat",
    "makes": "IndiaMART catalogue lists: Pp Woven Bags; Pp Woven Packing Bags; Polypropylene Sugar Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Varniraj Gajera (Partner)",
@@ -55690,7 +55244,7 @@
   {
    "legId": "IM41",
    "id": "IM41-shri-sagar-woven-pvt-ltd",
-   "name": "Shri Sagar Woven Pvt.. Ltd..",
+   "name": "Shri Sagar Woven Pvt. Ltd.",
    "addr": "Chhatral 382729, Gujarat",
    "makes": "IndiaMART catalogue lists: Polypropylene PP Woven Bags, For Packaging; Jumbo Bags; PP Woven Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Hitesh Sharma (Manager)",
@@ -56173,7 +55727,7 @@
   {
    "legId": "IM43",
    "id": "IM43-j-d-packaging-pvt-ltd",
-   "name": "J D Packaging Pvt.. Ltd..",
+   "name": "J D Packaging Pvt. Ltd.",
    "addr": "Umargam 396170, Gujarat",
    "makes": "IndiaMART catalogue lists: HM/ HDPE & LDPE Linear Plastic Bags; HM HDPE Linner Plastic Bags; LDPE Linner Plastic Bags; BOOP Laminated Woven Sack Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Anand Dave (Owner)",
@@ -56270,7 +55824,7 @@
   {
    "legId": "IM43",
    "id": "IM43-ohri-globppack-pvt-ltd",
-   "name": "Ohri Globppack Pvt.. Ltd..",
+   "name": "Ohri Globppack Pvt. Ltd.",
    "addr": "Umargam 396171, Gujarat",
    "makes": "IndiaMART catalogue lists: T-Shirt Bags; Plastic Shopping Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Modit Ohri (Owner)",
@@ -56409,7 +55963,7 @@
   {
    "legId": "IM43",
    "id": "IM43-r-p-plastomers-pvt-ltd",
-   "name": "R P Plastomers Pvt.. Ltd..",
+   "name": "R P Plastomers Pvt. Ltd.",
    "addr": "Umargam 396171, Gujarat",
    "makes": "IndiaMART catalogue lists: Hospital Garbage Bag; Plastic Garbage Bag; LDPE Liner Garbage Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Nikunj Jain (Owner)",
@@ -59213,7 +58767,7 @@
   {
    "legId": "IM58",
    "id": "IM58-satyendra-packaging-ltd",
-   "name": "Satyendra Packaging Ltd..",
+   "name": "Satyendra Packaging Ltd.",
    "addr": "Anand 388370, Gujarat",
    "makes": "IndiaMART catalogue lists: PP/PE Woven Top Hemmed Bags; Multi-Color BOPP Bag; Organic Fertilizer Bag.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -59410,7 +58964,7 @@
   {
    "legId": "IM60",
    "id": "IM60-rishi-fibc-solutions-pvt-ltd",
-   "name": "Rishi Fibc Solutions Pvt.. Ltd..",
+   "name": "Rishi Fibc Solutions Pvt. Ltd.",
    "addr": "Padra 391440, Gujarat",
    "makes": "IndiaMART catalogue lists: FIBC Top Skirt Loop Style; FIBC Ancillary Loop BAgs Loop Extender; FIBC Cross Corner Loop Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -59607,7 +59161,7 @@
   {
    "legId": "IM63",
    "id": "IM63-altavista-deco-services-pvt-ltd",
-   "name": "Altavista Deco Services Pvt.. Ltd..",
+   "name": "Altavista Deco Services Pvt. Ltd.",
    "addr": "Kosamba 394120, Gujarat",
    "makes": "IndiaMART catalogue lists: 10ml Bottle Coating; Perfume Bottles; Vat 69 liquor Bottle Coating.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Nizar Rehman (Partner)",
@@ -60249,7 +59803,7 @@
   {
    "legId": "IM72",
    "id": "IM72-plas-pack-synthetics-pvt-ltd",
-   "name": "Plas Pack Synthetics Pvt.. Ltd..",
+   "name": "Plas Pack Synthetics Pvt. Ltd.",
    "addr": "Chhatral Ina 382725, Gujarat",
    "makes": "IndiaMART catalogue lists: HDPE Woven Laminated Sacks; PP Woven Sacks; Hdpe Woven Bags.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Kanti Patel (CEO)",
@@ -60388,7 +59942,7 @@
   {
    "legId": "IM77",
    "id": "IM77-admire-fiber-tex-india-pvt-ltd",
-   "name": "Admire Fiber Tex India Pvt.. Ltd..",
+   "name": "Admire Fiber Tex India Pvt. Ltd.",
    "addr": "Sabarkantha 383110, Gujarat",
    "makes": "IndiaMART catalogue lists: Non Woven Bag; Non Woven Shopping Bag; Colored Non Woven Bag; HDPE Woven Fabric.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
@@ -69062,29 +68616,6 @@
   {
    "legId": "A20",
    "telLabel": "Call",
-   "link": "https://www.shreebioware.com/",
-   "linkLabel": "shreebioware.com",
-   "precise": true,
-   "sortOrder": 4021,
-   "id": "A20-shri-raj-rajendra",
-   "name": "Shri Raj Rajendra",
-   "addr": "A/35, Patel Sizing Estate, opp. Jay Chemical Industries, GIDC Odhav, Ahmedabad 382415",
-   "makes": "Makes disposable plastic food containers (500 ml), glasses, spoons, forks, stirrers and shakers; also wooden cutlery and paper straws. Since 1999.",
-   "src": "Company site shreebioware.com and IndiaMART — manufacturer, Odhav GIDC address",
-   "tags": [
-    {
-     "t": "Thin Wall",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "fit": "good",
-   "why": "Checked 25/09/2026: Disposable containers and cutlery for hotels and dairies — mostly PP and PS. Ask for the PP container line.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Shri%20Raj%20Rajendra%2C%20A/35%2C%20Patel%20Sizing%20Estate%2C%20opp.%20Jay%20Chemical%20Industries%2C%20GIDC%20Odhav%2C%20Ahmedabad%20382415"
-  },
-  {
-   "legId": "A20",
-   "telLabel": "Call",
    "link": "",
    "linkLabel": "",
    "precise": true,
@@ -69319,29 +68850,6 @@
    "fit": "good",
    "why": "Checked 25/09/2026: Established woven-sack maker; the plant address is not published — ring first.",
    "map": "https://www.google.com/maps/search/?api=1&query=Impulse%20Enterprise%2C%20Ahmedabad%2C%20Gujarat"
-  },
-  {
-   "legId": "A21",
-   "telLabel": "Call",
-   "link": "https://www.satguru-plastic-pack.com/",
-   "linkLabel": "satguruiml.com",
-   "precise": true,
-   "sortOrder": 4032,
-   "id": "A21-satguru-plasticpack-llp",
-   "name": "Satguru Plasticpack LLP",
-   "addr": "Plot No. 15, Sankalp Industrial Park, Bakrol Road, Ta. Daskroi, Ahmedabad 382433",
-   "makes": "Injection-moulds IML ice-cream containers and cups, IML sweet boxes and food containers. LLP since 2017.",
-   "src": "IndiaMART profile, company site satguruiml.com and filings (LLP AAJ-4050) — Bakrol plot and products",
-   "tags": [
-    {
-     "t": "Ice-cream & curd tubs",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "fit": "good",
-   "why": "Checked 25/09/2026: IML PP tubs from its own Bakrol unit — the dairy product LIMEX targets.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Satguru%20Plasticpack%20LLP%2C%20Plot%20No.%2015%2C%20Sankalp%20Industrial%20Park%2C%20Bakrol%20Road%2C%20Ta.%20Daskroi%2C%20Ahmedabad%20382433"
   },
   {
    "legId": "A21",
@@ -71412,33 +70920,6 @@
    "fit": "good",
    "why": "Self-declared manufacturer on IndiaMART — confirm in-house cup forming and opaque grades on the call",
    "map": "https://www.google.com/maps/search/?api=1&query=Soni%20Brothers%2C%20Ahmedabad%20380001%2C%20Gujarat"
-  },
-  {
-   "legId": "IC1",
-   "id": "IC1-shree-rama-multi-tech-limited",
-   "name": "Shree Rama Multi Tech Limited",
-   "addr": "Ahmedabad 380009, Gujarat",
-   "makes": "IndiaMART catalogue lists: Plastic Disposable Cups.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
-   "tags": [
-    {
-     "t": "Disposable cups & glasses",
-     "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
-    }
-   ],
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.indiamart.com/shreeramamultitech/",
-   "linkLabel": "IndiaMART",
-   "precise": false,
-   "sortOrder": 4093,
-   "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house cup forming and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Rama%20Multi%20Tech%20Limited%2C%20Ahmedabad%20380009%2C%20Gujarat"
   },
   {
    "legId": "IC1",
@@ -86859,6 +86340,90 @@
   {
    "id": "VC1-oum-polyplast-industries",
    "reason": "Address is an office, shop or flat, not a plant (Gujarat sweep, 11/12/2026). Owner keeps only factory addresses."
+  },
+  {
+   "id": "G12-goldcoin-plastic-india",
+   "reason": "Duplicate of R1-goldcoin-plastic (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM33-nexus-polyplast-pvt-ltd",
+   "reason": "Duplicate of R8-nexus-polyplast (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "A21-satguru-plasticpack-llp",
+   "reason": "Duplicate of T1-satguru-plasticpack-llp-satguru-iml (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM27-star-plast-industries-private-limited",
+   "reason": "Duplicate of T3-star-plast-industries-pvt-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM14-miracle-plastics-private-limited",
+   "reason": "Duplicate of T5-miracle-plastics-pvt-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM36-regent-plast-private-limited",
+   "reason": "Duplicate of T6-regent-plast-pvt-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "A20-shri-raj-rajendra",
+   "reason": "Duplicate of K2-shri-raj-rajendra-shree-bioware (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "G12-j-b-packaging",
+   "reason": "Duplicate of GP5-j-b-packaging (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "GP3-poly-plast-industries",
+   "reason": "Duplicate of GS7-poly-plast-industries (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "GP11-p-r-polymers",
+   "reason": "Duplicate of GS11-p-r-polymers (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "GP13-k-d-enterprise",
+   "reason": "Duplicate of GS24-k-d-enterprise (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM28-koshambh-multitred-private-limited",
+   "reason": "Duplicate of GP1-koshambh-multitred-pvt-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM31-swastik-multipack",
+   "reason": "Duplicate of GP6-swastik-multipack (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM39-shri-navkar-blowpack-pvt-ltd",
+   "reason": "Duplicate of GP9-shri-navkar-blowpack-private-limited (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "GP12-euphoria-packaging-pvt-ltd",
+   "reason": "Duplicate of N3-euphoria-packaging (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM1-plastene-india-limited",
+   "reason": "Duplicate of N2-plastene-india-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM11-muscat-polymers-private-limited",
+   "reason": "Duplicate of S17-muscat-polymers-pvt-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM33-nexus-polyplast-private-limited",
+   "reason": "Duplicate of R8-nexus-polyplast (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM9-euphoria-packaging-private-limited",
+   "reason": "Duplicate of N3-euphoria-packaging (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IC1-shree-rama-multi-tech-limited",
+   "reason": "Duplicate of R8-shree-rama-multi-tech-ltd-srmtl (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
+  },
+  {
+   "id": "IM3-promact-plastics-limited",
+   "reason": "Duplicate of GP2-promact-plastics-ltd (same company, listed twice). Its products and links moved to the kept entry. 22/12/2026."
   }
  ]
 }
