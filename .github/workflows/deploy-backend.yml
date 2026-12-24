@@ -9,6 +9,19 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
+      # Now and then a GitHub machine cannot reach the server for a minute or
+      # two and the deploy died before it began.
+      - name: Wait until the server accepts SSH
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          for try in $(seq 1 20); do
+            if timeout 10 bash -c 'exec 3<>"/dev/tcp/$VPS_HOST/22"' 2>/dev/null; then echo "SSH reachable on try $try"; exit 0; fi
+            echo "try $try: no answer yet"; sleep 15
+          done
+          echo "::error::The server did not accept SSH for over 5 minutes. Nothing was changed on it."
+          exit 1
+
       - name: Deploy via SSH
         uses: appleboy/ssh-action@v1.0.3
         with:

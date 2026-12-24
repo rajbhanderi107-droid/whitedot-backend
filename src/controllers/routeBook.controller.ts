@@ -237,7 +237,8 @@ function diffEvents(prev: RouteBookMark | null, next: MarkFields): { kind: strin
   return ev;
 }
 
-async function applyMark(tx: Tx, stopId: string, fields: MarkFields, day: string, userId: string) {
+/** Every mark change goes through here, so the journal and the CRM keep step. */
+export async function applyMark(tx: Tx, stopId: string, fields: MarkFields, day: string, userId: string) {
   const stop = await tx.routeBookStop.findFirst({ where: { id: stopId, deletedAt: null }, select: CRM_STOP_SELECT });
   if (!stop) throw new AppError(404, "NOT_FOUND", `Stop ${stopId} not found`);
   const prev = await tx.routeBookMark.findUnique({ where: { stopId } });
