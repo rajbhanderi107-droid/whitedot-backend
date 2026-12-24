@@ -1,0 +1,59 @@
+# Look at, clear, or bring back Today's run without anyone's password.
+# Clear and restore are a DRY RUN unless apply is ticked. Only stars and the
+# saved order change; visits, notes and orders are untouched.
+name: Today's Run
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to do"
+        type: choice
+        options: [list, clear, restore]
+        default: list
+        required: true
+      ids:
+        description: "For restore: the ids that clear printed, separated by commas"
+        type: string
+        default: ""
+        required: false
+      apply:
+        description: "Actually write the change. Leave false for a dry run."
+        type: boolean
+        default: false
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: route-book-write
+  cancel-in-progress: false
+
+jobs:
+  today-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run on the VPS
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          ACTION: ${{ inputs.action }}
+          IDS: ${{ inputs.ids }}
+          APPLY: ${{ inputs.apply }}
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          envs: ACTION,IDS,APPLY
+          script: |
+            set -euo pipefail
+            cd /opt/whitedot-backend
+            CID="$(docker compose ps -q api)"
+            if [ -z "$CID" ]; then echo "The api container is not running."; exit 1; fi
+            case "$ACTION" in list|clear|restore) ;; *) echo "::error::Unknown action"; exit 1 ;; esac
+            # Plain ids only, so nothing can be smuggled in through the input.
+            case "$IDS" in *[!A-Za-z0-9._,-]*) echo "::error::ids may only contain letters, digits, dot, underscore, hyphen and comma."; exit 1 ;; esac
+            set -- "$ACTION"
+            if [ "$ACTION" = "restore" ]; then set -- "$@" "$IDS"; fi
+            if [ "$APPLY" = "true" ]; then set -- "$@" --apply; fi
+            docker exec "$CID" node dist/cli/today-run.js "$@"
