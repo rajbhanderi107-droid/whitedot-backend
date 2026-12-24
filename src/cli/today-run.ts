@@ -10,6 +10,7 @@
  */
 
 import { prisma } from "../config/prisma.js";
+import { applyMark } from "../controllers/routeBook.controller.js";
 
 const starredNow = () => prisma.routeBookMark.findMany({
   where: { starred: true },
@@ -24,15 +25,19 @@ async function setStars(ids: string[], starred: boolean) {
   if (!actor) throw new Error("No SUPER_ADMIN to attribute the change to");
   const day = new Date().toISOString().slice(0, 10);
   await prisma.$transaction(async (tx) => {
-    // updateMany still moves updatedAt, which is how open devices notice.
-    await tx.routeBookMark.updateMany({ where: { stopId: { in: ids } }, data: { starred, updatedById: actor.id } });
-    await tx.routeBookEvent.createMany({ data: ids.map((stopId) => ({ stopId, kind: starred ? "star" : "unstar", value: null, day, userId: actor.id })) });
+    // The portal's own path: journal line, and the pipeline priority that
+    // depends on the star. It refuses a deleted company, so those lose only
+    // the star.
+    const live = new Set((await tx.routeBookStop.findMany({ where: { id: { in: ids }, deletedAt: null }, select: { id: true } })).map((s) => s.id));
+    for (const id of ids) if (live.has(id)) await applyMark(tx, id, { starred }, day, actor.id);
+    const gone = ids.filter((id) => !live.has(id));
+    if (gone.length && !starred) await tx.routeBookMark.updateMany({ where: { stopId: { in: gone } }, data: { starred: false, updatedById: actor.id } });
     if (starred) return;
     for (const p of await tx.routeBookPref.findMany()) {
       const data = p.data as Record<string, unknown>;
       if (data?.order) await tx.routeBookPref.update({ where: { userId: p.userId }, data: { data: { ...data, order: "" } as object } });
     }
-  }, { timeout: 30_000 });
+  }, { timeout: 60_000 });
   return actor.name;
 }
 
@@ -42,7 +47,7 @@ async function main() {
 
   if (cmd === "restore") {
     const want = idList.split(",").filter(Boolean);
-    const known = (await prisma.routeBookMark.findMany({ where: { stopId: { in: want } }, select: { stopId: true } })).map((m) => m.stopId);
+    const known = (await prisma.routeBookMark.findMany({ where: { stopId: { in: want }, stop: { deletedAt: null } }, select: { stopId: true } })).map((m) => m.stopId);
     if (!known.length) throw new Error("Give the ids that `clear` printed, separated by commas");
     console.log(`${known.length} of ${want.length} companies found.`);
     if (!apply) { console.log("DRY RUN: nothing was written. Pass --apply to star them again."); return; }
