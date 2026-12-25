@@ -5850,7 +5850,7 @@
    "legId": "V2",
    "name": "Arihant Poly Containers",
    "addr": "70 234, Block 54, Fajalpur Vadodara 391340",
-   "makes": "Plastic containers out of the Nandesari estate. IndiaMART catalogue lists: Hm Hdpe Carboys; 35 Ltrs Jerrycan; Hm Hdpe Jerry Can.",
+   "makes": "Plastic containers out of the Nandesari estate. IndiaMART catalogue lists: Hm Hdpe Carboys; 35 Ltrs Jerrycan; Hm Hdpe Jerry Can. ExportersIndia page lists: HDPE jerry cans; blow-moulded HDPE drums.",
    "src": "Nandesari GIDC company directory - estate named, plot not published · product from the company's own IndiaMART catalogue (https://www.indiamart.com/arihant-poly-containers/)",
    "tags": [
     {
@@ -35036,8 +35036,8 @@
    "legId": "IM19",
    "id": "IM19-naimisharanya-plastic",
    "name": "Naimisharanya Plastic",
-   "addr": "Surat 394130, Gujarat",
-   "makes": "IndiaMART catalogue lists: Round 400 Gram HDPE Pharma/Cosmetic Jar, Capacity: 400gm, Size: 800ml; Transparent Round Acrylic San Jar, For Storage; 250 Ml 28mm Hdpe Flat Hand Wash Bottle; White HDPE L Shape Shampoo Bottle.",
+   "addr": "Plot 135, Laxman Nagar Industrial Estate, Kamrej Road, Surat 395006",
+   "makes": "IndiaMART catalogue lists: Round 400 Gram HDPE Pharma/Cosmetic Jar, Capacity: 400gm, Size: 800ml; Transparent Round Acrylic San Jar, For Storage; 250 Ml 28mm Hdpe Flat Hand Wash Bottle; White HDPE L Shape Shampoo Bottle. TradeIndia page lists: HDPE bottles; blue-white toilet cleaner bottles.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Jayesh Prajapati (Proprietor)",
    "tags": [
     {
@@ -35047,21 +35047,17 @@
     {
      "t": "Blow-moulded bottles",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/naimisharanyaplastic/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2876,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Naimisharanya%20Plastic%2C%20Surat%20394130%2C%20Gujarat"
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
+   "map": "https://www.google.com/maps/search/?api=1&query=Naimisharanya%20Plastic%2C%20Plot%20135%2C%20Laxman%20Nagar%20Industrial%20Estate%2C%20Kamrej%20Road%2C%20Surat%20395006"
   },
   {
    "legId": "IM19",
@@ -77899,36 +77895,6 @@
    }
   },
   {
-   "id": "SG9-naymisaranya-plastic",
-   "legId": "SG9",
-   "name": "Naymisaranya Plastic",
-   "addr": "Plot 135, Laxman Nagar Industrial Estate, Kamrej Road, Surat 395006",
-   "makes": "HDPE bottles; blue-white toilet cleaner bottles.",
-   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/naymisaranya-plastic-8717016/ Contact on TradeIndia company page: Mukesh P Prajapati.",
-   "tags": [
-    {
-     "t": "Blow-moulded",
-     "c": "big"
-    }
-   ],
-   "precise": true,
-   "map": "https://www.google.com/maps/search/?api=1&query=Naymisaranya%20Plastic%2C%20Plot%20135%2C%20Laxman%20Nagar%20Industrial%20Estate%2C%20Kamrej%20Road%2C%20Surat%20395006",
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.tradeindia.com/naymisaranya-plastic-8717016/",
-   "linkLabel": "TradeIndia",
-   "fit": "good",
-   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5519,
-   "recheck": {
-    "keys": [
-     "naymisaranyaplastic",
-     "plot135laxmannagarindustrialestate"
-    ],
-    "siteKey": "tradeindiacomnaymisaranyaplastic8717016"
-   }
-  },
-  {
    "id": "SG8-soham-plastics",
    "legId": "SG8",
    "name": "Soham Plastics",
@@ -77949,7 +77915,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5520,
+   "sortOrder": 5519,
    "recheck": {
     "keys": [
      "sohamplastics",
@@ -77979,7 +77945,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5521,
+   "sortOrder": 5520,
    "recheck": {
     "keys": [
      "plot3004chemicalzone"
@@ -78008,7 +77974,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5522,
+   "sortOrder": 5521,
    "recheck": {
     "keys": [
      "sunrisecontainers",
@@ -78038,7 +78004,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5523,
+   "sortOrder": 5522,
    "recheck": {
     "keys": [
      "bioplasindustries",
@@ -78068,7 +78034,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5524,
+   "sortOrder": 5523,
    "recheck": {
     "keys": [
      "plot131452hectarenewgidc"
@@ -78097,7 +78063,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5525,
+   "sortOrder": 5524,
    "recheck": {
     "keys": [
      "plusenterprises"
@@ -78126,7 +78092,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5526,
+   "sortOrder": 5525,
    "recheck": {
     "keys": [
      "sudeepplastics",
@@ -78156,7 +78122,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5527,
+   "sortOrder": 5526,
    "recheck": {
     "keys": [
      "idealthermoplast",
@@ -78186,7 +78152,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5528,
+   "sortOrder": 5527,
    "recheck": {
     "keys": [
      "mantografpolycontainer",
@@ -78216,7 +78182,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5529,
+   "sortOrder": 5528,
    "recheck": {
     "keys": [
      "vivekpolyplastindia",
@@ -78246,7 +78212,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5530,
+   "sortOrder": 5529,
    "recheck": {
     "keys": [
      "bloomsealcontainers",
@@ -78276,7 +78242,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5531,
+   "sortOrder": 5530,
    "recheck": {
     "keys": [
      "bnof3oidcindustrialestate"
@@ -78309,7 +78275,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5532,
+   "sortOrder": 5531,
    "recheck": {
     "keys": [
      "grindustries",
@@ -78339,7 +78305,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5533,
+   "sortOrder": 5532,
    "recheck": {
     "keys": [
      "ssfplasticsdabhel",
@@ -78373,7 +78339,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5534,
+   "sortOrder": 5533,
    "recheck": {
     "keys": [
      "wellmacplastics",
@@ -78403,7 +78369,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5535,
+   "sortOrder": 5534,
    "recheck": {
     "keys": [
      "shreeganeshplastics"
@@ -78432,7 +78398,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5536,
+   "sortOrder": 5535,
    "recheck": {
     "keys": [
      "alliedplastics",
@@ -78462,7 +78428,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5537,
+   "sortOrder": 5536,
    "recheck": {
     "keys": [
      "amazonplasticsp",
@@ -78492,7 +78458,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5538,
+   "sortOrder": 5537,
    "recheck": {
     "keys": [
      "bmrajindustries",
@@ -78522,7 +78488,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5539,
+   "sortOrder": 5538,
    "recheck": {
     "keys": [
      "dynamicresources"
@@ -78551,7 +78517,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5540,
+   "sortOrder": 5539,
    "recheck": {
     "keys": [
      "intraplasto",
@@ -78581,7 +78547,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5541,
+   "sortOrder": 5540,
    "recheck": {
     "keys": [
      "priyaplasticprocessor",
@@ -78611,7 +78577,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5542,
+   "sortOrder": 5541,
    "recheck": {
     "keys": [
      "shreekrishnapolymers",
@@ -78641,7 +78607,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5543,
+   "sortOrder": 5542,
    "recheck": {
     "keys": [
      "shreerangindustries",
@@ -78671,7 +78637,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5544,
+   "sortOrder": 5543,
    "recheck": {
     "keys": [
      "plot58sheda22"
@@ -78700,7 +78666,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5545,
+   "sortOrder": 5544,
    "recheck": {
     "keys": [
      "gujaratpolytainerindustries"
@@ -78729,7 +78695,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5546,
+   "sortOrder": 5545,
    "recheck": {
     "keys": [
      "ratnajyotmetplast",
@@ -78759,7 +78725,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5547,
+   "sortOrder": 5546,
    "recheck": {
     "keys": [
      "shreematangitechnocraft",
@@ -78789,7 +78755,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5548,
+   "sortOrder": 5547,
    "recheck": {
     "keys": [
      "aakashpolyplast",
@@ -78823,46 +78789,13 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5549,
+   "sortOrder": 5548,
    "recheck": {
     "keys": [
      "anujplasticindustries",
      "plot14silverindustrialestate"
     ],
     "siteKey": "exportersindiacomanujplasticindustries"
-   }
-  },
-  {
-   "id": "VC4-arihant-polycontainers",
-   "legId": "VC4",
-   "name": "Arihant Polycontainers",
-   "addr": "Survey 70/2/3/4, Block 54, Nandesari Crossing, NH 8, Nandesari, Vadodara 391340",
-   "makes": "HDPE jerry cans; HDPE plastic drums.",
-   "src": "ExportersIndia company page: https://www.exportersindia.com/arihant-polycontainers/ Contact on ExportersIndia company page: Viral Mehta.",
-   "tags": [
-    {
-     "t": "Blow-moulded",
-     "c": "big"
-    },
-    {
-     "t": "Confirm factory",
-     "c": "warn"
-    }
-   ],
-   "precise": true,
-   "map": "https://www.google.com/maps/search/?api=1&query=Arihant%20Polycontainers%2C%20Survey%2070%2F2%2F3%2F4%2C%20Block%2054%2C%20Nandesari%20Crossing%2C%20NH%208%2C%20Nandesari%2C%20Vadodara%20391340",
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://www.exportersindia.com/arihant-polycontainers/",
-   "linkLabel": "ExportersIndia",
-   "fit": "good",
-   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5550,
-   "recheck": {
-    "keys": [
-     "survey70234block54"
-    ],
-    "siteKey": "exportersindiacomarihantpolycontainers"
    }
   },
   {
@@ -78890,7 +78823,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5551,
+   "sortOrder": 5549,
    "recheck": {
     "keys": [
      "ashtavinayakplastcontainers",
@@ -78920,7 +78853,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5552,
+   "sortOrder": 5550,
    "recheck": {
     "keys": [
      "atopplastopack",
@@ -78954,7 +78887,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5553,
+   "sortOrder": 5551,
    "recheck": {
     "keys": [
      "plot1085kishangate"
@@ -78983,7 +78916,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5554,
+   "sortOrder": 5552,
    "recheck": {
     "keys": [
      "cmsquarepackagingindustry",
@@ -79017,7 +78950,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5555,
+   "sortOrder": 5553,
    "recheck": {
     "keys": [
      "finepackindustries",
@@ -79051,7 +78984,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5556,
+   "sortOrder": 5554,
    "recheck": {
     "before": "2026-12-26T00:00:00+05:30",
     "keys": [
@@ -79081,7 +79014,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5557,
+   "sortOrder": 5555,
    "recheck": {
     "keys": [
      "kgnpolypack",
@@ -79091,8 +79024,8 @@
    }
   },
   {
-   "id": "VC4-laxmi-micro-industries",
-   "legId": "VC4",
+   "id": "A48-laxmi-micro-industries",
+   "legId": "A48",
    "name": "Laxmi Micro Industries",
    "addr": "25, Gajanand Industrial Estate, Nagarvel Hanuman Road, Rakhial, Ahmedabad",
    "makes": "Plastic disposable ice cream cups; plastic tea cups.",
@@ -79115,7 +79048,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5558,
+   "sortOrder": 5556,
    "recheck": {
     "keys": [
      "laxmimicroindustries",
@@ -79149,7 +79082,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5559,
+   "sortOrder": 5557,
    "recheck": {
     "keys": [
      "c1472712opprallis"
@@ -79182,7 +79115,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5560,
+   "sortOrder": 5558,
    "recheck": {
     "keys": [
      "neopackplastindia",
@@ -79216,7 +79149,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5561,
+   "sortOrder": 5559,
    "recheck": {
     "keys": [
      "pragatiplasticindustries",
@@ -79250,7 +79183,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5562,
+   "sortOrder": 5560,
    "recheck": {
     "keys": [
      "galag5survey1431"
@@ -79279,7 +79212,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5563,
+   "sortOrder": 5561,
    "recheck": {
     "keys": [
      "sonamtechnoplast",
@@ -79313,7 +79246,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5564,
+   "sortOrder": 5562,
    "recheck": {
     "keys": [
      "satnamindustries",
@@ -79347,7 +79280,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5565,
+   "sortOrder": 5563,
    "recheck": {
     "keys": [
      "sayapackaging",
@@ -79377,7 +79310,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5566,
+   "sortOrder": 5564,
    "recheck": {
     "keys": [
      "seemandharplastic",
@@ -79407,7 +79340,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5567,
+   "sortOrder": 5565,
    "recheck": {
     "keys": [
      "shaswatplasto",
@@ -79441,7 +79374,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5568,
+   "sortOrder": 5566,
    "recheck": {
     "keys": [
      "3229phaseivgidcvatvaahmedabad382445"
@@ -79474,7 +79407,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5569,
+   "sortOrder": 5567,
    "recheck": {
     "keys": [
      "shriramplasticindustries",
@@ -79508,7 +79441,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5570,
+   "sortOrder": 5568,
    "recheck": {
     "keys": [
      "491parmeshwarindustrialestate"
@@ -79537,7 +79470,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5571,
+   "sortOrder": 5569,
    "recheck": {
     "keys": [
      "surbhipolymer",
@@ -79571,7 +79504,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5572,
+   "sortOrder": 5570,
    "recheck": {
     "keys": [
      "suryapolycontainer",
@@ -79605,7 +79538,7 @@
    "linkLabel": "TradeIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5573,
+   "sortOrder": 5571,
    "recheck": {
     "before": "2026-12-26T00:00:00+05:30",
     "keys": [
@@ -79639,7 +79572,7 @@
    "linkLabel": "ExportersIndia",
    "fit": "good",
    "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
-   "sortOrder": 5574,
+   "sortOrder": 5572,
    "recheck": {
     "keys": [
      "modernplasmold",
