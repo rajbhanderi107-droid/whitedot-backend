@@ -3117,6 +3117,54 @@
    "belt": "Bhuvaldi, Kubadthal and Bakrol Bujrang",
    "nav": "https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=Payal%20Irrigation%20Pvt%20Ltd%2C%20Survey%20589%2F2%2C%20Jorana%20Tekra%20Road%2C%20behind%20Kathwada%20Maize%20Product%2C%20near%20Singarvagam%2C%20Bhuvaldi%2C%20Ahmedabad%20382430&destination=Anand%20Agro%20Polymer%2C%2010%2C%20Shivbhumi%20Industrial%20Park%2C%20Bakrol%2C%20Ahmedabad%20382430&waypoints=Shreeji%20Trading%20%26%20Manufacturing%2C%20C-43%2C%20Krishna%20Industrial%20Park%202%2C%20Kubadthal%2C%20Ahmedabad%20382430",
    "sortOrder": 202
+  },
+  {
+   "id": "SG9",
+   "familyId": "D",
+   "name": "Surat, Navsari & Bharuch: bottles, cans, tubs and cups",
+   "belt": "Ankleshwar, Vilayat, Kamrej, Palsana, Sachin and Bilimora · from company directory pages, 25/12/2026",
+   "nav": "",
+   "sortOrder": 214
+  },
+  {
+   "id": "SG8",
+   "familyId": "D",
+   "name": "Vapi, Umbergaon, Daman & Silvassa: bottles, cans, tubs and cups",
+   "belt": "Pardi, Vapi, Sarigam, Umbergaon, Daman and Silvassa · from company directory pages, 25/12/2026",
+   "nav": "",
+   "sortOrder": 215
+  },
+  {
+   "id": "S41",
+   "familyId": "S",
+   "name": "Rajkot, Morbi, Junagadh & Kutch: bottles, cans, tubs and cups",
+   "belt": "Metoda, Shapar-Veraval, Vavdi, Gondal, Morbi, Junagadh and Anjar · from company directory pages, 25/12/2026",
+   "nav": "",
+   "sortOrder": 216
+  },
+  {
+   "id": "VC4",
+   "familyId": "V",
+   "name": "Vadodara, Anand & Halol: bottles, cans, tubs and cups",
+   "belt": "Makarpura, Gorwa, Savli, Nandesari, Vitthal Udyognagar, Nadiad and Halol · from company directory pages, 25/12/2026",
+   "nav": "",
+   "sortOrder": 217
+  },
+  {
+   "id": "NG3",
+   "familyId": "H",
+   "name": "Kalol, Himatnagar & Palanpur: bottles, cans, tubs and cups",
+   "belt": "Chhatral, Rakanpur, Mansa, Vijapur, Himatnagar and Palanpur · from company directory pages, 25/12/2026",
+   "nav": "",
+   "sortOrder": 218
+  },
+  {
+   "id": "A48",
+   "familyId": "A",
+   "name": "Ahmedabad: bottles, cans, tubs and cups",
+   "belt": "Odhav, Kathwada, Vatva, Naroda, Rakhial, Changodar and Gota · from company directory pages, 25/12/2026",
+   "nav": "",
+   "sortOrder": 219
   }
  ],
  "stops": [
@@ -24129,7 +24177,7 @@
    "id": "IM7-sri-balaji-plastics",
    "name": "Sri Balaji Plastics",
    "addr": "A5, Vishvkarma Estate, near Khodaldham Society, Kathwada, Ahmedabad 382430",
-   "makes": "IndiaMART catalogue lists: Kids Airplan Toy small; Smart Food Containers 111 Laddu Box.",
+   "makes": "IndiaMART catalogue lists: Kids Airplan Toy small; Smart Food Containers 111 Laddu Box. TradeIndia page lists: PP food containers 1000-3000 ml with coloured lids (thin wall).",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: GOVIND CHOUDHARY (Owner)",
    "tags": [
     {
@@ -41620,7 +41668,7 @@
    "legId": "IM25",
    "id": "IM25-incredibel-plast",
    "name": "Incredibel Plast",
-   "addr": "Makarpura GIDC, Makarpura, Vadodara, Gujarat 390010",
+   "addr": "905/1, GIDC Makarpura, Vadodara 390010",
    "makes": "IndiaMART catalogue lists: Plastic Bag; Plastic Disposable Food Containers; Food Containers; Food Container.",
    "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Tushar Shah (Manager)",
    "tags": [
@@ -41640,8 +41688,8 @@
    "precise": true,
    "sortOrder": 3113,
    "fit": "good",
-   "why": "Address checked 11/12/2026 on Google Maps. Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Incredibel%20Plast%2C%20Makarpura%20GIDC%2C%20Makarpura%2C%20Vadodara%2C%20Gujarat%20390010"
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
+   "map": "https://www.google.com/maps/search/?api=1&query=Incredibel%20Plast%2C%20905%2F1%2C%20GIDC%20Makarpura%2C%20Vadodara%20390010"
   },
   {
    "legId": "IM25",
@@ -75199,6 +75247,4406 @@
     ],
     "siteKey": "exportersindiacomanandagropolymer"
    }
+  },
+  {
+   "id": "S41-a-b-plastware",
+   "legId": "S41",
+   "name": "A & B Plastware",
+   "addr": "Plot 2, Samrat Industrial Area, Gondal Road, Rajkot 360001",
+   "makes": "Disposable plastic glasses.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/a-b-plastware-9640375/ Contact on TradeIndia company page: Krunalbhai.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=A%20%26%20B%20Plastware%2C%20Plot%202%2C%20Samrat%20Industrial%20Area%2C%20Gondal%20Road%2C%20Rajkot%20360001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/a-b-plastware-9640375/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5431,
+   "recheck": {
+    "keys": [
+     "abplastware",
+     "plot2samratindustrialarea"
+    ],
+    "siteKey": "tradeindiacomabplastware9640375"
+   }
+  },
+  {
+   "id": "X4-crystal-polymers",
+   "legId": "S41",
+   "name": "Crystal Polymers",
+   "addr": "Plot 3, Survey 239, opp. Sardar Cement, NH 27, Shapar-Veraval, Rajkot 360024",
+   "makes": "Plastic jerry cans; HDPE cans; plastic tubs.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/crystal-polymers-7209283/ Contact on TradeIndia company page: Parth Sinojia.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Crystal%20Polymers%2C%20Plot%203%2C%20Survey%20239%2C%20opp.%20Sardar%20Cement%2C%20NH%2027%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/crystal-polymers-7209283/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5432,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plot3survey239"
+    ],
+    "siteKey": "tradeindiacomcrystalpolymers7209283"
+   }
+  },
+  {
+   "id": "S41-gurukrupa-plast",
+   "legId": "S41",
+   "name": "Gurukrupa Plast",
+   "addr": "Survey 222, Plot 23, Kotharia Solvent, Gondal Road, Rajkot 360002",
+   "makes": "Pesticide bottles; pharmaceutical plastic bottles (blow moulded, confirm HDPE).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/gurukrupa-plast-3732213/ Contact on TradeIndia company page: Ramesh Virani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Gurukrupa%20Plast%2C%20Survey%20222%2C%20Plot%2023%2C%20Kotharia%20Solvent%2C%20Gondal%20Road%2C%20Rajkot%20360002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/gurukrupa-plast-3732213/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5433,
+   "recheck": {
+    "keys": [
+     "survey222plot23"
+    ],
+    "siteKey": "tradeindiacomgurukrupaplast3732213"
+   }
+  },
+  {
+   "id": "S41-bhoomi-plastics",
+   "legId": "S41",
+   "name": "Bhoomi Plastics",
+   "addr": "Survey 28, 3 Shivam Industrial Area, Vavdi, behind Falcon Submersible, near Hotel Krishna Park, Rajkot 360004",
+   "makes": "Blow-moulded cosmetic, shampoo, spray and eye-drop bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/bhoomi-plastics-8276174/ Contact on TradeIndia company page: Jamanbhai Godhani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bhoomi%20Plastics%2C%20Survey%2028%2C%203%20Shivam%20Industrial%20Area%2C%20Vavdi%2C%20behind%20Falcon%20Submersible%2C%20near%20Hotel%20Krishna%20Park%2C%20Rajkot%20360004",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/bhoomi-plastics-8276174/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5434,
+   "recheck": {
+    "keys": [
+     "bhoomiplastics",
+     "survey283shivamindustrialarea"
+    ],
+    "siteKey": "tradeindiacombhoomiplastics8276174"
+   }
+  },
+  {
+   "id": "S41-dharm-bhakti-plastic",
+   "legId": "S41",
+   "name": "Dharm Bhakti Plastic",
+   "addr": "Shed A, Plot 35, Krishna Estate, Vrundavan Gaushala Road, Vavdi, Rajkot 360004",
+   "makes": "Plastic containers for ice cream (180 ml); plastic dahi (curd) cups 100 ml; printed food containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/dharm-bhakti-plastic-54463111/ Contact on TradeIndia company page: Arvindbhai Ranipa.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Dharm%20Bhakti%20Plastic%2C%20Shed%20A%2C%20Plot%2035%2C%20Krishna%20Estate%2C%20Vrundavan%20Gaushala%20Road%2C%20Vavdi%2C%20Rajkot%20360004",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/dharm-bhakti-plastic-54463111/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5435,
+   "recheck": {
+    "keys": [
+     "dharmbhaktiplastic"
+    ],
+    "siteKey": "tradeindiacomdharmbhaktiplastic54463111"
+   }
+  },
+  {
+   "id": "S41-ramkrupa-plastic",
+   "legId": "S41",
+   "name": "Ramkrupa Plastic",
+   "addr": "Plot 10, Golden Industrial Area, Street No. 1, behind Rolex Ring, Gondal Road, Kotharia, Rajkot 360004",
+   "makes": "HDPE plastic bottles; Amida pesticide bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ramkrupa-plastic-6908961/ Contact on TradeIndia company page: Rahul Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Ramkrupa%20Plastic%2C%20Plot%2010%2C%20Golden%20Industrial%20Area%2C%20Street%20No.%201%2C%20behind%20Rolex%20Ring%2C%20Gondal%20Road%2C%20Kotharia%2C%20Rajkot%20360004",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ramkrupa-plastic-6908961/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5436,
+   "recheck": {
+    "keys": [
+     "ramkrupaplastic",
+     "plot10goldenindustrialarea"
+    ],
+    "siteKey": "tradeindiacomramkrupaplastic6908961"
+   }
+  },
+  {
+   "id": "S41-dilip-co",
+   "legId": "S41",
+   "name": "Dilip Co.",
+   "addr": "Plot E-112, Kalavad Road, GIDC Metoda, Rajkot 360021",
+   "makes": "HDPE cans and bottles, 50 ml to 5 litre.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/dilip-co-12581699/ Contact on TradeIndia company page: Dilip.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Dilip%20Co.%2C%20Plot%20E-112%2C%20Kalavad%20Road%2C%20GIDC%20Metoda%2C%20Rajkot%20360021",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/dilip-co-12581699/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5437,
+   "recheck": {
+    "keys": [
+     "plote112kalavadroad"
+    ],
+    "siteKey": "tradeindiacomdilipco12581699"
+   }
+  },
+  {
+   "id": "S41-global-dispo",
+   "legId": "S41",
+   "name": "Global Dispo",
+   "addr": "Survey 232, Shapar-Veraval, Rajkot 360024",
+   "makes": "PP disposable glasses 180-200 ml; plastic disposable tea cups.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/global-dispo-7974291/ Contact on TradeIndia company page: Brijesh.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Global%20Dispo%2C%20Survey%20232%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/global-dispo-7974291/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5438,
+   "recheck": {
+    "keys": [
+     "survey232shaparveraval"
+    ],
+    "siteKey": "tradeindiacomglobaldispo7974291"
+   }
+  },
+  {
+   "id": "S41-kohinoor-poly-plast",
+   "legId": "S41",
+   "name": "Kohinoor Poly Plast",
+   "addr": "Survey 208, Plot 2-B, near Rotomac Forging, Gondal Road, Shapar-Veraval, Rajkot 360024",
+   "makes": "HDPE chemical bottles; white HDPE cans.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/kohinoor-poly-plast-5346331/ Contact on TradeIndia company page: Vimal Ramani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Kohinoor%20Poly%20Plast%2C%20Survey%20208%2C%20Plot%202-B%2C%20near%20Rotomac%20Forging%2C%20Gondal%20Road%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/kohinoor-poly-plast-5346331/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5439,
+   "recheck": {
+    "keys": [
+     "kohinoorpolyplast",
+     "survey208plot2b"
+    ],
+    "siteKey": "tradeindiacomkohinoorpolyplast5346331"
+   }
+  },
+  {
+   "id": "S41-nova-polytek",
+   "legId": "S41",
+   "name": "Nova Polytek",
+   "addr": "Survey 236, Plot 4, near Vikas Stove, Shapar-Veraval, Rajkot 360024",
+   "makes": "Plastic paint containers; oil and grease containers; blow-moulded blue plastic drums; household containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/nova-polytek-5133839/ Contact on TradeIndia company page: Henish Khunt.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Nova%20Polytek%2C%20Survey%20236%2C%20Plot%204%2C%20near%20Vikas%20Stove%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/nova-polytek-5133839/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5440,
+   "recheck": {
+    "keys": [
+     "novapolytek",
+     "survey236plot4"
+    ],
+    "siteKey": "tradeindiacomnovapolytek5133839"
+   }
+  },
+  {
+   "id": "S18-raj-plastics",
+   "legId": "S41",
+   "name": "Raj Plastics",
+   "addr": "14, Mahavir Industrial Estate, behind PGVCL Office, NH 8B, Gondal Road, Shapar-Veraval, Rajkot 360024",
+   "makes": "HDPE square bottles; toilet and floor cleaner bottles; plastic jerry cans.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/raj-plastics-8510649/ Contact on TradeIndia company page: Hitesh Delvadia.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Raj%20Plastics%2C%2014%2C%20Mahavir%20Industrial%20Estate%2C%20behind%20PGVCL%20Office%2C%20NH%208B%2C%20Gondal%20Road%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/raj-plastics-8510649/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5441,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "14mahavirindustrialestate"
+    ],
+    "siteKey": "tradeindiacomrajplastics8510649"
+   }
+  },
+  {
+   "id": "S41-shavine-enterprise",
+   "legId": "S41",
+   "name": "Shavine Enterprise",
+   "addr": "Plot 1, Shapar Main Road, Shree Ram Hospital Street, Shapar-Veraval, Rajkot 360024",
+   "makes": "HDPE bottles; pesticide HDPE bottles; white HDPE round jars; PET bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shavine-enterprise-37299788/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shavine%20Enterprise%2C%20Plot%201%2C%20Shapar%20Main%20Road%2C%20Shree%20Ram%20Hospital%20Street%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shavine-enterprise-37299788/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5442,
+   "recheck": {
+    "keys": [
+     "shavineenterprise",
+     "plot1shaparmainroad"
+    ],
+    "siteKey": "tradeindiacomshavineenterprise37299788"
+   }
+  },
+  {
+   "id": "S41-shree-yamuna-maharanaji-techno-plast",
+   "legId": "S41",
+   "name": "Shree Yamuna Maharanaji Techno Plast",
+   "addr": "Survey 59, Polite Industries, Shapar Main Road, opp. Yuvraj Tractor's Street, Shapar, Rajkot 360024",
+   "makes": "White HDPE jerry cans; square jerry cans.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shree-yamuna-maharanaji-techno-plast-10592243/ Contact on TradeIndia company page: Khodesh Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Yamuna%20Maharanaji%20Techno%20Plast%2C%20Survey%2059%2C%20Polite%20Industries%2C%20Shapar%20Main%20Road%2C%20opp.%20Yuvraj%20Tractor%27s%20Street%2C%20Shapar%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shree-yamuna-maharanaji-techno-plast-10592243/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5443,
+   "recheck": {
+    "keys": [
+     "shreeyamunamaharanajitechnoplast",
+     "survey59politeindustries"
+    ],
+    "siteKey": "tradeindiacomshreeyamunamaharanajitechnoplast10592243"
+   }
+  },
+  {
+   "id": "S41-texon-packing-pvt-ltd",
+   "legId": "S41",
+   "name": "Texon Packing Pvt. Ltd.",
+   "addr": "Plot 3, Survey 68/2P-1 P-1, Taraghadi, Taluka Paddhari, Rajkot 360110",
+   "makes": "Blow-moulded HDPE drums; blue HDPE open-top drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/texon-packing-pvt-ltd-38654562/ Contact on TradeIndia company page: Raj.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Texon%20Packing%20Pvt.%20Ltd.%2C%20Plot%203%2C%20Survey%2068%2F2P-1%20P-1%2C%20Taraghadi%2C%20Taluka%20Paddhari%2C%20Rajkot%20360110",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/texon-packing-pvt-ltd-38654562/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5444,
+   "recheck": {
+    "keys": [
+     "texonpacking",
+     "plot3survey682p1p1"
+    ],
+    "siteKey": "tradeindiacomtexonpackingpvtltd38654562"
+   }
+  },
+  {
+   "id": "S41-uma-polyplast",
+   "legId": "S41",
+   "name": "Uma Polyplast",
+   "addr": "Plot 45, Jay Industrial Area, behind Vandheshvar Mahadev Temple, NH 27, Bhunava, Gondal, Rajkot 360311",
+   "makes": "White HDPE shampoo bottles 100 ml; HDPE jars.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/uma-polypast-37102207/ Contact on TradeIndia company page: Umang Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Uma%20Polyplast%2C%20Plot%2045%2C%20Jay%20Industrial%20Area%2C%20behind%20Vandheshvar%20Mahadev%20Temple%2C%20NH%2027%2C%20Bhunava%2C%20Gondal%2C%20Rajkot%20360311",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/uma-polypast-37102207/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5445,
+   "recheck": {
+    "keys": [
+     "plot45jayindustrialarea"
+    ],
+    "siteKey": "tradeindiacomumapolypast37102207"
+   }
+  },
+  {
+   "id": "S41-uv-polyplast",
+   "legId": "S41",
+   "name": "UV Polyplast",
+   "addr": "Survey 271/33, Plot 1, Rib-Pipaliya Road, Ribda, Taluka Gondal, Rajkot 360311",
+   "makes": "Plastic paint containers 10 litre; edible oil containers 10 kg; 250 g and glue containers (thin wall, confirm).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/uv-polyplast-11145850/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=UV%20Polyplast%2C%20Survey%20271%2F33%2C%20Plot%201%2C%20Rib-Pipaliya%20Road%2C%20Ribda%2C%20Taluka%20Gondal%2C%20Rajkot%20360311",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/uv-polyplast-11145850/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5446,
+   "recheck": {
+    "keys": [
+     "uvpolyplast",
+     "survey27133plot1"
+    ],
+    "siteKey": "tradeindiacomuvpolyplast11145850"
+   }
+  },
+  {
+   "id": "S41-joknam-plastics-industries",
+   "legId": "S41",
+   "name": "Joknam Plastics Industries",
+   "addr": "GIDC-2, Plot 303, near water tank, Junagadh 362001",
+   "makes": "HDPE pharmaceutical bottles; eye-drop bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/joknam-plastics-industries-8624259/ Contact on TradeIndia company page: Parth Vithalani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Joknam%20Plastics%20Industries%2C%20GIDC-2%2C%20Plot%20303%2C%20near%20water%20tank%2C%20Junagadh%20362001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/joknam-plastics-industries-8624259/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5447,
+   "recheck": {
+    "keys": [
+     "joknamplasticsindustries",
+     "gidc2plot303"
+    ],
+    "siteKey": "tradeindiacomjoknamplasticsindustries8624259"
+   }
+  },
+  {
+   "id": "S41-vraj-polymers",
+   "legId": "S41",
+   "name": "Vraj Polymers",
+   "addr": "1109, GIDC, Junagadh 362001",
+   "makes": "PP plastic cups; PP disposable glasses.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/vraj-polymers-9552097/ Contact on TradeIndia company page: Kunjan Vthalani.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Vraj%20Polymers%2C%201109%2C%20GIDC%2C%20Junagadh%20362001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/vraj-polymers-9552097/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5448,
+   "recheck": {
+    "keys": [
+     "vrajpolymers"
+    ],
+    "siteKey": "tradeindiacomvrajpolymers9552097"
+   }
+  },
+  {
+   "id": "S41-rushabh-enterprise",
+   "legId": "S41",
+   "name": "Rushabh Enterprise",
+   "addr": "Plot C-1/611, opp. Hema Laboratories, Phase III, GIDC, Wadhwan City, Surendranagar 363035",
+   "makes": "White HDPE capsule and tablet bottles, 25 ml to 1 litre; measuring cups; flip-top caps.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/rushabh-enterprise-37210776/ Contact on TradeIndia company page: Parthbhai Gosaliya.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Rushabh%20Enterprise%2C%20Plot%20C-1%2F611%2C%20opp.%20Hema%20Laboratories%2C%20Phase%20III%2C%20GIDC%2C%20Wadhwan%20City%2C%20Surendranagar%20363035",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/rushabh-enterprise-37210776/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5449,
+   "recheck": {
+    "keys": [
+     "rushabhenterprise",
+     "plotc1611opphemalaboratories"
+    ],
+    "siteKey": "tradeindiacomrushabhenterprise37210776"
+   }
+  },
+  {
+   "id": "S41-bajrang-polymers",
+   "legId": "S41",
+   "name": "Bajrang Polymers",
+   "addr": "9(2), City Industrial, Halvad Road, Ghuntu, behind Lenz Ceramic, Morbi 363641",
+   "makes": "Plastic disposable ice cream cups; HIPS disposable glasses and tea cups.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/bajrang-polymers-7346731/ Contact on TradeIndia company page: Darshan.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bajrang%20Polymers%2C%209%282%29%2C%20City%20Industrial%2C%20Halvad%20Road%2C%20Ghuntu%2C%20behind%20Lenz%20Ceramic%2C%20Morbi%20363641",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/bajrang-polymers-7346731/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5450,
+   "recheck": {
+    "keys": [
+     "bajrangpolymers",
+     "92cityindustrial"
+    ],
+    "siteKey": "tradeindiacombajrangpolymers7346731"
+   }
+  },
+  {
+   "id": "S41-soyo-plast",
+   "legId": "S41",
+   "name": "Soyo Plast",
+   "addr": "Survey 281 P2 P2, Nichi Mandal-Vankda Road, Vankda, Morbi 363642",
+   "makes": "Blow-moulded plastic drums 35 litre; plastic buckets and ghamela.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/soyo-plast-36884753/ Contact on TradeIndia company page: Ashok.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Soyo%20Plast%2C%20Survey%20281%20P2%20P2%2C%20Nichi%20Mandal-Vankda%20Road%2C%20Vankda%2C%20Morbi%20363642",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/soyo-plast-36884753/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5451,
+   "recheck": {
+    "keys": [
+     "survey281p2p2nichimandalvankdaroad"
+    ],
+    "siteKey": "tradeindiacomsoyoplast36884753"
+   }
+  },
+  {
+   "id": "S41-kripton-polymers",
+   "legId": "S41",
+   "name": "Kripton Polymers",
+   "addr": "Plot 5 & 6, Virpar, Morbi-Rajkot Highway, opp. Sardar Cotton Mill, Morbi 363650",
+   "makes": "HDPE pharmaceutical bottles; PET bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/kripton-polymers-11903076/ Contact on TradeIndia company page: Anand Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Kripton%20Polymers%2C%20Plot%205%20%26%206%2C%20Virpar%2C%20Morbi-Rajkot%20Highway%2C%20opp.%20Sardar%20Cotton%20Mill%2C%20Morbi%20363650",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/kripton-polymers-11903076/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5452,
+   "recheck": {
+    "keys": [
+     "kriptonpolymers",
+     "plot56virpar"
+    ],
+    "siteKey": "tradeindiacomkriptonpolymers11903076"
+   }
+  },
+  {
+   "id": "S41-plast-o-fine-industries",
+   "legId": "S41",
+   "name": "Plast-O-Fine Industries",
+   "addr": "Plot 35, Meghpar Borichi, Anjar, Kutch 370110",
+   "makes": "Blow-moulded HDPE drums; PET strap.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/plast-o-fine-industries-5731086/ Contact on TradeIndia company page: Vivek Agarwal.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Plast-O-Fine%20Industries%2C%20Plot%2035%2C%20Meghpar%20Borichi%2C%20Anjar%2C%20Kutch%20370110",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/plast-o-fine-industries-5731086/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5453,
+   "recheck": {
+    "keys": [
+     "plastofineindustries",
+     "plot35meghparborichi"
+    ],
+    "siteKey": "tradeindiacomplastofineindustries5731086"
+   }
+  },
+  {
+   "id": "A48-ambica-plastic-industries",
+   "legId": "A48",
+   "name": "Ambica Plastic Industries",
+   "addr": "Door 52/5, Janak Estate, near Chakudiya Mahadev Temple, Rakhial, Ahmedabad 380023",
+   "makes": "Disposable plastic food containers; plastic buckets; blow-moulded plastic bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ambica-plastic-industries-1865617/ Contact on TradeIndia company page: Vinesh Sakaria.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Ambica%20Plastic%20Industries%2C%20Door%2052%2F5%2C%20Janak%20Estate%2C%20near%20Chakudiya%20Mahadev%20Temple%2C%20Rakhial%2C%20Ahmedabad%20380023",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ambica-plastic-industries-1865617/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5454,
+   "recheck": {
+    "keys": [
+     "ambicaplasticindustries",
+     "door525janakestate"
+    ],
+    "siteKey": "tradeindiacomambicaplasticindustries1865617"
+   }
+  },
+  {
+   "id": "A48-raj-plastic",
+   "legId": "A48",
+   "name": "Raj Plastic",
+   "addr": "Plot B-33, Arvind Estate, behind Anil Starch Mill, Bapunagar, Ahmedabad 380025",
+   "makes": "Oil and floor cleaner bottles, coloured (blow moulded); PET freezer bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/raj-plastic-13244185/ Contact on TradeIndia company page: Mahesh Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Raj%20Plastic%2C%20Plot%20B-33%2C%20Arvind%20Estate%2C%20behind%20Anil%20Starch%20Mill%2C%20Bapunagar%2C%20Ahmedabad%20380025",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/raj-plastic-13244185/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5455,
+   "recheck": {
+    "keys": [
+     "plotb33arvindestate"
+    ],
+    "siteKey": "tradeindiacomrajplastic13244185"
+   }
+  },
+  {
+   "id": "A48-d-d-plast",
+   "legId": "A48",
+   "name": "D.D. Plast",
+   "addr": "Plot 2/3, Chandbhai Laliwala Estate, 137 Last Bus Stand, Bapunagar, Ahmedabad 380026",
+   "makes": "Thin-wall plastic food containers; plastic sweet boxes.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/d-d-plast-10767720/ Contact on TradeIndia company page: Deepak Bhai Patel.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=D.D.%20Plast%2C%20Plot%202%2F3%2C%20Chandbhai%20Laliwala%20Estate%2C%20137%20Last%20Bus%20Stand%2C%20Bapunagar%2C%20Ahmedabad%20380026",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/d-d-plast-10767720/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5456,
+   "recheck": {
+    "keys": [
+     "plot23chandbhailaliwalaestate"
+    ],
+    "siteKey": "tradeindiacomddplast10767720"
+   }
+  },
+  {
+   "id": "A48-kesar-polymers",
+   "legId": "A48",
+   "name": "Kesar Polymers",
+   "addr": "Plot SF-11, Gopal Cross Road, SP Ring Road, near Honest Restaurant, Ahmedabad 380058",
+   "makes": "HDPE bottles; plastic bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/kesar-polymers-12474048/ Contact on TradeIndia company page: Dixit Hirpara.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Kesar%20Polymers%2C%20Plot%20SF-11%2C%20Gopal%20Cross%20Road%2C%20SP%20Ring%20Road%2C%20near%20Honest%20Restaurant%2C%20Ahmedabad%20380058",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/kesar-polymers-12474048/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5457,
+   "recheck": {
+    "keys": [
+     "kesarpolymers",
+     "plotsf11gopalcrossroad"
+    ],
+    "siteKey": "tradeindiacomkesarpolymers12474048"
+   }
+  },
+  {
+   "id": "A48-rahsil-plastic-pvt-ltd",
+   "legId": "A48",
+   "name": "Rahsil Plastic Pvt. Ltd.",
+   "addr": "Plot 33/34, Suvas Industrial Park, Moraiya Village Road, behind Sarvoday Hotel, Moraiya, Ahmedabad 382213",
+   "makes": "Disposable plastic cups and glasses for beverages, printed.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/rahsil-plastic-pvt-ltd-10008231/ Contact on TradeIndia company page: Hitesh.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Rahsil%20Plastic%20Pvt.%20Ltd.%2C%20Plot%2033%2F34%2C%20Suvas%20Industrial%20Park%2C%20Moraiya%20Village%20Road%2C%20behind%20Sarvoday%20Hotel%2C%20Moraiya%2C%20Ahmedabad%20382213",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/rahsil-plastic-pvt-ltd-10008231/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5458,
+   "recheck": {
+    "keys": [
+     "rahsilplastic",
+     "plot3334suvasindustrialpark"
+    ],
+    "siteKey": "tradeindiacomrahsilplasticpvtltd10008231"
+   }
+  },
+  {
+   "id": "A3-sai-polymers",
+   "legId": "A48",
+   "name": "Sai Polymers",
+   "addr": "Plot 25, Gopi Industrial Estate, behind Ramdev Product Pvt Ltd, Sarkhej Bavla Highway, Changodar, Ahmedabad 382213",
+   "makes": "Food packaging containers; hing (asafoetida) containers (thin wall); injection-moulded articles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/sai-polymers-6728488/ Contact on TradeIndia company page: Rajesh Harjani.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sai%20Polymers%2C%20Plot%2025%2C%20Gopi%20Industrial%20Estate%2C%20behind%20Ramdev%20Product%20Pvt%20Ltd%2C%20Sarkhej%20Bavla%20Highway%2C%20Changodar%2C%20Ahmedabad%20382213",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/sai-polymers-6728488/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5459,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plot25gopiindustrialestate"
+    ],
+    "siteKey": "tradeindiacomsaipolymers6728488"
+   }
+  },
+  {
+   "id": "IM4-siddhi-vinayak-plastics",
+   "legId": "A48",
+   "name": "Siddhi Vinayak Plastics",
+   "addr": "23, Sai Industrial Estate, near Ranasan Toll Tax, Naroda, Ahmedabad 382330",
+   "makes": "HDPE jar sets; blow-moulded spray bottles; 1 litre plastic containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/siddhi-vinayak-plastics-33987617/ Contact on TradeIndia company page: Saurav Lakhyani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Siddhi%20Vinayak%20Plastics%2C%2023%2C%20Sai%20Industrial%20Estate%2C%20near%20Ranasan%20Toll%20Tax%2C%20Naroda%2C%20Ahmedabad%20382330",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/siddhi-vinayak-plastics-33987617/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5460,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "23saiindustrialestate"
+    ],
+    "siteKey": "tradeindiacomsiddhivinayakplastics33987617"
+   }
+  },
+  {
+   "id": "G10-upper-plast",
+   "legId": "A48",
+   "name": "Upper Plast",
+   "addr": "C-20, Phase II, GIDC Naroda, near Pepsi, opp. SBI, Ahmedabad 382330",
+   "makes": "HDPE lubricant bottles 1 to 5 litre, coloured.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/upper-plast-2755524/ Contact on TradeIndia company page: Urvish Shah.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Upper%20Plast%2C%20C-20%2C%20Phase%20II%2C%20GIDC%20Naroda%2C%20near%20Pepsi%2C%20opp.%20SBI%2C%20Ahmedabad%20382330",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/upper-plast-2755524/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5461,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "c20phaseiigidcnarodanearpepsioppsbiahmed"
+    ],
+    "siteKey": "tradeindiacomupperplast2755524"
+   }
+  },
+  {
+   "id": "NG3-krishna-blow-plast",
+   "legId": "NG3",
+   "name": "Krishna Blow Plast",
+   "addr": "8, Mahashakti Estate, Vijapur Highway, Mansa, Gandhinagar 382845",
+   "makes": "Blow-moulded HDPE chemical containers and bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/krishna-blow-plast-34279900/ Contact on TradeIndia company page: Manoj.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Blow%20Plast%2C%208%2C%20Mahashakti%20Estate%2C%20Vijapur%20Highway%2C%20Mansa%2C%20Gandhinagar%20382845",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/krishna-blow-plast-34279900/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5462,
+   "recheck": {
+    "keys": [
+     "krishnablowplast",
+     "8mahashaktiestate"
+    ],
+    "siteKey": "tradeindiacomkrishnablowplast34279900"
+   }
+  },
+  {
+   "id": "A48-paradise-polymers",
+   "legId": "A48",
+   "name": "Paradise Polymers",
+   "addr": "9, Krishna Industrial Park, near Zaveri Estate, Kathwada, Ahmedabad 382350",
+   "makes": "HDPE pesticide square bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/paradise-polymers-24587014/ Contact on TradeIndia company page: Sandip.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Paradise%20Polymers%2C%209%2C%20Krishna%20Industrial%20Park%2C%20near%20Zaveri%20Estate%2C%20Kathwada%2C%20Ahmedabad%20382350",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/paradise-polymers-24587014/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5463,
+   "recheck": {
+    "keys": [
+     "paradisepolymers",
+     "9krishnaindustrialpark"
+    ],
+    "siteKey": "tradeindiacomparadisepolymers24587014"
+   }
+  },
+  {
+   "id": "A48-aarambh-plast-mould",
+   "legId": "A48",
+   "name": "Aarambh Plast Mould",
+   "addr": "Plot A-122, Abhishree Industrial Estate, near GVMM, Odhav Ring Road Circle, Odhav, Ahmedabad 382415",
+   "makes": "HDPE jerry cans 5 litre, blue; HDPE bottles; flip-top caps.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/aarambh-plast-mould-11104710/ Contact on TradeIndia company page: Jitendra Malvi.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Aarambh%20Plast%20Mould%2C%20Plot%20A-122%2C%20Abhishree%20Industrial%20Estate%2C%20near%20GVMM%2C%20Odhav%20Ring%20Road%20Circle%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/aarambh-plast-mould-11104710/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5464,
+   "recheck": {
+    "keys": [
+     "aarambhplastmould",
+     "plota122abhishreeindustrialestate"
+    ],
+    "siteKey": "tradeindiacomaarambhplastmould11104710"
+   }
+  },
+  {
+   "id": "GS1-arihant-vacuum-forming-pvt-ltd",
+   "legId": "A48",
+   "name": "Arihant Vacuum Forming Pvt. Ltd.",
+   "addr": "Door No-4, Vidhya Industrial Estate, opp. Shree Rang Chemical, Ambicanagar Road, Odhav, Ahmedabad 382415",
+   "makes": "Disposable food containers, vacuum formed (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/arihant-vacuum-forming-pvt-ltd-1010224/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Arihant%20Vacuum%20Forming%20Pvt.%20Ltd.%2C%20Door%20No-4%2C%20Vidhya%20Industrial%20Estate%2C%20opp.%20Shree%20Rang%20Chemical%2C%20Ambicanagar%20Road%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/arihant-vacuum-forming-pvt-ltd-1010224/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5465,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "doorno4vidhyaindustrialestate"
+    ],
+    "siteKey": "tradeindiacomarihantvacuumformingpvtltd1010224"
+   }
+  },
+  {
+   "id": "A48-c-p-enterprise",
+   "legId": "A48",
+   "name": "C. P. Enterprise",
+   "addr": "Plot 2-45, GIDC Estate, near Rameshwar Park, Odhav, Ahmedabad 382415",
+   "makes": "Plastic ice cream cups and containers 250 g to 2.5 kg; sweet boxes; round food containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/c-p-enterprise-11255878/ Contact on TradeIndia company page: Prince Shah.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=C.%20P.%20Enterprise%2C%20Plot%202-45%2C%20GIDC%20Estate%2C%20near%20Rameshwar%20Park%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/c-p-enterprise-11255878/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5466,
+   "recheck": {
+    "keys": [
+     "cpenterprise",
+     "plot245gidcestate"
+    ],
+    "siteKey": "tradeindiacomcpenterprise11255878"
+   }
+  },
+  {
+   "id": "A48-mahavir-plastic",
+   "legId": "A48",
+   "name": "Mahavir Plastic",
+   "addr": "79/1, Barcelona Estate, near SP Ring Road Circle, Odhav, Ahmedabad 382415",
+   "makes": "Milky white plastic containers 300-1500 ml (thin wall); plastic disposable glasses.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/mahavir-plastic-40426072/ Contact on TradeIndia company page: Ronil Shah.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mahavir%20Plastic%2C%2079%2F1%2C%20Barcelona%20Estate%2C%20near%20SP%20Ring%20Road%20Circle%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/mahavir-plastic-40426072/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5467,
+   "recheck": {
+    "keys": [
+     "791barcelonaestate"
+    ],
+    "siteKey": "tradeindiacommahavirplastic40426072"
+   }
+  },
+  {
+   "id": "A22-murlidhar-plast-pack",
+   "legId": "A48",
+   "name": "Murlidhar Plast Pack",
+   "addr": "Plot 69, Adarsh Industrial Estate - 1, Odhav, Ahmedabad 382415",
+   "makes": "HDPE pesticide bottles; white HDPE jerry cans 5 litre; pharmaceutical bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/murlidhar-plast-pack-21119183/ Contact on TradeIndia company page: Ramesh C Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Murlidhar%20Plast%20Pack%2C%20Plot%2069%2C%20Adarsh%20Industrial%20Estate%20-%201%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/murlidhar-plast-pack-21119183/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5468,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plot69adarshindustrialestate1"
+    ],
+    "siteKey": "tradeindiacommurlidharplastpack21119183"
+   }
+  },
+  {
+   "id": "A48-neelkanth-industries",
+   "legId": "A48",
+   "name": "Neelkanth Industries",
+   "addr": "Plot L-63, Patidar Packers Compound, Odhav Ring Road, Odhav, near Neel Loc Petrol Pump, Ahmedabad 382415",
+   "makes": "Disposable plastic glasses; paper glasses.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/neelkanth-industries-3688551/ Contact on TradeIndia company page: Patel Girishkumar Naranbhai.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Neelkanth%20Industries%2C%20Plot%20L-63%2C%20Patidar%20Packers%20Compound%2C%20Odhav%20Ring%20Road%2C%20Odhav%2C%20near%20Neel%20Loc%20Petrol%20Pump%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/neelkanth-industries-3688551/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5469,
+   "recheck": {
+    "keys": [
+     "neelkanthindustries",
+     "plotl63patidarpackerscompound"
+    ],
+    "siteKey": "tradeindiacomneelkanthindustries3688551"
+   }
+  },
+  {
+   "id": "GS1-parth-polymers",
+   "legId": "A48",
+   "name": "Parth Polymers",
+   "addr": "25, Shivam Industrial Estate 1, near Nirmal Park and Karma Gas Agency, Odhav, Ahmedabad 382415",
+   "makes": "HDPE carboys 5 litre; HDPE pharma powder containers; HDPE jars; HDPE pesticide bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/parth-polymers-6554305/ Contact on TradeIndia company page: Bharat Bhai Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Parth%20Polymers%2C%2025%2C%20Shivam%20Industrial%20Estate%201%2C%20near%20Nirmal%20Park%20and%20Karma%20Gas%20Agency%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/parth-polymers-6554305/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5470,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "25shivamindustrialestate1"
+    ],
+    "siteKey": "tradeindiacomparthpolymers6554305"
+   }
+  },
+  {
+   "id": "A48-gulshan-ibc-group",
+   "legId": "A48",
+   "name": "Gulshan IBC Group",
+   "addr": "Survey 130, Plot 6, Kamod Circle, opp. Bharat Petrol Pump, SP Ring Road, Kamod, Ahmedabad 382427",
+   "makes": "HDPE jerry cans and mouser cans 30-40 litre; HDPE drums 210 litre.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/gulshan-ibc-group/ Contact on ExportersIndia company page: Mohammed Fahim.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Gulshan%20IBC%20Group%2C%20Survey%20130%2C%20Plot%206%2C%20Kamod%20Circle%2C%20opp.%20Bharat%20Petrol%20Pump%2C%20SP%20Ring%20Road%2C%20Kamod%2C%20Ahmedabad%20382427",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/gulshan-ibc-group/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5471,
+   "recheck": {
+    "keys": [
+     "gulshanibcgroup",
+     "survey130plot6"
+    ],
+    "siteKey": "exportersindiacomgulshanibcgroup"
+   }
+  },
+  {
+   "id": "A48-jaimin-plastic",
+   "legId": "A48",
+   "name": "Jaimin Plastic",
+   "addr": "3, GIDC Kathwada, Daskroi, Ahmedabad 382430",
+   "makes": "HDPE bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/jaimin-plastic-28859949/ Contact on TradeIndia company page: Rajesh D Vadadoriya.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Jaimin%20Plastic%2C%203%2C%20GIDC%20Kathwada%2C%20Daskroi%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/jaimin-plastic-28859949/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5472,
+   "recheck": {
+    "keys": [
+     "jaiminplastic",
+     "3gidckathwada"
+    ],
+    "siteKey": "tradeindiacomjaiminplastic28859949"
+   }
+  },
+  {
+   "id": "A48-krishna-enterprise",
+   "legId": "A48",
+   "name": "Krishna Enterprise",
+   "addr": "Plot 135, Kathwada GIDC, near Zaveri Estate, Ahmedabad 382430",
+   "makes": "HDPE carboys 50 litre, blue and black.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/krishna-enterprise-28963395/ Contact on TradeIndia company page: Janak Kathiriya.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Enterprise%2C%20Plot%20135%2C%20Kathwada%20GIDC%2C%20near%20Zaveri%20Estate%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/krishna-enterprise-28963395/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5473,
+   "recheck": {
+    "keys": [
+     "plot135kathwadagidc"
+    ],
+    "siteKey": "tradeindiacomkrishnaenterprise28963395"
+   }
+  },
+  {
+   "id": "R4-n-b-commercial-enterprises-ltd",
+   "legId": "A48",
+   "name": "NB Commercial Enterprises Ltd.",
+   "addr": "Plot 155/C, Village Kathwada, near B.H. High School, Ahmedabad 382430",
+   "makes": "HM-HDPE blow-moulded barrels and drums 220-235 litre.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/nb-commercial-enterprises-ltd-9894600/ Contact on TradeIndia company page: S. Pathak.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=NB%20Commercial%20Enterprises%20Ltd.%2C%20Plot%20155%2FC%2C%20Village%20Kathwada%2C%20near%20B.H.%20High%20School%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/nb-commercial-enterprises-ltd-9894600/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5474,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plot155cvillagekathwada"
+    ],
+    "siteKey": "tradeindiacomnbcommercialenterprisesltd9894600"
+   }
+  },
+  {
+   "id": "A48-product-palace-enterprise",
+   "legId": "A48",
+   "name": "Product Palace Enterprise",
+   "addr": "Plot 31, Krishna Estate Part 2, Kathwada, near Kathwada-Singarva Road, Ahmedabad 382430",
+   "makes": "HDPE carboys; hair oil and hand wash bottles; pesticide bottles; tablet bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/product-palace-enterprise-24008278/ Contact on TradeIndia company page: Divyesh Rupareliya.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Product%20Palace%20Enterprise%2C%20Plot%2031%2C%20Krishna%20Estate%20Part%202%2C%20Kathwada%2C%20near%20Kathwada-Singarva%20Road%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/product-palace-enterprise-24008278/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5475,
+   "recheck": {
+    "keys": [
+     "productpalaceenterprise",
+     "plot31krishnaestatepart2"
+    ],
+    "siteKey": "tradeindiacomproductpalaceenterprise24008278"
+   }
+  },
+  {
+   "id": "A48-sarvopari-polymers",
+   "legId": "A48",
+   "name": "Sarvopari Polymers",
+   "addr": "Plot 7, Vedbhumi Estate, near Angelcoat Paint, Bakrol-Gatrad Road, Bakrol-Bujrang, Ahmedabad 382430",
+   "makes": "HDPE pharmaceutical bottles, white; HDPE chemical bottles; opaque PET bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/sarvopari-polymers-23988502/ Contact on TradeIndia company page: Krunal Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sarvopari%20Polymers%2C%20Plot%207%2C%20Vedbhumi%20Estate%2C%20near%20Angelcoat%20Paint%2C%20Bakrol-Gatrad%20Road%2C%20Bakrol-Bujrang%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/sarvopari-polymers-23988502/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5476,
+   "recheck": {
+    "keys": [
+     "sarvoparipolymers",
+     "plot7vedbhumiestate"
+    ],
+    "siteKey": "tradeindiacomsarvoparipolymers23988502"
+   }
+  },
+  {
+   "id": "A48-shakti-plast-packaging",
+   "legId": "A48",
+   "name": "Shakti Plast Packaging",
+   "addr": "Plot C-90&91, Zaveri Industrial Estate, Kathwada, GIDC, Ahmedabad 382430",
+   "makes": "Disposable plastic food containers (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shakti-plast-packaging-6189179/ Contact on TradeIndia company page: Hitesh Patel.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shakti%20Plast%20Packaging%2C%20Plot%20C-90%2691%2C%20Zaveri%20Industrial%20Estate%2C%20Kathwada%2C%20GIDC%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shakti-plast-packaging-6189179/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5477,
+   "recheck": {
+    "keys": [
+     "shaktiplastpackaging",
+     "plotc9091zaveriindustrialestate"
+    ],
+    "siteKey": "tradeindiacomshaktiplastpackaging6189179"
+   }
+  },
+  {
+   "id": "A48-sunrise-plast-industries",
+   "legId": "A48",
+   "name": "Sunrise Plast Industries",
+   "addr": "Plot 11, Krishna Industrial Park, Kathwada-Singarwa Road, Kathwada, near Zaveri Estate, Ahmedabad 382430",
+   "makes": "HDPE cosmetic bottles; eye and ear dropper bottles; hand wash bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/sunrise-plast-industries-10481507/ Contact on TradeIndia company page: Kalpesh Barot.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sunrise%20Plast%20Industries%2C%20Plot%2011%2C%20Krishna%20Industrial%20Park%2C%20Kathwada-Singarwa%20Road%2C%20Kathwada%2C%20near%20Zaveri%20Estate%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/sunrise-plast-industries-10481507/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5478,
+   "recheck": {
+    "keys": [
+     "sunriseplastindustries",
+     "plot11krishnaindustrialpark"
+    ],
+    "siteKey": "tradeindiacomsunriseplastindustries10481507"
+   }
+  },
+  {
+   "id": "A48-karma-packaging-industries",
+   "legId": "A48",
+   "name": "Karma Packaging Industries",
+   "addr": "67/6, C-Road, L-9 Gali, Phase-1, GIDC Vatva, Ahmedabad 382445",
+   "makes": "Blow-moulded HDPE open-top drums 25-80 litre; HDPE mauser cans.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/karma-packaging-industries-22272293/ Contact on TradeIndia company page: Parth Kharti.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Karma%20Packaging%20Industries%2C%2067%2F6%2C%20C-Road%2C%20L-9%20Gali%2C%20Phase-1%2C%20GIDC%20Vatva%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/karma-packaging-industries-22272293/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5479,
+   "recheck": {
+    "keys": [
+     "karmapackagingindustries"
+    ],
+    "siteKey": "tradeindiacomkarmapackagingindustries22272293"
+   }
+  },
+  {
+   "id": "A48-parth-containers",
+   "legId": "A48",
+   "name": "Parth Containers",
+   "addr": "Plot 503, Phase 2, GIDC Vatva, near Vinzol Railway Crossing, Ahmedabad 382445",
+   "makes": "Blow-moulded HDPE drums and containers, blue.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/parth-containers-4169633/ Contact on TradeIndia company page: Krishnakant Khatri.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Parth%20Containers%2C%20Plot%20503%2C%20Phase%202%2C%20GIDC%20Vatva%2C%20near%20Vinzol%20Railway%20Crossing%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/parth-containers-4169633/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5480,
+   "recheck": {
+    "keys": [
+     "parthcontainers",
+     "plot503phase2"
+    ],
+    "siteKey": "tradeindiacomparthcontainers4169633"
+   }
+  },
+  {
+   "id": "A48-ske-packaging",
+   "legId": "A48",
+   "name": "SKE Packaging",
+   "addr": "Shed 53, Hathijan Circle, Vatva, near S P Ring Road, Ahmedabad 382445",
+   "makes": "HDPE pharmaceutical bottles, screw cap.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ske-packaging-27871853/ Contact on TradeIndia company page: Pallav Shah.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=SKE%20Packaging%2C%20Shed%2053%2C%20Hathijan%20Circle%2C%20Vatva%2C%20near%20S%20P%20Ring%20Road%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ske-packaging-27871853/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5481,
+   "recheck": {
+    "keys": [
+     "skepackaging",
+     "shed53hathijancircle"
+    ],
+    "siteKey": "tradeindiacomskepackaging27871853"
+   }
+  },
+  {
+   "id": "A48-supreme-plast-industries",
+   "legId": "A48",
+   "name": "Supreme Plast Industries",
+   "addr": "Plot 3401/4, Phase 4, GIDC Industrial Estate, Vatva, Ahmedabad 382445",
+   "makes": "Disposable plastic food containers (thin wall); measuring cups.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/supreme-plast-industries-9450683/ Contact on TradeIndia company page: Pritesh Patel.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Supreme%20Plast%20Industries%2C%20Plot%203401%2F4%2C%20Phase%204%2C%20GIDC%20Industrial%20Estate%2C%20Vatva%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/supreme-plast-industries-9450683/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5482,
+   "recheck": {
+    "keys": [
+     "supremeplastindustries",
+     "plot34014phase4"
+    ],
+    "siteKey": "tradeindiacomsupremeplastindustries9450683"
+   }
+  },
+  {
+   "id": "A48-pavan-plastics",
+   "legId": "A48",
+   "name": "Pavan Plastics",
+   "addr": "31/A-1 Meldy Estate, opp. Meldy Mata Temple, near Gota Railway Crossing, Gota, Ahmedabad 382481",
+   "makes": "HDPE containers; blow-moulded plastic bottles.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/pavan-plastics-ahmedabad/ Contact on ExportersIndia company page: B J Jakasaniya.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Pavan%20Plastics%2C%2031%2FA-1%20Meldy%20Estate%2C%20opp.%20Meldy%20Mata%20Temple%2C%20near%20Gota%20Railway%20Crossing%2C%20Gota%2C%20Ahmedabad%20382481",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/pavan-plastics-ahmedabad/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5483,
+   "recheck": {
+    "keys": [
+     "pavanplastics",
+     "31a1meldyestateoppmeldymatatemple"
+    ],
+    "siteKey": "exportersindiacompavanplasticsahmedabad"
+   }
+  },
+  {
+   "id": "A48-zenex-industries",
+   "legId": "A48",
+   "name": "Zenex Industries",
+   "addr": "14, Shayona Silver Estate, near Silver Oak Club, Gota, Ahmedabad 382481",
+   "makes": "Plastic jerry cans; sanitizer bottles; phenyl bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/zenex-industries-30610748/ Contact on TradeIndia company page: Rahul Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Zenex%20Industries%2C%2014%2C%20Shayona%20Silver%20Estate%2C%20near%20Silver%20Oak%20Club%2C%20Gota%2C%20Ahmedabad%20382481",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/zenex-industries-30610748/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5484,
+   "recheck": {
+    "keys": [
+     "zenexindustries",
+     "14shayonasilverestate"
+    ],
+    "siteKey": "tradeindiacomzenexindustries30610748"
+   }
+  },
+  {
+   "id": "NG3-drishti-polymers",
+   "legId": "NG3",
+   "name": "Drishti Polymers",
+   "addr": "792/P, Moti Bhoyan, near Vishakha Irrigation, Sabaspur Road, Taluka Kalol, Gandhinagar 382721",
+   "makes": "HDPE carboys and jerry cans up to 5 litre; square pesticide bottles; cosmetic bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/drishti-polymers-304083/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Drishti%20Polymers%2C%20792%2FP%2C%20Moti%20Bhoyan%2C%20near%20Vishakha%20Irrigation%2C%20Sabaspur%20Road%2C%20Taluka%20Kalol%2C%20Gandhinagar%20382721",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/drishti-polymers-304083/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5485,
+   "recheck": {
+    "keys": [
+     "drishtipolymers",
+     "792pmotibhoyan"
+    ],
+    "siteKey": "tradeindiacomdrishtipolymers304083"
+   }
+  },
+  {
+   "id": "NG3-omkar-containers-pvt-ltd",
+   "legId": "NG3",
+   "name": "Omkar Containers Pvt. Ltd.",
+   "addr": "Plot 48/3 & 47/1, GIDC Kalol, near Kamal Branding, Kalol, Gandhinagar 382721",
+   "makes": "Blow-moulded plastic drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/omkar-containers-pvt-ltd-13153628/ Contact on TradeIndia company page: Arvind Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Omkar%20Containers%20Pvt.%20Ltd.%2C%20Plot%2048%2F3%20%26%2047%2F1%2C%20GIDC%20Kalol%2C%20near%20Kamal%20Branding%2C%20Kalol%2C%20Gandhinagar%20382721",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/omkar-containers-pvt-ltd-13153628/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5486,
+   "recheck": {
+    "keys": [
+     "omkarcontainers",
+     "plot483471gidckalol"
+    ],
+    "siteKey": "tradeindiacomomkarcontainerspvtltd13153628"
+   }
+  },
+  {
+   "id": "NG3-shivanand-plastic-industries",
+   "legId": "NG3",
+   "name": "Shivanand Plastic Industries",
+   "addr": "13, Shyam Industrial Estate, Survey 1594, Ubkhal, Vijapur, Mehsana 382830",
+   "makes": "HDPE pesticide bottles, green; pharmaceutical, lubricant and coolant bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shivanand-plastic-industries-22195406/ Contact on TradeIndia company page: Kartik Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shivanand%20Plastic%20Industries%2C%2013%2C%20Shyam%20Industrial%20Estate%2C%20Survey%201594%2C%20Ubkhal%2C%20Vijapur%2C%20Mehsana%20382830",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shivanand-plastic-industries-22195406/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5487,
+   "recheck": {
+    "keys": [
+     "shivanandplasticindustries",
+     "13shyamindustrialestate"
+    ],
+    "siteKey": "tradeindiacomshivanandplasticindustries22195406"
+   }
+  },
+  {
+   "id": "NG3-dharm-polymer-product",
+   "legId": "NG3",
+   "name": "Dharm Polymer Product",
+   "addr": "Plot 49, Dhandha, Idar Road, Himatnagar 383001",
+   "makes": "HDPE jerry cans; HDPE pesticide bottles; 10 litre HDPE milk cans.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/dharm-polymer-product-8745859/ Contact on TradeIndia company page: Rohit Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Dharm%20Polymer%20Product%2C%20Plot%2049%2C%20Dhandha%2C%20Idar%20Road%2C%20Himatnagar%20383001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/dharm-polymer-product-8745859/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5488,
+   "recheck": {
+    "keys": [
+     "dharmpolymerproduct",
+     "plot49dhandha"
+    ],
+    "siteKey": "tradeindiacomdharmpolymerproduct8745859"
+   }
+  },
+  {
+   "id": "NG3-s-v-r-industries",
+   "legId": "NG3",
+   "name": "S.V.R Industries",
+   "addr": "Plot 87, Savgadh Dhandha, Himatnagar 383001",
+   "makes": "PP disposable glasses 130 ml.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/s-v-r-industries-6529912/ Contact on TradeIndia company page: Sandipsinh Vakhatsinh Sisodiya.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=S.V.R%20Industries%2C%20Plot%2087%2C%20Savgadh%20Dhandha%2C%20Himatnagar%20383001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/s-v-r-industries-6529912/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5489,
+   "recheck": {
+    "keys": [
+     "svrindustries",
+     "plot87savgadhdhandha"
+    ],
+    "siteKey": "tradeindiacomsvrindustries6529912"
+   }
+  },
+  {
+   "id": "NG3-harmila-polypack",
+   "legId": "NG3",
+   "name": "Harmila Polypack",
+   "addr": "Shed B-45/46, K.B. Logistic Park, near Railway Crossing, Gadh Road, Chadotar, Palanpur 385001",
+   "makes": "White HDPE bottles; phenyl and cosmetic bottles; PET bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/harmila-polypack-27857892/ Contact on TradeIndia company page: Ankit Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Harmila%20Polypack%2C%20Shed%20B-45%2F46%2C%20K.B.%20Logistic%20Park%2C%20near%20Railway%20Crossing%2C%20Gadh%20Road%2C%20Chadotar%2C%20Palanpur%20385001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/harmila-polypack-27857892/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5490,
+   "recheck": {
+    "keys": [
+     "harmilapolypack",
+     "shedb4546kblogisticpark"
+    ],
+    "siteKey": "tradeindiacomharmilapolypack27857892"
+   }
+  },
+  {
+   "id": "V5-shah-paperplast-industries-ltd",
+   "legId": "VC4",
+   "name": "Shah Paperplast Industries Ltd.",
+   "addr": "Plot C-3/3-3/4, GIDC Estate, Mill Road, Nadiad 387002",
+   "makes": "Plastic disposable cups and glasses, coloured; plastic plates and cutlery.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shah-paperplast-industries-ltd-1642904/ Contact on TradeIndia company page: Amit R. Raval.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shah%20Paperplast%20Industries%20Ltd.%2C%20Plot%20C-3%2F3-3%2F4%2C%20GIDC%20Estate%2C%20Mill%20Road%2C%20Nadiad%20387002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shah-paperplast-industries-ltd-1642904/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5491,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plotc3334gidcestate"
+    ],
+    "siteKey": "tradeindiacomshahpaperplastindustriesltd1642904"
+   }
+  },
+  {
+   "id": "VC4-mini-sarvodyog-sira",
+   "legId": "VC4",
+   "name": "Mini Sarvodyog Sira",
+   "addr": "Plot 214, GIDC, Vitthal Udyognagar, Anand 388121",
+   "makes": "Blow-moulded HDPE drums 50 and 65 litre; steel drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/mini-sarvodyog-sira-2376849/ Contact on TradeIndia company page: Naishadh N. Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mini%20Sarvodyog%20Sira%2C%20Plot%20214%2C%20GIDC%2C%20Vitthal%20Udyognagar%2C%20Anand%20388121",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/mini-sarvodyog-sira-2376849/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5492,
+   "recheck": {
+    "keys": [
+     "minisarvodyogsira"
+    ],
+    "siteKey": "tradeindiacomminisarvodyogsira2376849"
+   }
+  },
+  {
+   "id": "VC4-tribrotechs",
+   "legId": "VC4",
+   "name": "Tribrotechs",
+   "addr": "Plot 128/D, GIDC Estate, Vitthal Udyognagar, Anand 388121",
+   "makes": "Plastic paint containers (thin wall, confirm); plastic bobbins.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/tribrotechs-2212610/ Contact on TradeIndia company page: Mahendra Shah.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Tribrotechs%2C%20Plot%20128%2FD%2C%20GIDC%20Estate%2C%20Vitthal%20Udyognagar%2C%20Anand%20388121",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/tribrotechs-2212610/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5493,
+   "recheck": {
+    "keys": [
+     "tribrotechs",
+     "plot128dgidcestate"
+    ],
+    "siteKey": "tradeindiacomtribrotechs2212610"
+   }
+  },
+  {
+   "id": "VC4-jinanshi-enterprise",
+   "legId": "VC4",
+   "name": "Jinanshi Enterprise",
+   "addr": "Plot 1827, GIDC Halol, Panchmahal 389350",
+   "makes": "HDPE milk bottles 200-300 ml; carry bags.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/jinanshi-enterprise/ Contact on ExportersIndia company page: Saiyam Khimani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Jinanshi%20Enterprise%2C%20Plot%201827%2C%20GIDC%20Halol%2C%20Panchmahal%20389350",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/jinanshi-enterprise/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5494,
+   "recheck": {
+    "keys": [
+     "jinanshienterprise",
+     "plot1827gidchalol"
+    ],
+    "siteKey": "exportersindiacomjinanshienterprise"
+   }
+  },
+  {
+   "id": "IM25-hetvi-plastic",
+   "legId": "VC4",
+   "name": "Hetvi Plastic",
+   "addr": "Plot A-3, Shetty Tools Compound, behind Ideal School, near Jambuva Bridge, NH-8, Jambuva, Vadodara 390010",
+   "makes": "White round plastic food containers with lids, 50-packs (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/hetvi-plastic-31252005/ Contact on TradeIndia company page: Naimish Goswasmi.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Hetvi%20Plastic%2C%20Plot%20A-3%2C%20Shetty%20Tools%20Compound%2C%20behind%20Ideal%20School%2C%20near%20Jambuva%20Bridge%2C%20NH-8%2C%20Jambuva%2C%20Vadodara%20390010",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/hetvi-plastic-31252005/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5495,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plota3shettytoolscompound"
+    ],
+    "siteKey": "tradeindiacomhetviplastic31252005"
+   }
+  },
+  {
+   "id": "VC4-shajar-enterprises",
+   "legId": "VC4",
+   "name": "Shajar Enterprises",
+   "addr": "Plot 858/3/C/1, GIDC, Makarpura, Vadodara 390010",
+   "makes": "HDPE bottles; HDPE caps and inner plugs.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shajar-enterprises-1069066/ Contact on TradeIndia company page: Haidar Rashid.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shajar%20Enterprises%2C%20Plot%20858%2F3%2FC%2F1%2C%20GIDC%2C%20Makarpura%2C%20Vadodara%20390010",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shajar-enterprises-1069066/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5496,
+   "recheck": {
+    "keys": [
+     "shajarenterprises",
+     "plot8583c1gidc"
+    ],
+    "siteKey": "tradeindiacomshajarenterprises1069066"
+   }
+  },
+  {
+   "id": "VC4-shree-ambica-plastics",
+   "legId": "VC4",
+   "name": "Shree Ambica Plastics",
+   "addr": "Plot 856/1, GIDC Estate, Makarpura, Vadodara 390010",
+   "makes": "HDPE dropper bottles; plastic biochemical bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shree-ambica-plastics-4139786/ Contact on TradeIndia company page: Alpesh Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Ambica%20Plastics%2C%20Plot%20856%2F1%2C%20GIDC%20Estate%2C%20Makarpura%2C%20Vadodara%20390010",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shree-ambica-plastics-4139786/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5497,
+   "recheck": {
+    "keys": [
+     "shreeambicaplastics",
+     "plot8561gidcestate"
+    ],
+    "siteKey": "tradeindiacomshreeambicaplastics4139786"
+   }
+  },
+  {
+   "id": "VC4-aaaka-plastics",
+   "legId": "VC4",
+   "name": "Aaaka Plastics",
+   "addr": "B-11/51/1, Krishna Industrial Estate, BIDC, Gorwa, Vadodara 390016",
+   "makes": "Blow-moulded shampoo bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/aaaka-plastics-2695167/ Contact on TradeIndia company page: Sushma Vyas.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Aaaka%20Plastics%2C%20B-11%2F51%2F1%2C%20Krishna%20Industrial%20Estate%2C%20BIDC%2C%20Gorwa%2C%20Vadodara%20390016",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/aaaka-plastics-2695167/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5498,
+   "recheck": {
+    "keys": [
+     "aaakaplastics",
+     "b11511krishnaindustrialestate"
+    ],
+    "siteKey": "tradeindiacomaaakaplastics2695167"
+   }
+  },
+  {
+   "id": "VC4-pinakin-plastoforming-pvt-ltd",
+   "legId": "VC4",
+   "name": "Pinakin Plastoforming Pvt. Ltd.",
+   "addr": "C 28, Sardar Industrial Estate, Road No 4, Ajwa Road, Vadodara 390019",
+   "makes": "Plastic disposable glasses, thermoformed.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/pinakin-plastoforming-pvt-ltd-12739322/ Contact on TradeIndia company page: Dinesh Joshi.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Pinakin%20Plastoforming%20Pvt.%20Ltd.%2C%20C%2028%2C%20Sardar%20Industrial%20Estate%2C%20Road%20No%204%2C%20Ajwa%20Road%2C%20Vadodara%20390019",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/pinakin-plastoforming-pvt-ltd-12739322/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5499,
+   "recheck": {
+    "keys": [
+     "pinakinplastoforming",
+     "c28sardarindustrialestate"
+    ],
+    "siteKey": "tradeindiacompinakinplastoformingpvtltd12739322"
+   }
+  },
+  {
+   "id": "VC4-trisha-blow-plast",
+   "legId": "VC4",
+   "name": "Trisha Blow Plast",
+   "addr": "Plot 379, Gayatri Compound, near L&T, Padamala, Vadodara 391150",
+   "makes": "Blow-moulded pesticide, pharma, phenyl and lotion bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/trisha-blow-plast-10545204/ Contact on TradeIndia company page: Mehul Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Trisha%20Blow%20Plast%2C%20Plot%20379%2C%20Gayatri%20Compound%2C%20near%20L%26T%2C%20Padamala%2C%20Vadodara%20391150",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/trisha-blow-plast-10545204/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5500,
+   "recheck": {
+    "keys": [
+     "trishablowplast",
+     "plot379gayatricompound"
+    ],
+    "siteKey": "tradeindiacomtrishablowplast10545204"
+   }
+  },
+  {
+   "id": "VC4-krishna-plast",
+   "legId": "VC4",
+   "name": "Krishna Plast",
+   "addr": "456/1, behind Nyra Petrol Pump, Tundav Savli, Lasundra Road, Savli, Vadodara 391775",
+   "makes": "HDPE carboys 20 litre; HDPE jerry cans 60 litre; HDPE full-open drums 40 litre.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/krishna-plast-59165409/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Plast%2C%20456%2F1%2C%20behind%20Nyra%20Petrol%20Pump%2C%20Tundav%20Savli%2C%20Lasundra%20Road%2C%20Savli%2C%20Vadodara%20391775",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/krishna-plast-59165409/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5501,
+   "recheck": {
+    "keys": [
+     "4561behindnyrapetrolpump"
+    ],
+    "siteKey": "tradeindiacomkrishnaplast59165409"
+   }
+  },
+  {
+   "id": "VC4-shivam-polycontainers-private-limited",
+   "legId": "VC4",
+   "name": "Shivam Polycontainers Private Limited",
+   "addr": "Block No 97/1, Plot 4/3, Lamdapura Canal Road, Savli, Vadodara 391775",
+   "makes": "HDPE carboys 50 litre; HDPE jerry cans 35 litre; HDPE drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shivam-polycontainers-private-limited-36165164/ Contact on TradeIndia company page: Arjunbhai Mistry.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shivam%20Polycontainers%20Private%20Limited%2C%20Block%20No%2097%2F1%2C%20Plot%204%2F3%2C%20Lamdapura%20Canal%20Road%2C%20Savli%2C%20Vadodara%20391775",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shivam-polycontainers-private-limited-36165164/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5502,
+   "recheck": {
+    "keys": [
+     "shivampolycontainers",
+     "blockno971plot43"
+    ],
+    "siteKey": "tradeindiacomshivampolycontainersprivatelimited36165164"
+   }
+  },
+  {
+   "id": "R10-pyramid-technoplast-ltd",
+   "legId": "SG9",
+   "name": "Pyramid Technoplast Limited",
+   "addr": "Survey 375P-376P, E-39, Vilayat Industrial Estate, Vagra, Bharuch 392140",
+   "makes": "HDPE barrels 210 litre; HDPE jerry cans 20-40 litre; plastic drums; IBC tanks.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/pyramid-technoplast-limited-153661159/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Pyramid%20Technoplast%20Limited%2C%20Survey%20375P-376P%2C%20E-39%2C%20Vilayat%20Industrial%20Estate%2C%20Vagra%2C%20Bharuch%20392140",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/pyramid-technoplast-limited-153661159/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5503,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "survey375p376pe39"
+    ],
+    "siteKey": "tradeindiacompyramidtechnoplastlimited153661159"
+   }
+  },
+  {
+   "id": "SG9-amar-plastics",
+   "legId": "SG9",
+   "name": "Amar Plastics",
+   "addr": "Plot L/6219/2, GIDC, near BASF, Ankleshwar 393002",
+   "makes": "HDPE jerry cans; plastic drums (blow moulded).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/amar-plastics-2090368/ Contact on TradeIndia company page: Naresh Chandra Agrawal.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Amar%20Plastics%2C%20Plot%20L%2F6219%2F2%2C%20GIDC%2C%20near%20BASF%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/amar-plastics-2090368/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5504,
+   "recheck": {
+    "keys": [
+     "plotl62192gidc"
+    ],
+    "siteKey": "tradeindiacomamarplastics2090368"
+   }
+  },
+  {
+   "id": "SG9-elite-poly-products",
+   "legId": "SG9",
+   "name": "Elite Poly Products",
+   "addr": "Plot 69, Yogi Estate-1, Jitali, Ankleshwar GIDC, Ankleshwar 393002",
+   "makes": "White HDPE jerry cans; hand cleaner, antiseptic and oil bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/elite-poly-products-54370012/ Contact on TradeIndia company page: Ramji.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Elite%20Poly%20Products%2C%20Plot%2069%2C%20Yogi%20Estate-1%2C%20Jitali%2C%20Ankleshwar%20GIDC%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/elite-poly-products-54370012/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5505,
+   "recheck": {
+    "keys": [
+     "elitepolyproducts",
+     "plot69yogiestate1"
+    ],
+    "siteKey": "tradeindiacomelitepolyproducts54370012"
+   }
+  },
+  {
+   "id": "SG9-harsheel-enterprises",
+   "legId": "SG9",
+   "name": "Harsheel Enterprises",
+   "addr": "Plot 7303, GIDC Estate, Ankleshwar 393002",
+   "makes": "Blow-moulded closed-head HDPE drums 15-55 gallon; HM-HDPE drums; plastic pallets.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/harsheel-enterprises-1497282/ Contact on TradeIndia company page: Kamlesh Shah.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Harsheel%20Enterprises%2C%20Plot%207303%2C%20GIDC%20Estate%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/harsheel-enterprises-1497282/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5506,
+   "recheck": {
+    "keys": [
+     "harsheelenterprises",
+     "plot7303gidcestate"
+    ],
+    "siteKey": "tradeindiacomharsheelenterprises1497282"
+   }
+  },
+  {
+   "id": "SG9-man-industries",
+   "legId": "SG9",
+   "name": "Man Industries",
+   "addr": "Plot 9, Block 707, Silver Industrial Estate, Jitali, Ankleshwar 393002",
+   "makes": "Blow-moulded HDPE drums 200 litre; fibre drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/man-industries-38115664/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Man%20Industries%2C%20Plot%209%2C%20Block%20707%2C%20Silver%20Industrial%20Estate%2C%20Jitali%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/man-industries-38115664/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5507,
+   "recheck": {
+    "keys": [
+     "plot9block707"
+    ],
+    "siteKey": "tradeindiacommanindustries38115664"
+   }
+  },
+  {
+   "id": "SG9-rangam-industries",
+   "legId": "SG9",
+   "name": "Rangam Industries",
+   "addr": "44, Yogi Estate-2, Ankleshwar GIDC, Ankleshwar 393002",
+   "makes": "Plastic food containers 500 and 1500 ml (thin wall); 75 ml bottles, blow moulded.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/rangam-industries-18091494/ Contact on TradeIndia company page: Kuldeepsinh Atodaria.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Rangam%20Industries%2C%2044%2C%20Yogi%20Estate-2%2C%20Ankleshwar%20GIDC%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/rangam-industries-18091494/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5508,
+   "recheck": {
+    "keys": [
+     "rangamindustries",
+     "44yogiestate2"
+    ],
+    "siteKey": "tradeindiacomrangamindustries18091494"
+   }
+  },
+  {
+   "id": "SG9-samudari-plastic",
+   "legId": "SG9",
+   "name": "Samudari Plastic",
+   "addr": "5123, opp. Kanhiya Break, Seven Tank Road, GIDC, Ankleshwar 393002",
+   "makes": "HDPE jerry cans.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/samudari-plastic-2396099/ Contact on TradeIndia company page: Mukesh N Sanghani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Samudari%20Plastic%2C%205123%2C%20opp.%20Kanhiya%20Break%2C%20Seven%20Tank%20Road%2C%20GIDC%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/samudari-plastic-2396099/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5509,
+   "recheck": {
+    "keys": [
+     "samudariplastic",
+     "5123oppkanhiyabreak"
+    ],
+    "siteKey": "tradeindiacomsamudariplastic2396099"
+   }
+  },
+  {
+   "id": "D4-zanoo-plastic-industries",
+   "legId": "SG9",
+   "name": "Zanoo Plastics Industries",
+   "addr": "Plot 7116, GIDC, Ankleshwar 393002",
+   "makes": "Plastic food containers; plastic drums; plastic tubs, coloured.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/zanoo-plastics-industries-41193398/ Contact on TradeIndia company page: Ashfaque Zanoo.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Zanoo%20Plastics%20Industries%2C%20Plot%207116%2C%20GIDC%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/zanoo-plastics-industries-41193398/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5510,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "zanooplasticsindustries",
+     "plot7116gidc"
+    ],
+    "siteKey": "tradeindiacomzanooplasticsindustries41193398"
+   }
+  },
+  {
+   "id": "SG9-weltech-plastic",
+   "legId": "SG9",
+   "name": "Weltech Plastic",
+   "addr": "R.S. 135/136, Plot 54, Pipodara GIDC, Taluka Mangrol, Surat 394110",
+   "makes": "Blow-moulded blue HDPE drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/weltech-plastic-34509835/ Contact on TradeIndia company page: Dhaval Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Weltech%20Plastic%2C%20R.S.%20135%2F136%2C%20Plot%2054%2C%20Pipodara%20GIDC%2C%20Taluka%20Mangrol%2C%20Surat%20394110",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/weltech-plastic-34509835/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5511,
+   "recheck": {
+    "keys": [
+     "weltechplastic",
+     "rs135136plot54"
+    ],
+    "siteKey": "tradeindiacomweltechplastic34509835"
+   }
+  },
+  {
+   "id": "SG9-creative-packers",
+   "legId": "SG9",
+   "name": "Creative Packers",
+   "addr": "Survey 155, Block 130, Kabirvan Industrial Area, near Mangalam Warehouse, Kuvarda, Kosamba, Surat 394120",
+   "makes": "HDPE jerry cans; HM-HDPE full-open and wide-mouth drums.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/creativepackers/ Contact on ExportersIndia company page: Hardip Vaghela.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Creative%20Packers%2C%20Survey%20155%2C%20Block%20130%2C%20Kabirvan%20Industrial%20Area%2C%20near%20Mangalam%20Warehouse%2C%20Kuvarda%2C%20Kosamba%2C%20Surat%20394120",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/creativepackers/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5512,
+   "recheck": {
+    "keys": [
+     "creativepackers",
+     "survey155block130"
+    ],
+    "siteKey": "exportersindiacomcreativepackers"
+   }
+  },
+  {
+   "id": "SG9-ad-disposable-manufacturing-company",
+   "legId": "SG9",
+   "name": "AD Disposable Manufacturing Company",
+   "addr": "34, Udhyog Nagar, near Royal Plastic, NH 8, Navagam, Kamrej Char Rasta, Surat 394185",
+   "makes": "White disposable plastic food containers (thin wall); paper dona.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ad-disposable-manufacturing-company-20830986/ Contact on TradeIndia company page: Ashwin Dhirajlal Solanki.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=AD%20Disposable%20Manufacturing%20Company%2C%2034%2C%20Udhyog%20Nagar%2C%20near%20Royal%20Plastic%2C%20NH%208%2C%20Navagam%2C%20Kamrej%20Char%20Rasta%2C%20Surat%20394185",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ad-disposable-manufacturing-company-20830986/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5513,
+   "recheck": {
+    "keys": [
+     "addisposablemanufacturingcompany",
+     "34udhyognagar"
+    ],
+    "siteKey": "tradeindiacomaddisposablemanufacturingcompany20830986"
+   }
+  },
+  {
+   "id": "SG9-prachi-pet",
+   "legId": "SG9",
+   "name": "Prachi Pet",
+   "addr": "87, Kalathiya Industrial Estate, Diamond Nagar 1, Laskana, Kamrej, Surat 394185",
+   "makes": "HDPE bottles 500 ml and 1 litre; HDPE jerry cans 5 litre; ghee jars.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/prachi-pet/ Contact on ExportersIndia company page: Rajesh Rapol.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Prachi%20Pet%2C%2087%2C%20Kalathiya%20Industrial%20Estate%2C%20Diamond%20Nagar%201%2C%20Laskana%2C%20Kamrej%2C%20Surat%20394185",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/prachi-pet/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5514,
+   "recheck": {
+    "keys": [
+     "87kalathiyaindustrialestate"
+    ],
+    "siteKey": "exportersindiacomprachipet"
+   }
+  },
+  {
+   "id": "SG9-prenext-plast",
+   "legId": "SG9",
+   "name": "Prenext Plast",
+   "addr": "Plot E/38, Udhna, Surat 394210",
+   "makes": "HDPE shampoo and lotion bottles; Imida pesticide bottles; HDPE engine oil bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/prenext-plast-9831955/ Contact on TradeIndia company page: Pankaj Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Prenext%20Plast%2C%20Plot%20E%2F38%2C%20Udhna%2C%20Surat%20394210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/prenext-plast-9831955/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5515,
+   "recheck": {
+    "keys": [
+     "prenextplast",
+     "plote38udhna"
+    ],
+    "siteKey": "tradeindiacomprenextplast9831955"
+   }
+  },
+  {
+   "id": "SG9-krishna-packaging",
+   "legId": "SG9",
+   "name": "Krishna Packaging",
+   "addr": "Plot D-31/17/18, SUSML, Hojiwala Industrial Estate, Sachin, Surat 394230",
+   "makes": "HDPE jerry cans; caps; PET jars.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/krishna-packaging-11949340/ Contact on TradeIndia company page: Mehul.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Krishna%20Packaging%2C%20Plot%20D-31%2F17%2F18%2C%20SUSML%2C%20Hojiwala%20Industrial%20Estate%2C%20Sachin%2C%20Surat%20394230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/krishna-packaging-11949340/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5516,
+   "recheck": {
+    "keys": [
+     "plotd311718susml"
+    ],
+    "siteKey": "tradeindiacomkrishnapackaging11949340"
+   }
+  },
+  {
+   "id": "SG9-bhakti-pet-container",
+   "legId": "SG9",
+   "name": "Bhakti Pet Container",
+   "addr": "145, Shiv Bhakti Industries, Sanki, NH 48, Taluka Palsana, Surat 394305",
+   "makes": "White HDPE jerry cans; HDPE bottles; PET candy jars.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/bhakti-pet-container/ Contact on ExportersIndia company page: Mitesh Rupani.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bhakti%20Pet%20Container%2C%20145%2C%20Shiv%20Bhakti%20Industries%2C%20Sanki%2C%20NH%2048%2C%20Taluka%20Palsana%2C%20Surat%20394305",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/bhakti-pet-container/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5517,
+   "recheck": {
+    "keys": [
+     "bhaktipetcontainer",
+     "145shivbhaktiindustries"
+    ],
+    "siteKey": "exportersindiacombhaktipetcontainer"
+   }
+  },
+  {
+   "id": "SG9-rhythm-plastics",
+   "legId": "SG9",
+   "name": "Rhythm Plastics",
+   "addr": "Plot 17-23, Sahyog Industrial Estate, Kareli Bus Stop, Palsana, Surat 394310",
+   "makes": "Disposable plastic food containers 150-650 ml; sweet containers 250 g (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/rhythm-plastics-19890376/ Contact on TradeIndia company page: Bharat.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Rhythm%20Plastics%2C%20Plot%2017-23%2C%20Sahyog%20Industrial%20Estate%2C%20Kareli%20Bus%20Stop%2C%20Palsana%2C%20Surat%20394310",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/rhythm-plastics-19890376/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5518,
+   "recheck": {
+    "keys": [
+     "plot1723sahyogindustrialestate"
+    ],
+    "siteKey": "tradeindiacomrhythmplastics19890376"
+   }
+  },
+  {
+   "id": "SG9-naymisaranya-plastic",
+   "legId": "SG9",
+   "name": "Naymisaranya Plastic",
+   "addr": "Plot 135, Laxman Nagar Industrial Estate, Kamrej Road, Surat 395006",
+   "makes": "HDPE bottles; blue-white toilet cleaner bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/naymisaranya-plastic-8717016/ Contact on TradeIndia company page: Mukesh P Prajapati.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Naymisaranya%20Plastic%2C%20Plot%20135%2C%20Laxman%20Nagar%20Industrial%20Estate%2C%20Kamrej%20Road%2C%20Surat%20395006",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/naymisaranya-plastic-8717016/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5519,
+   "recheck": {
+    "keys": [
+     "naymisaranyaplastic",
+     "plot135laxmannagarindustrialestate"
+    ],
+    "siteKey": "tradeindiacomnaymisaranyaplastic8717016"
+   }
+  },
+  {
+   "id": "SG8-soham-plastics",
+   "legId": "SG8",
+   "name": "Soham Plastics",
+   "addr": "Plot 1, Block 4947, Valiya Faliyu, Abrama, Valsad 396002",
+   "makes": "White HDPE pesticide bottles; HDPE containers; hand wash and 5 litre phenyl bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/soham-plastics-37144713/ Contact on TradeIndia company page: Raghunath P Singh.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Soham%20Plastics%2C%20Plot%201%2C%20Block%204947%2C%20Valiya%20Faliyu%2C%20Abrama%2C%20Valsad%20396002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/soham-plastics-37144713/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5520,
+   "recheck": {
+    "keys": [
+     "sohamplastics",
+     "plot1block4947"
+    ],
+    "siteKey": "tradeindiacomsohamplastics37144713"
+   }
+  },
+  {
+   "id": "SG8-swarna-enterprise",
+   "legId": "SG8",
+   "name": "Swarna Enterprise",
+   "addr": "Plot 3004, Chemical Zone, Sarigam GIDC, near Arihantanam Life Care, Sarigam, Valsad 396155",
+   "makes": "Disposable plastic food containers (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/swarna-enterprise-30697154/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Swarna%20Enterprise%2C%20Plot%203004%2C%20Chemical%20Zone%2C%20Sarigam%20GIDC%2C%20near%20Arihantanam%20Life%20Care%2C%20Sarigam%2C%20Valsad%20396155",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/swarna-enterprise-30697154/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5521,
+   "recheck": {
+    "keys": [
+     "plot3004chemicalzone"
+    ],
+    "siteKey": "tradeindiacomswarnaenterprise30697154"
+   }
+  },
+  {
+   "id": "SG8-sunrise-containers-ltd",
+   "legId": "SG8",
+   "name": "Sunrise Containers Ltd.",
+   "addr": "Survey 45/10, Umbergaon Station Road, Umargam, near Dehri, Valsad 396170",
+   "makes": "Blow-moulded LDPE and PP bottles; coloured PET preforms; bottle crates.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/sunrise-containers-ltd-11125270/ Contact on TradeIndia company page: Ashok Bhanja.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sunrise%20Containers%20Ltd.%2C%20Survey%2045%2F10%2C%20Umbergaon%20Station%20Road%2C%20Umargam%2C%20near%20Dehri%2C%20Valsad%20396170",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/sunrise-containers-ltd-11125270/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5522,
+   "recheck": {
+    "keys": [
+     "sunrisecontainers",
+     "survey4510umbergaonstationroad"
+    ],
+    "siteKey": "tradeindiacomsunrisecontainersltd11125270"
+   }
+  },
+  {
+   "id": "SG8-bioplas-industries",
+   "legId": "SG8",
+   "name": "Bioplas Industries",
+   "addr": "Plot 164, GIDC Umbergaon, Valsad 396171",
+   "makes": "Plastic disposable glasses; disposable meal trays, 5 compartment.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/bioplas-industries-6039709/ Contact on TradeIndia company page: Mitanshu Ashok Choudhary.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bioplas%20Industries%2C%20Plot%20164%2C%20GIDC%20Umbergaon%2C%20Valsad%20396171",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/bioplas-industries-6039709/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5523,
+   "recheck": {
+    "keys": [
+     "bioplasindustries",
+     "plot164gidcumbergaon"
+    ],
+    "siteKey": "tradeindiacombioplasindustries6039709"
+   }
+  },
+  {
+   "id": "SG8-gb-pack-private-limited",
+   "legId": "SG8",
+   "name": "GB Pack Private Limited",
+   "addr": "Plot 13 & 14, 52 Hectare New GIDC, Expansion Area, Umbergaon, Valsad 396171",
+   "makes": "Multilayer HDPE food-grade containers; white child-resistant HDPE containers; cosmetic bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/gb-pack-private-limited-2410790/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=GB%20Pack%20Private%20Limited%2C%20Plot%2013%20%26%2014%2C%2052%20Hectare%20New%20GIDC%2C%20Expansion%20Area%2C%20Umbergaon%2C%20Valsad%20396171",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/gb-pack-private-limited-2410790/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5524,
+   "recheck": {
+    "keys": [
+     "plot131452hectarenewgidc"
+    ],
+    "siteKey": "tradeindiacomgbpackprivatelimited2410790"
+   }
+  },
+  {
+   "id": "SG8-plus-enterprises",
+   "legId": "SG8",
+   "name": "Plus Enterprises",
+   "addr": "164, Phase 1, GIDC Umbergaon, Valsad 396171",
+   "makes": "Plastic disposable glasses; vacuum-formed plates.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/plus-enterprises-valsad/ Contact on ExportersIndia company page: Nilesh Raut.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Plus%20Enterprises%2C%20164%2C%20Phase%201%2C%20GIDC%20Umbergaon%2C%20Valsad%20396171",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/plus-enterprises-valsad/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5525,
+   "recheck": {
+    "keys": [
+     "plusenterprises"
+    ],
+    "siteKey": "exportersindiacomplusenterprisesvalsad"
+   }
+  },
+  {
+   "id": "SG8-sudeep-plastics-pvt-ltd",
+   "legId": "SG8",
+   "name": "Sudeep Plastics Pvt. Ltd.",
+   "addr": "Plot C1/2226/2227, near Nalanda Hotel, GIDC Umbergaon, Valsad 396171",
+   "makes": "White HDPE cosmetic bottles 500 ml; oval bottles; PETG bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/sudeep-plastics-pvt-ltd-18639150/ Contact on TradeIndia company page: Ayesha Shaikh.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sudeep%20Plastics%20Pvt.%20Ltd.%2C%20Plot%20C1%2F2226%2F2227%2C%20near%20Nalanda%20Hotel%2C%20GIDC%20Umbergaon%2C%20Valsad%20396171",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/sudeep-plastics-pvt-ltd-18639150/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5526,
+   "recheck": {
+    "keys": [
+     "sudeepplastics",
+     "plotc122262227nearnalandahotel"
+    ],
+    "siteKey": "tradeindiacomsudeepplasticspvtltd18639150"
+   }
+  },
+  {
+   "id": "SG8-ideal-thermo-plast-pvt-ltd",
+   "legId": "SG8",
+   "name": "Ideal Thermo-Plast Pvt. Ltd.",
+   "addr": "Unit C-1-2, Parth Industrial Estate, Survey 203/2/2, Vapi-Silvassa Main Road, Dadra, Silvassa 396191",
+   "makes": "Plastic paint containers; packaging containers (thin wall, confirm).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ideal-thermo-plast-pvt-ltd-3254413/ Contact on TradeIndia company page: Sushil Saraogi.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Ideal%20Thermo-Plast%20Pvt.%20Ltd.%2C%20Unit%20C-1-2%2C%20Parth%20Industrial%20Estate%2C%20Survey%20203%2F2%2F2%2C%20Vapi-Silvassa%20Main%20Road%2C%20Dadra%2C%20Silvassa%20396191",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ideal-thermo-plast-pvt-ltd-3254413/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5527,
+   "recheck": {
+    "keys": [
+     "idealthermoplast",
+     "unitc12parthindustrialestate"
+    ],
+    "siteKey": "tradeindiacomidealthermoplastpvtltd3254413"
+   }
+  },
+  {
+   "id": "SG8-mantograf-poly-container",
+   "legId": "SG8",
+   "name": "Mantograf Poly Container",
+   "addr": "Plot 304, near Shidhnath Mahadev Temple, Vapi, Valsad 396191",
+   "makes": "Blow-moulded plastic barrels.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/mantograf-poly-container-12461333/ Contact on TradeIndia company page: Rakesh Pandey.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mantograf%20Poly%20Container%2C%20Plot%20304%2C%20near%20Shidhnath%20Mahadev%20Temple%2C%20Vapi%2C%20Valsad%20396191",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/mantograf-poly-container-12461333/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5528,
+   "recheck": {
+    "keys": [
+     "mantografpolycontainer",
+     "plot304nearshidhnathmahadevtemple"
+    ],
+    "siteKey": "tradeindiacommantografpolycontainer12461333"
+   }
+  },
+  {
+   "id": "SG8-vivek-polyplast-india-pvt-ltd",
+   "legId": "SG8",
+   "name": "Vivek Polyplast India Pvt. Ltd.",
+   "addr": "Plot 107/1/2, near Bhilosa Textile, Village Naroli, Silvassa",
+   "makes": "Eye-dropper bottles for pharma (blow moulded LDPE), with caps.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/vivek-polyplast-india-pvt-ltd-10608673/ Contact on TradeIndia company page: Rakesh Verma.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Vivek%20Polyplast%20India%20Pvt.%20Ltd.%2C%20Plot%20107%2F1%2F2%2C%20near%20Bhilosa%20Textile%2C%20Village%20Naroli%2C%20Silvassa",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/vivek-polyplast-india-pvt-ltd-10608673/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5529,
+   "recheck": {
+    "keys": [
+     "vivekpolyplastindia",
+     "plot10712nearbhilosatextile"
+    ],
+    "siteKey": "tradeindiacomvivekpolyplastindiapvtltd10608673"
+   }
+  },
+  {
+   "id": "SG8-bloom-seal-containers-private-limited",
+   "legId": "SG8",
+   "name": "Bloom Seal Containers Private Limited",
+   "addr": "Plot 282/1, Degam Road, 40 Shed Area, Phase 3, GIDC Vapi 396195",
+   "makes": "Plastic round containers, printed; plastic food containers (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/bloom-seal-containers-private-limited-28458278/ Contact on TradeIndia company page: Santosh.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bloom%20Seal%20Containers%20Private%20Limited%2C%20Plot%20282%2F1%2C%20Degam%20Road%2C%2040%20Shed%20Area%2C%20Phase%203%2C%20GIDC%20Vapi%20396195",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/bloom-seal-containers-private-limited-28458278/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5530,
+   "recheck": {
+    "keys": [
+     "bloomsealcontainers",
+     "plot2821degamroad"
+    ],
+    "siteKey": "tradeindiacombloomsealcontainersprivatelimited28458278"
+   }
+  },
+  {
+   "id": "SG8-chemco-plast",
+   "legId": "SG8",
+   "name": "Chemco Plast",
+   "addr": "B No. F-3, OIDC Industrial Estate, Ringanwada, Daman 396210",
+   "makes": "Disposable plastic food containers 200-300 ml, white; round containers (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/chemco-plast-35474230/ Contact on TradeIndia company page: Vishal Kothari.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Chemco%20Plast%2C%20B%20No.%20F-3%2C%20OIDC%20Industrial%20Estate%2C%20Ringanwada%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/chemco-plast-35474230/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5531,
+   "recheck": {
+    "keys": [
+     "bnof3oidcindustrialestate"
+    ],
+    "siteKey": "tradeindiacomchemcoplast35474230"
+   }
+  },
+  {
+   "id": "SG8-g-r-industries",
+   "legId": "SG8",
+   "name": "G R Industries",
+   "addr": "Survey 69/2, Gala 5, opp. Princeware, Ringanwada, Daman 396210",
+   "makes": "Ice cream containers; toilet cleaner bottles, blow moulded; chuna tubes.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/g-r-industries-daman/",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=G%20R%20Industries%2C%20Survey%2069%2F2%2C%20Gala%205%2C%20opp.%20Princeware%2C%20Ringanwada%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/g-r-industries-daman/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5532,
+   "recheck": {
+    "keys": [
+     "grindustries",
+     "survey692gala5"
+    ],
+    "siteKey": "exportersindiacomgrindustriesdaman"
+   }
+  },
+  {
+   "id": "SG8-ssf-plastics-dabhel-pvt-ltd",
+   "legId": "SG8",
+   "name": "SSF Plastics Dabhel Pvt. Ltd.",
+   "addr": "Survey 23/1 & 22/1, near Somnath Temple, Dabhel, Daman 396210",
+   "makes": "Blow-moulded HDPE bottles and containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ssf-plastics-dabhel-pvt-ltd-4969621/ Contact on TradeIndia company page: Gangadhar Rachha.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=SSF%20Plastics%20Dabhel%20Pvt.%20Ltd.%2C%20Survey%2023%2F1%20%26%2022%2F1%2C%20near%20Somnath%20Temple%2C%20Dabhel%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ssf-plastics-dabhel-pvt-ltd-4969621/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5533,
+   "recheck": {
+    "keys": [
+     "ssfplasticsdabhel",
+     "survey231221nearsomnathtemple"
+    ],
+    "siteKey": "tradeindiacomssfplasticsdabhelpvtltd4969621"
+   }
+  },
+  {
+   "id": "SG8-wellmac-plastics-pvt-ltd",
+   "legId": "SG8",
+   "name": "Wellmac Plastics Pvt. Ltd.",
+   "addr": "Plot 172/1 & 2, Alok Industries Road, Dabhel-Atiyawad, Nani Daman, Daman 396210",
+   "makes": "HDPE plastic bottles; plastic food containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/wellmac-plastics-pvt-ltd-29066463/ Contact on TradeIndia company page: Ajay Bhai.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Wellmac%20Plastics%20Pvt.%20Ltd.%2C%20Plot%20172%2F1%20%26%202%2C%20Alok%20Industries%20Road%2C%20Dabhel-Atiyawad%2C%20Nani%20Daman%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/wellmac-plastics-pvt-ltd-29066463/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5534,
+   "recheck": {
+    "keys": [
+     "wellmacplastics",
+     "plot17212alokindustriesroad"
+    ],
+    "siteKey": "tradeindiacomwellmacplasticspvtltd29066463"
+   }
+  },
+  {
+   "id": "SG8-shree-ganesh-plastics",
+   "legId": "SG8",
+   "name": "Shree Ganesh Plastics",
+   "addr": "847/1, Gali 1-D, Shree Laxminarayan Industrial Estate, near Kachigam Cricket Ground, Dabhel, Daman 396210",
+   "makes": "HDPE chemical, shampoo and pharma bottles; HDPE jerry cans 1 litre, blue and white.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/shreeganeshplastics/ Contact on ExportersIndia company page: Miket Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Ganesh%20Plastics%2C%20847%2F1%2C%20Gali%201-D%2C%20Shree%20Laxminarayan%20Industrial%20Estate%2C%20near%20Kachigam%20Cricket%20Ground%2C%20Dabhel%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/shreeganeshplastics/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5535,
+   "recheck": {
+    "keys": [
+     "shreeganeshplastics"
+    ],
+    "siteKey": "exportersindiacomshreeganeshplastics"
+   }
+  },
+  {
+   "id": "SG8-allied-plastics",
+   "legId": "SG8",
+   "name": "Allied Plastics",
+   "addr": "Plot 120-C, Dan Udyog Sahakari Sangh, opp. Dura Foam, Piparia, Silvassa 396230",
+   "makes": "HDPE veterinary and handle bottles 500-1000 ml; closures.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/allied-plastics-2587361/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Allied%20Plastics%2C%20Plot%20120-C%2C%20Dan%20Udyog%20Sahakari%20Sangh%2C%20opp.%20Dura%20Foam%2C%20Piparia%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/allied-plastics-2587361/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5536,
+   "recheck": {
+    "keys": [
+     "alliedplastics",
+     "plot120cdanudyogsahakarisangh"
+    ],
+    "siteKey": "tradeindiacomalliedplastics2587361"
+   }
+  },
+  {
+   "id": "SG8-amazon-plastics-p-ltd",
+   "legId": "SG8",
+   "name": "Amazon Plastics P. Ltd.",
+   "addr": "Survey 107/2/2/1, opp. Bhilosa Industries Gate 5, Kannadi Phata, Naroli, Silvassa 396230",
+   "makes": "Paint pails and containers; white grease buckets; lubricant and oil pails (thin wall, confirm).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/amazon-plastics-p-ltd-25463081/ Contact on TradeIndia company page: Aman Aggarwal.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Amazon%20Plastics%20P.%20Ltd.%2C%20Survey%20107%2F2%2F2%2F1%2C%20opp.%20Bhilosa%20Industries%20Gate%205%2C%20Kannadi%20Phata%2C%20Naroli%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/amazon-plastics-p-ltd-25463081/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5537,
+   "recheck": {
+    "keys": [
+     "amazonplasticsp",
+     "survey107221oppbhilosaindustriesgate5"
+    ],
+    "siteKey": "tradeindiacomamazonplasticspltd25463081"
+   }
+  },
+  {
+   "id": "SG8-b-m-raj-industries",
+   "legId": "SG8",
+   "name": "B. M. Raj Industries",
+   "addr": "Plot 4, Survey 113/2/4, Tirupati Industrial Estate, 66 KVA Road, Amli, Silvassa 396230",
+   "makes": "HDPE pesticide bottles and containers; jerry cans; full-open drums.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/b-m-raj-industries-5952920/ Contact on TradeIndia company page: Manoj Vendat.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=B.%20M.%20Raj%20Industries%2C%20Plot%204%2C%20Survey%20113%2F2%2F4%2C%20Tirupati%20Industrial%20Estate%2C%2066%20KVA%20Road%2C%20Amli%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/b-m-raj-industries-5952920/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5538,
+   "recheck": {
+    "keys": [
+     "bmrajindustries",
+     "plot4survey11324"
+    ],
+    "siteKey": "tradeindiacombmrajindustries5952920"
+   }
+  },
+  {
+   "id": "SG8-dynamic-resources",
+   "legId": "SG8",
+   "name": "Dynamic Resources",
+   "addr": "Gala 6, 7, 8, Raj Industrial Estate, 66 KVA Road, Amli, Silvassa 396230",
+   "makes": "HDPE jerry cans; full-open-top containers; plastic oil containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/dynamic-resources-7325959/ Contact on TradeIndia company page: Manoj Bhai Shah.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Dynamic%20Resources%2C%20Gala%206%2C%207%2C%208%2C%20Raj%20Industrial%20Estate%2C%2066%20KVA%20Road%2C%20Amli%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/dynamic-resources-7325959/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5539,
+   "recheck": {
+    "keys": [
+     "dynamicresources"
+    ],
+    "siteKey": "tradeindiacomdynamicresources7325959"
+   }
+  },
+  {
+   "id": "SG8-intra-plasto",
+   "legId": "SG8",
+   "name": "Intra Plasto",
+   "addr": "Plot B-103, Wing B, First Tax Free Industrial Estate, near Alok Industries, Rakholi, Silvassa 396230",
+   "makes": "Blow-moulded plastic bottles and containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/intra-plasto-13613404/ Contact on TradeIndia company page: Pradip Mishra.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Intra%20Plasto%2C%20Plot%20B-103%2C%20Wing%20B%2C%20First%20Tax%20Free%20Industrial%20Estate%2C%20near%20Alok%20Industries%2C%20Rakholi%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/intra-plasto-13613404/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5540,
+   "recheck": {
+    "keys": [
+     "intraplasto",
+     "plotb103wingb"
+    ],
+    "siteKey": "tradeindiacomintraplasto13613404"
+   }
+  },
+  {
+   "id": "SG8-priya-plastic-processor",
+   "legId": "SG8",
+   "name": "Priya Plastic Processor",
+   "addr": "Survey 110/2/12, 2nd Nandini Industrial Estate, Amli, Silvassa 396230",
+   "makes": "PP disposable food containers (thin wall); injection-moulded articles.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/priya-plastic-processor-4154709/ Contact on ExportersIndia company page: Indravadan B. Patel.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Priya%20Plastic%20Processor%2C%20Survey%20110%2F2%2F12%2C%202nd%20Nandini%20Industrial%20Estate%2C%20Amli%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/priya-plastic-processor-4154709/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5541,
+   "recheck": {
+    "keys": [
+     "priyaplasticprocessor",
+     "survey1102122ndnandiniindustrialestate"
+    ],
+    "siteKey": "exportersindiacompriyaplasticprocessor4154709"
+   }
+  },
+  {
+   "id": "SG8-shree-krishna-polymers",
+   "legId": "SG8",
+   "name": "Shree Krishna Polymers",
+   "addr": "Survey 218/1/3, Industrial Estate, Silvassa 396230",
+   "makes": "Disposable plastic glasses and cups.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shree-krishna-polymers-16552114/ Contact on TradeIndia company page: Jagdish.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": false,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Krishna%20Polymers%2C%20Survey%20218%2F1%2F3%2C%20Industrial%20Estate%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shree-krishna-polymers-16552114/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5542,
+   "recheck": {
+    "keys": [
+     "shreekrishnapolymers",
+     "survey21813industrialestate"
+    ],
+    "siteKey": "tradeindiacomshreekrishnapolymers16552114"
+   }
+  },
+  {
+   "id": "SG8-shree-rang-industries",
+   "legId": "SG8",
+   "name": "Shree Rang Industries",
+   "addr": "Plot 5, Government Industrial Estate, Masat, Silvassa 396230",
+   "makes": "White lubricant oil cans and bottles, blow moulded HDPE; lubricant buckets.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shree-rang-industries-33167937/ Contact on TradeIndia company page: Ankit Lad.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Rang%20Industries%2C%20Plot%205%2C%20Government%20Industrial%20Estate%2C%20Masat%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shree-rang-industries-33167937/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5543,
+   "recheck": {
+    "keys": [
+     "shreerangindustries",
+     "plot5governmentindustrialestate"
+    ],
+    "siteKey": "tradeindiacomshreerangindustries33167937"
+   }
+  },
+  {
+   "id": "SG9-nx-pack-pvt-ltd",
+   "legId": "SG9",
+   "name": "NX Pack Pvt. Ltd.",
+   "addr": "Plot 58, Shed A2/2, GIDC Antalia, Bilimora, Navsari 396325",
+   "makes": "PP rectangular and round food containers (thin wall).",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/nx-pack-pvt-ltd/ Contact on ExportersIndia company page: Gaurav Panchal.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=NX%20Pack%20Pvt.%20Ltd.%2C%20Plot%2058%2C%20Shed%20A2%2F2%2C%20GIDC%20Antalia%2C%20Bilimora%2C%20Navsari%20396325",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/nx-pack-pvt-ltd/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5544,
+   "recheck": {
+    "keys": [
+     "plot58sheda22"
+    ],
+    "siteKey": "exportersindiacomnxpackpvtltd"
+   }
+  },
+  {
+   "id": "VC4-gujarat-polytainer-industries",
+   "legId": "VC4",
+   "name": "Gujarat Polytainer Industries",
+   "addr": "105/A, GIDC, Vitthal Udyognagar, Anand 388121",
+   "makes": "HDPE jerry cans, plain and printed; plastic containers.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/gujaratpolytainer-3730205/ Contact on ExportersIndia company page: Sandeep Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Gujarat%20Polytainer%20Industries%2C%20105%2FA%2C%20GIDC%2C%20Vitthal%20Udyognagar%2C%20Anand%20388121",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/gujaratpolytainer-3730205/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5545,
+   "recheck": {
+    "keys": [
+     "gujaratpolytainerindustries"
+    ],
+    "siteKey": "exportersindiacomgujaratpolytainer3730205"
+   }
+  },
+  {
+   "id": "NG3-ratnajyot-metplast",
+   "legId": "NG3",
+   "name": "Ratnajyot Metplast",
+   "addr": "J-2, Golden Industrial Estate, opp. Samay Tiles, Chhatral-Khadi Road, Dhanot, Kalol, Gandhinagar",
+   "makes": "Pharmaceutical plastic bottles (blow moulded, confirm HDPE); plastic tubs; measuring cups.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ratnajyot-metplast-9873933/ Contact on TradeIndia company page: Pravin Jain.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Ratnajyot%20Metplast%2C%20J-2%2C%20Golden%20Industrial%20Estate%2C%20opp.%20Samay%20Tiles%2C%20Chhatral-Khadi%20Road%2C%20Dhanot%2C%20Kalol%2C%20Gandhinagar",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/ratnajyot-metplast-9873933/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5546,
+   "recheck": {
+    "keys": [
+     "ratnajyotmetplast",
+     "j2goldenindustrialestate"
+    ],
+    "siteKey": "tradeindiacomratnajyotmetplast9873933"
+   }
+  },
+  {
+   "id": "VC4-shree-matangi-technocraft",
+   "legId": "VC4",
+   "name": "Shree Matangi Technocraft",
+   "addr": "751/18, GIDC Estate, Makarpura, Vadodara 390010",
+   "makes": "White HDPE bottles; PP pharmaceutical bottles; spice bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shree-matangi-technocraft-5350827/ Contact on TradeIndia company page: Suresh Rashiklal Shah.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shree%20Matangi%20Technocraft%2C%20751%2F18%2C%20GIDC%20Estate%2C%20Makarpura%2C%20Vadodara%20390010",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shree-matangi-technocraft-5350827/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5547,
+   "recheck": {
+    "keys": [
+     "shreematangitechnocraft",
+     "75118gidcestate"
+    ],
+    "siteKey": "tradeindiacomshreematangitechnocraft5350827"
+   }
+  },
+  {
+   "id": "SG8-aakash-polyplast",
+   "legId": "SG8",
+   "name": "Aakash Polyplast",
+   "addr": "10-A, Komal Industrial Complex, near Kachigam Power House, Nani Daman, Daman 396210",
+   "makes": "Plastic lubricant containers and bottles, blow moulded.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/aakash-polyplast-8936960/ Contact on TradeIndia company page: Aakash Mittal.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Aakash%20Polyplast%2C%2010-A%2C%20Komal%20Industrial%20Complex%2C%20near%20Kachigam%20Power%20House%2C%20Nani%20Daman%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/aakash-polyplast-8936960/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5548,
+   "recheck": {
+    "keys": [
+     "aakashpolyplast",
+     "10akomalindustrialcomplex"
+    ],
+    "siteKey": "tradeindiacomaakashpolyplast8936960"
+   }
+  },
+  {
+   "id": "SG8-anuj-plastic-industries",
+   "legId": "SG8",
+   "name": "Anuj Plastic Industries",
+   "addr": "Plot 14, Silver Industrial Estate, Daman-Patalia Road, Bhimpore, Daman 396210",
+   "makes": "Milky white plastic food containers (thin wall).",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/anuj-plastic-industries/ Contact on ExportersIndia company page: Anuj Gupta.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Anuj%20Plastic%20Industries%2C%20Plot%2014%2C%20Silver%20Industrial%20Estate%2C%20Daman-Patalia%20Road%2C%20Bhimpore%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/anuj-plastic-industries/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5549,
+   "recheck": {
+    "keys": [
+     "anujplasticindustries",
+     "plot14silverindustrialestate"
+    ],
+    "siteKey": "exportersindiacomanujplasticindustries"
+   }
+  },
+  {
+   "id": "VC4-arihant-polycontainers",
+   "legId": "VC4",
+   "name": "Arihant Polycontainers",
+   "addr": "Survey 70/2/3/4, Block 54, Nandesari Crossing, NH 8, Nandesari, Vadodara 391340",
+   "makes": "HDPE jerry cans; HDPE plastic drums.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/arihant-polycontainers/ Contact on ExportersIndia company page: Viral Mehta.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Arihant%20Polycontainers%2C%20Survey%2070%2F2%2F3%2F4%2C%20Block%2054%2C%20Nandesari%20Crossing%2C%20NH%208%2C%20Nandesari%2C%20Vadodara%20391340",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/arihant-polycontainers/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5550,
+   "recheck": {
+    "keys": [
+     "survey70234block54"
+    ],
+    "siteKey": "exportersindiacomarihantpolycontainers"
+   }
+  },
+  {
+   "id": "SG8-ashtavinayak-plast-containers",
+   "legId": "SG8",
+   "name": "Ashtavinayak Plast Containers",
+   "addr": "Gala A-20, First Tax Free Industrial Estate, near Alok Industries, Khanvel Road, Silvassa 396230",
+   "makes": "Plastic lubricant containers and bottles, blow moulded.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/ashtavinayak-plast-containers/ Contact on ExportersIndia company page: Sandeep.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Ashtavinayak%20Plast%20Containers%2C%20Gala%20A-20%2C%20First%20Tax%20Free%20Industrial%20Estate%2C%20near%20Alok%20Industries%2C%20Khanvel%20Road%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/ashtavinayak-plast-containers/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5551,
+   "recheck": {
+    "keys": [
+     "ashtavinayakplastcontainers",
+     "galaa20firsttaxfreeindustrialestate"
+    ],
+    "siteKey": "exportersindiacomashtavinayakplastcontainers"
+   }
+  },
+  {
+   "id": "SG8-atop-plastopack",
+   "legId": "SG8",
+   "name": "Atop Plastopack",
+   "addr": "Gala 9-10, Saphalya Industrial Estate, Amli-Dokmardi, near Ring Road Crossing, Silvassa 396230",
+   "makes": "HDPE bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/atop-plastopack-32643794/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Atop%20Plastopack%2C%20Gala%209-10%2C%20Saphalya%20Industrial%20Estate%2C%20Amli-Dokmardi%2C%20near%20Ring%20Road%20Crossing%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/atop-plastopack-32643794/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5552,
+   "recheck": {
+    "keys": [
+     "atopplastopack",
+     "gala910saphalyaindustrialestate"
+    ],
+    "siteKey": "tradeindiacomatopplastopack32643794"
+   }
+  },
+  {
+   "id": "S41-balaji-poly-plast",
+   "legId": "S41",
+   "name": "Balaji Poly Plast",
+   "addr": "Plot 1085, Kishan Gate, Lodhika GIDC, Metoda, Rajkot 360021",
+   "makes": "HDPE cans, coloured; PET bottles and jars.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/balaji_poly_plast/ Contact on ExportersIndia company page: Prakash Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Balaji%20Poly%20Plast%2C%20Plot%201085%2C%20Kishan%20Gate%2C%20Lodhika%20GIDC%2C%20Metoda%2C%20Rajkot%20360021",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/balaji_poly_plast/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5553,
+   "recheck": {
+    "keys": [
+     "plot1085kishangate"
+    ],
+    "siteKey": "exportersindiacombalajipolyplast"
+   }
+  },
+  {
+   "id": "SG9-c-m-square-packaging-industry",
+   "legId": "SG9",
+   "name": "C M Square Packaging Industry",
+   "addr": "34, First Street, Diamond Nagar, Laskana, Kamrej, Surat 394185",
+   "makes": "Blow-moulded shampoo, dishwash and bathroom cleaner bottles.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/c-m-square-packaging-industry/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=C%20M%20Square%20Packaging%20Industry%2C%2034%2C%20First%20Street%2C%20Diamond%20Nagar%2C%20Laskana%2C%20Kamrej%2C%20Surat%20394185",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/c-m-square-packaging-industry/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5554,
+   "recheck": {
+    "keys": [
+     "cmsquarepackagingindustry",
+     "34firststreet"
+    ],
+    "siteKey": "exportersindiacomcmsquarepackagingindustry"
+   }
+  },
+  {
+   "id": "S41-finepack-industries",
+   "legId": "S41",
+   "name": "Finepack Industries",
+   "addr": "Plot 6, Survey 83, near Olympic Pipe, NH 8B, Shapar-Veraval, Rajkot 360024",
+   "makes": "HDPE bottles; PVC bottles.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/finepack-industries/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Finepack%20Industries%2C%20Plot%206%2C%20Survey%2083%2C%20near%20Olympic%20Pipe%2C%20NH%208B%2C%20Shapar-Veraval%2C%20Rajkot%20360024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/finepack-industries/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5555,
+   "recheck": {
+    "keys": [
+     "finepackindustries",
+     "plot6survey83"
+    ],
+    "siteKey": "exportersindiacomfinepackindustries"
+   }
+  },
+  {
+   "id": "H8-jay-polypack-pvt-ltd",
+   "legId": "VC4",
+   "name": "Jay Polypack Pvt. Ltd.",
+   "addr": "Plot 18, GIDC Alindra, Savli Industrial Estate, Savli, Vadodara 391775",
+   "makes": "HDPE Imida, triangle and mono pesticide bottles.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/jay-polypack-pvt-ltd/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Jay%20Polypack%20Pvt.%20Ltd.%2C%20Plot%2018%2C%20GIDC%20Alindra%2C%20Savli%20Industrial%20Estate%2C%20Savli%2C%20Vadodara%20391775",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/jay-polypack-pvt-ltd/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5556,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "plot18gidcalindra"
+    ],
+    "siteKey": "exportersindiacomjaypolypackpvtltd"
+   }
+  },
+  {
+   "id": "SG8-kgn-polypack",
+   "legId": "SG8",
+   "name": "KGN Polypack",
+   "addr": "Plot 49/50, Zainab Complex, near Fountain Hotel, Killa GIDC, Pardi 396125",
+   "makes": "Plastic disposable cups and glasses.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/kgn-polypack-17854981/ Contact on TradeIndia company page: Sunit Kumar Shukla.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=KGN%20Polypack%2C%20Plot%2049%2F50%2C%20Zainab%20Complex%2C%20near%20Fountain%20Hotel%2C%20Killa%20GIDC%2C%20Pardi%20396125",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/kgn-polypack-17854981/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5557,
+   "recheck": {
+    "keys": [
+     "kgnpolypack",
+     "plot4950zainabcomplex"
+    ],
+    "siteKey": "tradeindiacomkgnpolypack17854981"
+   }
+  },
+  {
+   "id": "VC4-laxmi-micro-industries",
+   "legId": "VC4",
+   "name": "Laxmi Micro Industries",
+   "addr": "25, Gajanand Industrial Estate, Nagarvel Hanuman Road, Rakhial, Ahmedabad",
+   "makes": "Plastic disposable ice cream cups; plastic tea cups.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/laxmi-micro-industries/",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Laxmi%20Micro%20Industries%2C%2025%2C%20Gajanand%20Industrial%20Estate%2C%20Nagarvel%20Hanuman%20Road%2C%20Rakhial%2C%20Ahmedabad",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/laxmi-micro-industries/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5558,
+   "recheck": {
+    "keys": [
+     "laxmimicroindustries",
+     "25gajanandindustrialestate"
+    ],
+    "siteKey": "exportersindiacomlaxmimicroindustries"
+   }
+  },
+  {
+   "id": "SG9-maruti-blowtech",
+   "legId": "SG9",
+   "name": "Maruti Blowtech",
+   "addr": "C1-4727/1/2, opp. Rallis, GIDC Estate, Ankleshwar 393002",
+   "makes": "HDPE jerry cans; narrow-mouth, wide-mouth and full-open HDPE drums.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/maruti-blowtech/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Maruti%20Blowtech%2C%20C1-4727%2F1%2F2%2C%20opp.%20Rallis%2C%20GIDC%20Estate%2C%20Ankleshwar%20393002",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/maruti-blowtech/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5559,
+   "recheck": {
+    "keys": [
+     "c1472712opprallis"
+    ],
+    "siteKey": "exportersindiacommarutiblowtech"
+   }
+  },
+  {
+   "id": "SG8-neo-pack-plast-india-pvt-ltd",
+   "legId": "SG8",
+   "name": "Neo Pack Plast (India) Pvt. Ltd.",
+   "addr": "Plot 700/3/A, 40 Shed Area, GIDC Vapi 396195",
+   "makes": "Blow-moulded HDPE containers and drums.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/neopackplast/ Contact on ExportersIndia company page: Tariq Khan.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Neo%20Pack%20Plast%20%28India%29%20Pvt.%20Ltd.%2C%20Plot%20700%2F3%2FA%2C%2040%20Shed%20Area%2C%20GIDC%20Vapi%20396195",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/neopackplast/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5560,
+   "recheck": {
+    "keys": [
+     "neopackplastindia",
+     "plot7003a40shedarea"
+    ],
+    "siteKey": "exportersindiacomneopackplast"
+   }
+  },
+  {
+   "id": "SG8-pragati-plastic-industries",
+   "legId": "SG8",
+   "name": "Pragati Plastic Industries",
+   "addr": "Survey 455/4, near Santogen Mills, Masat, Silvassa 396230",
+   "makes": "Plastic ice cream cups; white disposable plastic cups and glasses, thermoformed.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/pragati-plastic-industries/ Contact on ExportersIndia company page: Ajeet Kumar Jain.",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Pragati%20Plastic%20Industries%2C%20Survey%20455%2F4%2C%20near%20Santogen%20Mills%2C%20Masat%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/pragati-plastic-industries/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5561,
+   "recheck": {
+    "keys": [
+     "pragatiplasticindustries",
+     "survey4554nearsantogenmills"
+    ],
+    "siteKey": "exportersindiacompragatiplasticindustries"
+   }
+  },
+  {
+   "id": "SG8-royal-packaging",
+   "legId": "SG8",
+   "name": "Royal Packaging",
+   "addr": "Gala G-5, Survey 143/1, Veera Industrial Estate, near Talav, Dabhel, Daman 396210",
+   "makes": "HDPE bottles; HDPE salt bottles.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/royal-packaging/ Contact on ExportersIndia company page: Arvind Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Royal%20Packaging%2C%20Gala%20G-5%2C%20Survey%20143%2F1%2C%20Veera%20Industrial%20Estate%2C%20near%20Talav%2C%20Dabhel%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/royal-packaging/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5562,
+   "recheck": {
+    "keys": [
+     "galag5survey1431"
+    ],
+    "siteKey": "exportersindiacomroyalpackaging"
+   }
+  },
+  {
+   "id": "SG8-sonam-technoplast",
+   "legId": "SG8",
+   "name": "Sonam Technoplast",
+   "addr": "Plot 14, Industrial Building, Rakholi, Silvassa 396230",
+   "makes": "Blow-moulded HDPE full-open drums 50 litre; HDPE mouser drums 40 litre.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/sonam-technoplast-10008112/ Contact on TradeIndia company page: Nainaram Chaudhary.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sonam%20Technoplast%2C%20Plot%2014%2C%20Industrial%20Building%2C%20Rakholi%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/sonam-technoplast-10008112/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5563,
+   "recheck": {
+    "keys": [
+     "sonamtechnoplast",
+     "plot14industrialbuilding"
+    ],
+    "siteKey": "tradeindiacomsonamtechnoplast10008112"
+   }
+  },
+  {
+   "id": "A48-satnam-industries",
+   "legId": "A48",
+   "name": "Satnam Industries",
+   "addr": "B-40, Karnavati Estate F-3, Trikampura Patiya, Vatva, Ahmedabad 382445",
+   "makes": "HDPE carboys; plastic jerry cans.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/satnam-industries2766667/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Satnam%20Industries%2C%20B-40%2C%20Karnavati%20Estate%20F-3%2C%20Trikampura%20Patiya%2C%20Vatva%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/satnam-industries2766667/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5564,
+   "recheck": {
+    "keys": [
+     "satnamindustries",
+     "b40karnavatiestatef3"
+    ],
+    "siteKey": "exportersindiacomsatnamindustries2766667"
+   }
+  },
+  {
+   "id": "SG8-saya-packaging",
+   "legId": "SG8",
+   "name": "Saya Packaging",
+   "addr": "Survey 572, Kudacha Road, Kudacha, Silvassa 396240",
+   "makes": "HDPE vented bottles; HDPE jerry cans; air-vent plugs.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/saya-packaging/ Contact on ExportersIndia company page: Yugandhar Samant.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Saya%20Packaging%2C%20Survey%20572%2C%20Kudacha%20Road%2C%20Kudacha%2C%20Silvassa%20396240",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/saya-packaging/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5565,
+   "recheck": {
+    "keys": [
+     "sayapackaging",
+     "survey572kudacharoad"
+    ],
+    "siteKey": "exportersindiacomsayapackaging"
+   }
+  },
+  {
+   "id": "SG8-seemandhar-plastic",
+   "legId": "SG8",
+   "name": "Seemandhar Plastic",
+   "addr": "Survey 307/H-1, Gala 11, Durga Industrial Estate, Somnath, Daman 396210",
+   "makes": "Blow-moulded plastic containers.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/seemandhar-plastic-10015238/ Contact on TradeIndia company page: Dhaval Jain.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Seemandhar%20Plastic%2C%20Survey%20307%2FH-1%2C%20Gala%2011%2C%20Durga%20Industrial%20Estate%2C%20Somnath%2C%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/seemandhar-plastic-10015238/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5566,
+   "recheck": {
+    "keys": [
+     "seemandharplastic",
+     "survey307h1gala11"
+    ],
+    "siteKey": "tradeindiacomseemandharplastic10015238"
+   }
+  },
+  {
+   "id": "SG9-shaswat-plasto",
+   "legId": "SG9",
+   "name": "Shaswat Plasto",
+   "addr": "Plot 2, Vibhag F, Amrut Udhyog Nagar 3, opp. JB Diamond School, Kholvad, Kamrej, Surat 394190",
+   "makes": "Milky HDPE jerry cans 4 and 5 litre; detergent bottles 1 litre.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/shaswat-plasto/ Contact on ExportersIndia company page: Shivam.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shaswat%20Plasto%2C%20Plot%202%2C%20Vibhag%20F%2C%20Amrut%20Udhyog%20Nagar%203%2C%20opp.%20JB%20Diamond%20School%2C%20Kholvad%2C%20Kamrej%2C%20Surat%20394190",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/shaswat-plasto/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5567,
+   "recheck": {
+    "keys": [
+     "shaswatplasto",
+     "plot2vibhagf"
+    ],
+    "siteKey": "exportersindiacomshaswatplasto"
+   }
+  },
+  {
+   "id": "A48-shivam-polymers",
+   "legId": "A48",
+   "name": "Shivam Polymers",
+   "addr": "3229, Phase IV, GIDC Vatva, Ahmedabad 382445",
+   "makes": "Blow-moulded HDPE full-open-top drums 55 litre.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/shivam-polymers2364038/",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shivam%20Polymers%2C%203229%2C%20Phase%20IV%2C%20GIDC%20Vatva%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/shivam-polymers2364038/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5568,
+   "recheck": {
+    "keys": [
+     "3229phaseivgidcvatvaahmedabad382445"
+    ],
+    "siteKey": "exportersindiacomshivampolymers2364038"
+   }
+  },
+  {
+   "id": "NG3-shri-ram-plastic-industries",
+   "legId": "NG3",
+   "name": "Shri Ram Plastic Industries",
+   "addr": "Plot 150, GIDC Motipura, Himatnagar 383001",
+   "makes": "Disposable plastic cups; PP jelly cups; HIPS sheets.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/shri-ram-plastic-industries3074803/",
+   "tags": [
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shri%20Ram%20Plastic%20Industries%2C%20Plot%20150%2C%20GIDC%20Motipura%2C%20Himatnagar%20383001",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/shri-ram-plastic-industries3074803/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5569,
+   "recheck": {
+    "keys": [
+     "shriramplasticindustries",
+     "plot150gidcmotipura"
+    ],
+    "siteKey": "exportersindiacomshriramplasticindustries3074803"
+   }
+  },
+  {
+   "id": "A48-sigma-polymers",
+   "legId": "A48",
+   "name": "Sigma Polymers",
+   "addr": "49/1, Parmeshwar Industrial Estate, near Memco Over Bridge, opp. Omkar Mill, Naroda Road, Ahmedabad 380025",
+   "makes": "HDPE bottles; HDPE jerry cans; pesticide bottles.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/sigma-polymers-company4012819/ Contact on ExportersIndia company page: Ashokbhai Patel.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sigma%20Polymers%2C%2049%2F1%2C%20Parmeshwar%20Industrial%20Estate%2C%20near%20Memco%20Over%20Bridge%2C%20opp.%20Omkar%20Mill%2C%20Naroda%20Road%2C%20Ahmedabad%20380025",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/sigma-polymers-company4012819/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5570,
+   "recheck": {
+    "keys": [
+     "491parmeshwarindustrialestate"
+    ],
+    "siteKey": "exportersindiacomsigmapolymerscompany4012819"
+   }
+  },
+  {
+   "id": "SG9-surbhi-polymer",
+   "legId": "SG9",
+   "name": "Surbhi Polymer",
+   "addr": "39-40, Maruti Industries 1, near Diamond Nagar, Laskana, Surat 394185",
+   "makes": "HDPE shampoo bottles 250 ml; HDPE cleaner cans 5 litre; glass cleaner bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/surbhi-polymer-154091769/ Contact on TradeIndia company page: Hasmukhbhai.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Surbhi%20Polymer%2C%2039-40%2C%20Maruti%20Industries%201%2C%20near%20Diamond%20Nagar%2C%20Laskana%2C%20Surat%20394185",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/surbhi-polymer-154091769/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5571,
+   "recheck": {
+    "keys": [
+     "surbhipolymer",
+     "3940marutiindustries1"
+    ],
+    "siteKey": "tradeindiacomsurbhipolymer154091769"
+   }
+  },
+  {
+   "id": "SG8-surya-polycontainer",
+   "legId": "SG8",
+   "name": "Surya Polycontainer",
+   "addr": "Survey 121/25, 66 KVA Road, Amli Industrial Estate, Silvassa 396230",
+   "makes": "HDPE bottles; HDPE jerry cans 5 litre.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/surya-polycontainer/ Contact on ExportersIndia company page: Satish Sonawane.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Surya%20Polycontainer%2C%20Survey%20121%2F25%2C%2066%20KVA%20Road%2C%20Amli%20Industrial%20Estate%2C%20Silvassa%20396230",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/surya-polycontainer/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5572,
+   "recheck": {
+    "keys": [
+     "suryapolycontainer",
+     "survey1212566kvaroad"
+    ],
+    "siteKey": "exportersindiacomsuryapolycontainer"
+   }
+  },
+  {
+   "id": "V5-transatlantic-packaging-pvt-ltd",
+   "legId": "VC4",
+   "name": "Transatlantic Packaging Pvt. Ltd.",
+   "addr": "Survey 263, Golana Road, Village Lunej, Khambhat, Anand 388620",
+   "makes": "Printed disposable plastic containers and glasses, thermoformed (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/transatlantic-packaging-pvt-ltd-4154769/ Contact on TradeIndia company page: Rohit R Amin.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Cups & dairy tubs",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Transatlantic%20Packaging%20Pvt.%20Ltd.%2C%20Survey%20263%2C%20Golana%20Road%2C%20Village%20Lunej%2C%20Khambhat%2C%20Anand%20388620",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/transatlantic-packaging-pvt-ltd-4154769/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5573,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "survey263golanaroad"
+    ],
+    "siteKey": "tradeindiacomtransatlanticpackagingpvtltd4154769"
+   }
+  },
+  {
+   "id": "NG3-modern-plasmold",
+   "legId": "NG3",
+   "name": "Modern Plasmold",
+   "addr": "Plot 1918, Phase 2, GIDC Chhatral, Taluka Kalol, Gandhinagar 382729",
+   "makes": "HDPE dropper bottles; HDPE shampoo bottles; oval jerry cans.",
+   "src": "ExportersIndia company page: https://www.exportersindia.com/modern-plasmold/ Contact on ExportersIndia company page: Padmesh Suthar.",
+   "tags": [
+    {
+     "t": "Blow-moulded",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Modern%20Plasmold%2C%20Plot%201918%2C%20Phase%202%2C%20GIDC%20Chhatral%2C%20Taluka%20Kalol%2C%20Gandhinagar%20382729",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/modern-plasmold/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 25/12/2026: address from ExportersIndia company page. The directory lists it as a supplier, so first confirm it moulds in its own factory. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "sortOrder": 5574,
+   "recheck": {
+    "keys": [
+     "modernplasmold",
+     "plot1918phase2"
+    ],
+    "siteKey": "exportersindiacommodernplasmold"
+   }
   }
  ],
  "retired": [
@@ -75459,10 +79907,6 @@
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
-   "id": "R4-n-b-commercial-enterprises-ltd",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
    "id": "R4-r-five-industries-ratnakar-ratnamani-industries",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
@@ -75568,10 +80012,6 @@
   },
   {
    "id": "R9-spectrum-plast",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "R10-pyramid-technoplast-ltd",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -75851,19 +80291,11 @@
    "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
   },
   {
-   "id": "V5-shah-paperplast-industries-ltd",
-   "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
-  },
-  {
    "id": "V5-satyam-enterprises",
    "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
   },
   {
    "id": "V5-pioneer-containers",
-   "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "V5-transatlantic-packaging-pvt-ltd",
    "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -75941,10 +80373,6 @@
   {
    "id": "A2-krishiv-labels-and-packaging",
    "reason": "Pruned 08/12/2026 at the owner's request: Trader, machinery or raw material. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "A3-sai-polymers",
-   "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
   },
   {
    "id": "X4-mundal-polyplast-industries",
@@ -76412,10 +80840,6 @@
   },
   {
    "id": "G10-techno-plast-chemicals",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "G10-upper-plast",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -76900,10 +81324,6 @@
   },
   {
    "id": "H8-jas-polymers-pvt-ltd",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "H8-jay-polypack-pvt-ltd",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -78247,10 +82667,6 @@
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
-   "id": "X4-crystal-polymers",
-   "reason": "Pruned 08/12/2026 at the owner's request: Not a buyer. Kept automatically if anyone has marked or visited it."
-  },
-  {
    "id": "S13-decent-container",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
@@ -78524,10 +82940,6 @@
   },
   {
    "id": "S18-radhe-plastic-industries",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "S18-raj-plastics",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -78896,10 +83308,6 @@
   },
   {
    "id": "D4-vikatmev-containers-ltd",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "D4-zanoo-plastic-industries",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -80171,10 +84579,6 @@
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
-   "id": "GS1-parth-polymers",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
    "id": "GS1-plasmould",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
@@ -80240,10 +84644,6 @@
   },
   {
    "id": "GS1-shradhha-product",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "GS1-arihant-vacuum-forming-pvt-ltd",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -82123,10 +86523,6 @@
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
-   "id": "IM4-siddhi-vinayak-plastics",
-   "reason": "Pruned 08/12/2026 at the owner's request: Transparent products only. Kept automatically if anyone has marked or visited it."
-  },
-  {
    "id": "IM6-khodiyar-plastic",
    "reason": "Pruned 08/12/2026 at the owner's request: Transparent products only. Kept automatically if anyone has marked or visited it."
   },
@@ -82148,10 +86544,6 @@
   },
   {
    "id": "IM25-cool-blue-aqua",
-   "reason": "Pruned 08/12/2026 at the owner's request: Transparent products only. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "IM25-hetvi-plastic",
    "reason": "Pruned 08/12/2026 at the owner's request: Transparent products only. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -82268,10 +86660,6 @@
   },
   {
    "id": "A22-sri-balaji-plastics-joy-toys",
-   "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "A22-murlidhar-plast-pack",
    "reason": "Pruned 08/12/2026 at the owner's request: Products LIMEX does not go into. Kept automatically if anyone has marked or visited it."
   },
   {
