@@ -15,7 +15,9 @@ test("each rechecked company has one register identity and is no longer retired"
 });
 test("aliases, website, phone and plant identify alternate records", () => {
   const a = checked.find((r: any) => r.id.startsWith("N3-"));
-  const t = checked.find((r: any) => r.id.startsWith("N4-"));
+  // The Tata entry left the register in the 28/12/2026 milky-white cleanup;
+  // its recheck record is kept here so the alias matching stays covered.
+  const t = { id: "N4-tata-autocomp-systems-ltd-interiors-plastics-div", recheck: { keys: ["tataautocomp", "tataautokomp", "tataipd", "tacoipd", "tacointerior", "tataautoplastic", "autocompsystems"], siteKey: "tataautocompcomipd" } };
   for (const row of [{ name: "Acura Multi-Plast" }, { tel: "+91 81404 30440" },
     { addr: "Shed No. 5, Sanket Industrial Estate" }, { link: a.link }]) {
     assert.ok(hasOtherMatch(a.id, a.recheck, [{ id: "field", name: "", ...row }]));
