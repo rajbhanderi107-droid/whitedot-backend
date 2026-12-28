@@ -3165,6 +3165,14 @@
    "belt": "Odhav, Kathwada, Vatva, Naroda, Rakhial, Changodar and Gota · from company directory pages, 25/12/2026",
    "nav": "",
    "sortOrder": 219
+  },
+  {
+   "id": "A49",
+   "familyId": "A",
+   "name": "Gujarat: milky-white containers and bottles",
+   "belt": "Kathwada, Rakhial, Naroda, Bapunagar, Vatva, Gota, Odhav and Kalol · opaque white thin-wall and blow-moulded makers, from company directory pages, 28/12/2026",
+   "nav": "",
+   "sortOrder": 220
   }
  ],
  "stops": [
@@ -79579,6 +79587,440 @@
      "plot1918phase2"
     ],
     "siteKey": "exportersindiacommodernplasmold"
+   }
+  },
+  {
+   "id": "A49-bhojal-plastic",
+   "legId": "A49",
+   "name": "Bhojal Plastic",
+   "addr": "68, Panchratn Estate, near Jaweri Estate, Kathwada, Ahmedabad 382430",
+   "makes": "White printed PP plastic cups for ice cream and juice; plastic bowls, jars and masala boxes.",
+   "src": "ExportersIndia company page, listed as manufacturer: https://www.exportersindia.com/bhojal-plastic/ Product photo shows a white printed PP cup.",
+   "tags": [
+    {
+     "t": "Ice-cream & curd tubs",
+     "c": "big"
+    },
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Bhojal%20Plastic%2C%2068%2C%20Panchratn%20Estate%2C%20near%20Jaweri%20Estate%2C%20Kathwada%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/bhojal-plastic/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from ExportersIndia company page (no pincode shown; 382430 is Kathwada). Photo shows opaque white PP cups. Ask whether the cups are moulded in-house and their monthly volume.",
+   "sortOrder": 5573,
+   "recheck": {
+    "keys": [
+     "bhojalplastic",
+     "68panchratnestate"
+    ],
+    "siteKey": "wwwexportersindiacombhojalplastic"
+   }
+  },
+  {
+   "id": "A49-gujarat-plastic-industries",
+   "legId": "A49",
+   "name": "Gujarat Plastic Industries",
+   "addr": "Door No. 52, Janak Estate, near Chakudia Mahadev, Rakhial, Ahmedabad 380023",
+   "makes": "Thin wall sweet and food packaging containers, double-lock containers and printed-lid boxes.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/gujarat-plastic-industries-1869302/ Product photos show white containers with printed labels.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Gujarat%20Plastic%20Industries%2C%20Door%20No.%2052%2C%20Janak%20Estate%2C%20near%20Chakudia%20Mahadev%2C%20Rakhial%2C%20Ahmedabad%20380023",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/gujarat-plastic-industries-1869302/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from TradeIndia company page. Photos show white thin-wall sweet containers. Ask whether these are moulded in-house and in what volume.",
+   "sortOrder": 5574,
+   "recheck": {
+    "keys": [
+     "gujaratplasticindustries",
+     "doorno52janakestate"
+    ],
+    "siteKey": "wwwtradeindiacomgujaratplasticindustries1869302"
+   }
+  },
+  {
+   "id": "A49-star-kitchenware",
+   "legId": "A49",
+   "name": "Star Kitchenware Pvt. Ltd.",
+   "addr": "626/2, Phase-IV, GIDC, Naroda, Ahmedabad 382330",
+   "makes": "Milky-white thin wall disposable plastic bowls, plates and meal trays; disposable plastic glass tumblers; cutlery.",
+   "src": "TradeIndia company page, listed as manufacturer and exporter (ISO 9001): https://www.tradeindia.com/star-kitchenware-pvt-ltd-4227590/ Product photo shows milky-white disposable bowls.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Star%20Kitchenware%20Pvt.%20Ltd.%2C%20626/2%2C%20Phase-IV%2C%20GIDC%2C%20Naroda%2C%20Ahmedabad%20382330",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/star-kitchenware-pvt-ltd-4227590/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from TradeIndia company page. Photo shows milky-white disposable bowls. Ask which lines are moulded in-house and their resin grade.",
+   "sortOrder": 5575,
+   "recheck": {
+    "keys": [
+     "starkitchenwarepvtltd",
+     "6262phaseiv"
+    ],
+    "siteKey": "wwwtradeindiacomstarkitchenwarepvtltd4227590"
+   }
+  },
+  {
+   "id": "A49-sulabh-plast",
+   "legId": "A49",
+   "name": "Sulabh Plast",
+   "addr": "Varahi Estate, Gota Over Bridge, Gota, Ahmedabad 382481",
+   "makes": "Blow-moulded white HDPE tablet bottles, 250 ml HDPE jars, pesticide bottles and oil containers.",
+   "src": "TradeIndia product page, listed as manufacturer: https://www.tradeindia.com/products/120-tablet-pharmaceutical-hdpe-bottle-10146897.html Listing: HDPE, colour white.",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sulabh%20Plast%2C%20Varahi%20Estate%2C%20Gota%20Over%20Bridge%2C%20Gota%2C%20Ahmedabad%20382481",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/products/120-tablet-pharmaceutical-hdpe-bottle-10146897.html",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from TradeIndia listing; no plot number shown. Listing and photo show white HDPE bottles. Ask about blow-moulding capacity.",
+   "sortOrder": 5576,
+   "recheck": {
+    "keys": [
+     "sulabhplast",
+     "varahiestategotaoverbridge"
+    ],
+    "siteKey": "wwwtradeindiacomproducts120tabletpharmaceuticalhdpebottle10146897html"
+   }
+  },
+  {
+   "id": "A49-mottotech-industries",
+   "legId": "A49",
+   "name": "Mottotech Industries Pvt. Ltd.",
+   "addr": "No. 101, Ashapura Industrial Estate, Ahmedabad 382445",
+   "makes": "Blow-moulded white HDPE 1 L jerry cans and cans for pharma, pesticide and chemical packing.",
+   "src": "TradeIndia product page, listed as exporter and manufacturer: https://www.tradeindia.com/products/1-ltr-jerry-can-3339080.html Listing: colour white, material HDPE.",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mottotech%20Industries%20Pvt.%20Ltd.%2C%20No.%20101%2C%20Ashapura%20Industrial%20Estate%2C%20Ahmedabad%20382445",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/products/1-ltr-jerry-can-3339080.html",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from TradeIndia listing (382445 is Vatva/Narol). Listing shows white HDPE cans. Ask about monthly HDPE use.",
+   "sortOrder": 5577,
+   "recheck": {
+    "keys": [
+     "mottotechindustriespvtltd",
+     "no101ashapuraindustrialestate"
+    ],
+    "siteKey": "wwwtradeindiacomproducts1ltrjerrycan3339080html"
+   }
+  },
+  {
+   "id": "A49-aditya-polymers",
+   "legId": "A49",
+   "name": "Aditya Polymers",
+   "addr": "102, Badami Coal Comp., Municipal Industrial Estate, near Bhagvati Hotel, Bapunagar, Ahmedabad 380024",
+   "makes": "Blow-moulded white plastic tablet, churan, powder, dropper and shampoo bottles; plastic jars.",
+   "src": "ExportersIndia company page, described as manufacturer and supplier: https://www.exportersindia.com/aditya-polymers-company4794049/ Product photo shows white bottles.",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Aditya%20Polymers%2C%20102%2C%20Badami%20Coal%20Comp.%2C%20Municipal%20Industrial%20Estate%2C%20near%20Bhagvati%20Hotel%2C%20Bapunagar%2C%20Ahmedabad%20380024",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/aditya-polymers-company4794049/",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from ExportersIndia company page. Photo shows opaque white bottles. Ask whether bottles are blow-moulded in-house.",
+   "sortOrder": 5578,
+   "recheck": {
+    "keys": [
+     "adityapolymers",
+     "102badamicoalcomp"
+    ],
+    "siteKey": "wwwexportersindiacomadityapolymerscompany4794049"
+   }
+  },
+  {
+   "id": "A49-shreenathji-enterprise",
+   "legId": "A49",
+   "name": "Shreenathji Enterprise",
+   "addr": "Shed No. 20, Vivan Industrial Park, Kathwada-Singarva Road, Ahmedabad 382430",
+   "makes": "Blow-moulded white plastic cans; also carry bags and buckets.",
+   "src": "TradeIndia product page, listed as manufacturer: https://www.tradeindia.com/products/portable-white-plastic-cans-8899057.html",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shreenathji%20Enterprise%2C%20Shed%20No.%2020%2C%20Vivan%20Industrial%20Park%2C%20Kathwada-Singarva%20Road%2C%20Ahmedabad%20382430",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/products/portable-white-plastic-cans-8899057.html",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from TradeIndia company page. Listing shows white plastic cans; it also sells bags and buckets, so ask how much of the business is moulded cans.",
+   "sortOrder": 5579,
+   "recheck": {
+    "keys": [
+     "shreenathjienterprise",
+     "shedno20vivanindustrialpark"
+    ],
+    "siteKey": "wwwtradeindiacomproductsportablewhiteplasticcans8899057html"
+   }
+  },
+  {
+   "id": "A49-keswani-plastic-industries",
+   "legId": "A49",
+   "name": "Keswani Plastic Industries",
+   "addr": "No. 27-28, Anar Industrial Estate, opp. Sindh Petrol Pump, near Vijay Mill, Naroda Road, Ahmedabad 380025",
+   "makes": "White HDPE pharma jars; blow-moulded jerry cans and caps.",
+   "src": "ExportersIndia product page, listed as exporter and manufacturer: https://www.exportersindia.com/product-detail/round-hdpe-jars-2223820.htm",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Keswani%20Plastic%20Industries%2C%20No.%2027-28%2C%20Anar%20Industrial%20Estate%2C%20opp.%20Sindh%20Petrol%20Pump%2C%20near%20Vijay%20Mill%2C%20Naroda%20Road%2C%20Ahmedabad%20380025",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/product-detail/round-hdpe-jars-2223820.htm",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from ExportersIndia and TradeIndia. Photo shows a white HDPE jar; its jerry cans are listed green. Ask which lines run in white.",
+   "sortOrder": 5580,
+   "recheck": {
+    "keys": [
+     "keswaniplasticindustries",
+     "no2728anarindustrialestate"
+    ],
+    "siteKey": "wwwexportersindiacomproductdetailroundhdpejars2223820htm"
+   }
+  },
+  {
+   "id": "A49-impressa-polymer",
+   "legId": "A49",
+   "name": "Impressa Polymer",
+   "addr": "56/1498, Shree Ram Estate, National Highway Road, Thakkarbapa Nagar, Ahmedabad",
+   "makes": "Thin wall disposable PP food containers, including white 1000 ml PP food containers and 250-500 ml containers.",
+   "src": "Dial4Trade company page, nature of business manufacturer, est. 2018: https://www.dial4trade.com/impressa-polymer/ Listing: Polypropylene White 1000 Ml Food Container.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Impressa%20Polymer%2C%2056/1498%2C%20Shree%20Ram%20Estate%2C%20National%20Highway%20Road%2C%20Thakkarbapa%20Nagar%2C%20Ahmedabad",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.dial4trade.com/impressa-polymer/",
+   "linkLabel": "Dial4Trade",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from Dial4Trade company page (no pincode shown). Listing says white PP food containers, but its photo is a stock image, so confirm on the visit that it moulds white thin-wall in-house.",
+   "sortOrder": 5581,
+   "recheck": {
+    "keys": [
+     "impressapolymer",
+     "561498shreeramestate"
+    ],
+    "siteKey": "wwwdial4tradecomimpressapolymer"
+   }
+  },
+  {
+   "id": "A49-riddhi-plastic",
+   "legId": "A49",
+   "name": "Riddhi Plastic",
+   "addr": "Part 2, B-141, Bileshwar Industrial Estate, Old Muni Octroi Naka, Odhav, Ahmedabad 382415",
+   "makes": "White milky round plastic containers, printed round airtight containers and square containers.",
+   "src": "Dial4Trade company page, nature of business manufacturer, est. 2010: https://www.dial4trade.com/riddhi-plastic-2117484/ Listing: White Milky Round Containers.",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Riddhi%20Plastic%2C%20Part%202%2C%20B-141%2C%20Bileshwar%20Industrial%20Estate%2C%20Old%20Muni%20Octroi%20Naka%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.dial4trade.com/riddhi-plastic-2117484/",
+   "linkLabel": "Dial4Trade",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from Dial4Trade company page. Listing names white milky round containers; ExportersIndia also lists it as a trader, so confirm it moulds in-house.",
+   "sortOrder": 5582,
+   "recheck": {
+    "keys": [
+     "riddhiplastic",
+     "part2b141"
+    ],
+    "siteKey": "wwwdial4tradecomriddhiplastic2117484"
+   }
+  },
+  {
+   "id": "A49-vision-pack-industries",
+   "legId": "A49",
+   "name": "Vision Pack Industries",
+   "addr": "Plot No. C, Survey No. 609, b/h Meldi Mata Temple, near Kothari Char Rasta, Vardhaman Nagar, Kalol, Gandhinagar 382721",
+   "makes": "White HDPE containers (IML-26, PPC series), white 500 ml HDPE containers, 2 kg white kitchen containers, HDPE bottles and jars.",
+   "src": "IndiaMART catalogue, describes itself as manufacturer of plastic containers and HDPE bottles: https://www.indiamart.com/vision-pack-industries/hdpe-container.html Listings: colour white on six products.",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Vision%20Pack%20Industries%2C%20Plot%20No.%20C%2C%20Survey%20No.%20609%2C%20b/h%20Meldi%20Mata%20Temple%2C%20near%20Kothari%20Char%20Rasta%2C%20Vardhaman%20Nagar%2C%20Kalol%2C%20Gandhinagar%20382721",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.indiamart.com/vision-pack-industries/hdpe-container.html",
+   "linkLabel": "IndiaMART",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from an IndiaMART profile (search result; the listed address is a first-floor unit, so confirm the factory). Six listings say white HDPE. Ask about monthly HDPE use.",
+   "sortOrder": 5583,
+   "recheck": {
+    "keys": [
+     "visionpackindustries",
+     "plotnocsurveyno609"
+    ],
+    "siteKey": "wwwindiamartcomvisionpackindustrieshdpecontainerhtml"
+   }
+  },
+  {
+   "id": "A49-dhingal-mould",
+   "legId": "A49",
+   "name": "Dhingal Mould",
+   "addr": "No. 18, Libra Estate, opp. L Types, Odhav GIDC, near BSNL Office, Ahmedabad 382415",
+   "makes": "Blow-moulded white HDPE pharma round bottles, 20 ml bottles, cream, talc and shampoo bottles.",
+   "src": "ExportersIndia and TradeIndia, listed as manufacturer: https://www.exportersindia.com/product-detail/hdpe-bottle-5248876.htm Listing: HDPE bottle, for white colour.",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Dhingal%20Mould%2C%20No.%2018%2C%20Libra%20Estate%2C%20opp.%20L%20Types%2C%20Odhav%20GIDC%2C%20near%20BSNL%20Office%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.exportersindia.com/product-detail/hdpe-bottle-5248876.htm",
+   "linkLabel": "ExportersIndia",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from TradeIndia and ExportersIndia. Listings say white HDPE bottles; the name suggests a mould maker, so confirm it blow-moulds its own bottles.",
+   "sortOrder": 5584,
+   "recheck": {
+    "keys": [
+     "dhingalmould",
+     "no18libraestate"
+    ],
+    "siteKey": "wwwexportersindiacomproductdetailhdpebottle5248876htm"
+   }
+  },
+  {
+   "id": "A49-jalvi-enterpries",
+   "legId": "A49",
+   "name": "Jalvi Enterpries",
+   "addr": "69/70, Adarsh Estate Part 1, Odhav Road, opp. Murlidhar Society, Odhav, Ahmedabad 382415",
+   "makes": "Blow-moulded white HDPE agro and pesticide bottles 100 ml-5 L and pharma bottles; also PET bottles.",
+   "src": "Dial4Trade company page, nature of business manufacturer, est. 1998: https://www.dial4trade.com/jalvi-enterpries/ Listing: colour white, natural; material HDPE.",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Jalvi%20Enterpries%2C%2069/70%2C%20Adarsh%20Estate%20Part%201%2C%20Odhav%20Road%2C%20opp.%20Murlidhar%20Society%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.dial4trade.com/jalvi-enterpries/",
+   "linkLabel": "Dial4Trade",
+   "fit": "good",
+   "why": "Checked 28/12/2026: address from Dial4Trade company page. Listing says white HDPE bottles, but its photo carries another firm's name, so confirm the white HDPE line on the visit.",
+   "sortOrder": 5585,
+   "recheck": {
+    "keys": [
+     "jalvienterpries",
+     "6970adarshestatepart1"
+    ],
+    "siteKey": "wwwdial4tradecomjalvienterpries"
    }
   }
  ],
