@@ -3181,6 +3181,14 @@
    "belt": "Gozaria, Naroda, Odhav, Rajkot, Waghodia, Olpad, Kosamba, Valsad and Daman · white tablet, dropper and syrup bottle makers, from company pages, 29/12/2026",
    "nav": "",
    "sortOrder": 221
+  },
+  {
+   "id": "A51",
+   "familyId": "A",
+   "name": "Ahmedabad: white tubs and cups",
+   "belt": "Dudheshwar, Ramol, Odhav and Kalol · white and milky-white tub and cup makers like Dhaval Packaging, from company pages, 29/12/2026",
+   "nav": "",
+   "sortOrder": 222
   }
  ],
  "stops": [
@@ -3277,9 +3285,9 @@
    "id": "N2-arihant-pack-plast",
    "legId": "N2",
    "name": "Arihant Pack Plast",
-   "addr": "714 Scarlet Business Hub, Fatehpura, Paldi, Ahmedabad 380007",
-   "makes": "IndiaMART catalogue lists: 450ml Disposable Plastic Food Container; 600ml Disposable Plastic Food Container; 150ml Plastic Food Containers.",
-   "src": "Source: arihantplast.co.in / IndiaMART · product from the company's own IndiaMART catalogue (https://www.indiamart.com/arihantpackplast/)",
+   "addr": "133/3, near Tirupati Estate, Bombay Housing, Saraspur, Ahmedabad 380018",
+   "makes": "IndiaMART catalogue lists: 450ml Disposable Plastic Food Container; 600ml Disposable Plastic Food Container; 150ml Plastic Food Containers. White ice cream containers 100 ml.",
+   "src": "Source: arihantplast.co.in / IndiaMART · product from the company's own IndiaMART catalogue (https://www.indiamart.com/arihantpackplast/) TradeIndia company page: https://www.tradeindia.com/arihant-pack-plast-37422621/",
    "tags": [
     {
      "t": "Thin Wall",
@@ -3291,13 +3299,13 @@
     }
    ],
    "precise": true,
-   "map": "https://www.google.com/maps/search/?api=1&query=Arihant%20Pack%20Plast%2C%20714%20Scarlet%20Business%20Hub%2C%20Fatehpura%2C%20Paldi%2C%20Ahmedabad%20380007",
+   "map": "https://www.google.com/maps/search/?api=1&query=Arihant%20Pack%20Plast%2C%20133%2F3%2C%20near%20Tirupati%20Estate%2C%20Bombay%20Housing%2C%20Saraspur%2C%20Ahmedabad%20380018",
    "tel": "",
    "telLabel": "",
    "link": "https://www.indiamart.com/arihantpackplast/",
    "linkLabel": "IndiaMART",
    "fit": "prime",
-   "why": "Opaque formed article — this is the LIMEX sell",
+   "why": "Checked 29/12/2026: its second TradeIndia page gives Saraspur; the office is 714 Scarlet Business Hub, Fatehpura, Paldi. Confirm Saraspur is the factory. Photo shows a white ice cream tub. Ask whether the white tubs are moulded in-house and their monthly volume.",
    "sortOrder": 11
   },
   {
@@ -3864,8 +3872,8 @@
    "legId": "R4",
    "name": "MR Plast",
    "addr": "H-50 Sahjanand Business Park, Odhav-Nikol Ring Road, Odhav, Ahmedabad 382415",
-   "makes": "IndiaMART catalogue lists: Matka Kulfi Plastic Container; Pesticide HDPE Bottle; Ayurvedic Powder HDPE Bottle; Talcum Powder Bottle.",
-   "src": "Source: IndiaMART / Justdial · product from the company's own IndiaMART catalogue (https://www.indiamart.com/mrplast/)",
+   "makes": "White 500 ml airtight disposable food containers. IndiaMART catalogue lists: Matka Kulfi Plastic Container; Pesticide HDPE Bottle; Ayurvedic Powder HDPE Bottle; Talcum Powder Bottle.",
+   "src": "Source: IndiaMART / Justdial · product from the company's own IndiaMART catalogue (https://www.indiamart.com/mrplast/) TradeIndia company page: https://www.tradeindia.com/mr-plast-30656733/",
    "tags": [
     {
      "t": "Thin Wall",
@@ -3887,7 +3895,7 @@
    "link": "https://www.indiamart.com/mrplast/",
    "linkLabel": "IndiaMART",
    "fit": "prime",
-   "why": "Opaque formed article — this is the LIMEX sell",
+   "why": "Checked 29/12/2026: address matches its TradeIndia company page. Photo shows a white tub. Ask whether the white tubs are moulded in-house and their monthly volume.",
    "sortOrder": 69
   },
   {
@@ -3999,8 +4007,8 @@
    "legId": "R5",
    "name": "Vasu Polymer",
    "addr": "Basement, Nirmit Complex, near Kannaiya Hall, T B Nagar, Ahmedabad 382350",
-   "makes": "Makes: Disposable plastic food containers IndiaMART catalogue lists: Plastic Food Containers Printing; Disposable Plastic Food Container; Plastic Food Container.",
-   "src": "product from the company's own IndiaMART catalogue (https://www.vasupolymer.in/)",
+   "makes": "White round food containers with lids. Makes: Disposable plastic food containers IndiaMART catalogue lists: Plastic Food Containers Printing; Disposable Plastic Food Container; Plastic Food Container.",
+   "src": "product from the company's own IndiaMART catalogue (https://www.vasupolymer.in/) TradeIndia company page: https://www.tradeindia.com/vasu-polymer-6625200/",
    "tags": [
     {
      "t": "Thin Wall",
@@ -4018,7 +4026,7 @@
    "link": "https://www.vasupolymer.in/food-containers.html",
    "linkLabel": "SEE PRODUCTS & PHOTOS",
    "fit": "prime",
-   "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
+   "why": "Checked 29/12/2026: photo on its TradeIndia page shows white tubs; it makes clear ones too. Ask whether the white tubs are moulded in-house and their monthly volume.",
    "sortOrder": 77
   },
   {
@@ -4184,8 +4192,8 @@
    "legId": "R7",
    "name": "Adinath Plast",
    "addr": "Shed 59, First Floor, Mahavir Industrial Estate, Ahmedabad 382430",
-   "makes": "",
-   "src": "Source: adinathplast.in",
+   "makes": "White round plastic food containers and ice cream containers; labelled (IML) sweet boxes.",
+   "src": "Source: adinathplast.in TradeIndia company page: https://www.tradeindia.com/adinath-plast-36858519/",
    "tags": [
     {
      "t": "Thin Wall",
@@ -4196,10 +4204,10 @@
    "map": "https://www.google.com/maps/search/?api=1&query=Adinath%20Plast%2C%20Shed%2059%2C%20First%20Floor%2C%20Mahavir%20Industrial%20Estate%2C%20Ahmedabad%20382430",
    "tel": "",
    "telLabel": "",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.tradeindia.com/adinath-plast-36858519/",
+   "linkLabel": "TradeIndia",
    "fit": "prime",
-   "why": "Opaque formed article — this is the LIMEX sell",
+   "why": "Checked 29/12/2026: address matches its TradeIndia company page. Photos show white tubs. Ask whether the white tubs are moulded in-house and their monthly volume.",
    "sortOrder": 93
   },
   {
@@ -10905,17 +10913,17 @@
    "id": "GV1-dhaval-packaging-pvt-ltd",
    "name": "Dhaval Packaging Pvt. Ltd.",
    "addr": "Plot E-411, GIDC Sanand-II, Sanand, Ahmedabad 382110",
-   "makes": "Ice-cream containers to 1100 ml in rigid HDPE; thin-wall food containers.",
-   "src": "Manufacturer listing — product and plant address read from the source, September 2026",
+   "makes": "White plastic containers 300, 550 and 750 ml; labelled (IML) containers for ice cream, butter, curd, yogurt and sweets. Ice-cream containers to 1100 ml in rigid HDPE; thin-wall food containers.",
+   "src": "Manufacturer listing — product and plant address read from the source, September 2026 TradeIndia company page: https://www.tradeindia.com/dhaval-packaging-private-limited-318905/",
    "tags": [],
    "tel": "",
    "telLabel": "Call",
-   "link": "",
-   "linkLabel": "",
+   "link": "https://www.tradeindia.com/dhaval-packaging-private-limited-318905/",
+   "linkLabel": "TradeIndia",
    "precise": true,
    "sortOrder": 2139,
    "fit": "prime",
-   "why": "Opaque formed article, stated by the company — this is the LIMEX sell",
+   "why": "Checked 29/12/2026: address matches its TradeIndia company page. Photos show plain white tubs. Listed company; its 2026 filing says labelled containers are most of its sales. Ask whether the white tubs are moulded in-house and their monthly volume.",
    "map": "https://www.google.com/maps/search/?api=1&query=Dhaval%20Packaging%20Pvt.%20Ltd.%2C%20Plot%20E-411%2C%20GIDC%20Sanand-II%2C%20Sanand%2C%20Ahmedabad%20382110"
   },
   {
@@ -15325,28 +15333,24 @@
    "legId": "IM7",
    "id": "IM7-polyzone-exim-llp",
    "name": "Polyzone Exim LLP",
-   "addr": "Ahmedabad 382430, Gujarat",
+   "addr": "Survey 374/1, Kubadthal-Pasunj Road, Pasunj, Daskroi, Ahmedabad 382433",
    "makes": "IndiaMART catalogue lists: White Disposable Plastic Food Container; Milky White Food Containers, Type: Disposable, Capacity: 250 mL; Plastic Food Container.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat",
+   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat Registered address: https://www.thecompanycheck.com/company/polyzone-exim-llp/AAI-1388",
    "tags": [
     {
      "t": "Thin wall",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/polyzoneexim-gujrat/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2459,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Polyzone%20Exim%20LLP%2C%20Ahmedabad%20382430%2C%20Gujarat"
+   "why": "Checked 29/12/2026: this is the registered address from company records, so confirm the factory is there. Ask whether the white tubs are moulded in-house and their monthly volume.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Polyzone%20Exim%20LLP%2C%20Survey%20374%2F1%2C%20Kubadthal-Pasunj%20Road%2C%20Pasunj%2C%20Daskroi%2C%20Ahmedabad%20382433"
   },
   {
    "legId": "IM7",
@@ -32345,27 +32349,23 @@
    "telLabel": "Call",
    "link": "https://www.tradeindia.com/products/plastic-curd-packaging-containers-6516335.html",
    "linkLabel": "TradeIndia",
-   "precise": false,
+   "precise": true,
    "sortOrder": 3709,
    "id": "A15-gaj-gayatri-plastics",
    "name": "Gaj Gayatri Plastics",
-   "addr": "Plot No. 2, Sairam Duplex, Krishna Colony, opp. Swati Society, Navrangpura, Ahmedabad 380009",
-   "makes": "Curd containers, IML ice-cream containers (1000 ml lock type) and dishwash containers, printed and multicolour as well as transparent. Established 2010.",
-   "src": "TradeIndia listing — manufacturer, address and products from the firm's own listing",
+   "addr": "9, Modheshwari Mill Compound, near Ramol Toll Booth, SP Ring Road, Vanch, Ahmedabad 380024",
+   "makes": "White plastic sweet boxes 250 g; labelled (IML) ice cream and shrikhand containers. Curd containers, IML ice-cream containers (1000 ml lock type) and dishwash containers, printed and multicolour as well as transparent. Established 2010.",
+   "src": "TradeIndia listing — manufacturer, address and products from the firm's own listing TradeIndia company page: https://www.tradeindia.com/gaj-gayatri-plastic-26755318/",
    "tags": [
     {
      "t": "Ice-cream & curd tubs",
      "c": "big"
-    },
-    {
-     "t": "Address needed",
-     "c": ""
     }
    ],
    "tel": "",
    "fit": "weak",
-   "why": "Listed as a manufacturer, and its printed IML ice-cream tubs fit. But both of its IndiaMART pages now return 'not found', and the address is a duplex in Navrangpura — an office, not a plant, and possibly a firm that has stopped trading. Confirm it still trades before spending a visit. Its transparent curd cups are out of scope.",
-   "map": "https://www.google.com/maps/search/?api=1&query=Gaj%20Gayatri%20Plastics%2C%20Ahmedabad%2C%20Gujarat"
+   "why": "Checked 29/12/2026: a newer TradeIndia page gives this unit; the old address was a duplex in Navrangpura and its old IndiaMART pages are gone, so call first to confirm it still trades. Shree S. V. Industries is in the same compound. Ask whether the white tubs are moulded in-house and their monthly volume.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Gaj%20Gayatri%20Plastics%2C%209%2C%20Modheshwari%20Mill%20Compound%2C%20near%20Ramol%20Toll%20Booth%2C%20SP%20Ring%20Road%2C%20Vanch%2C%20Ahmedabad%20380024"
   },
   {
    "legId": "R15",
@@ -39981,7 +39981,7 @@
    "legId": "A48",
    "name": "Ambica Plastic Industries",
    "addr": "Door 52/5, Janak Estate, near Chakudiya Mahadev Temple, Rakhial, Ahmedabad 380023",
-   "makes": "Disposable plastic food containers; plastic buckets; blow-moulded plastic bottles.",
+   "makes": "Milky white disposable food tubs and cups. Disposable plastic food containers; plastic buckets; blow-moulded plastic bottles.",
    "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/ambica-plastic-industries-1865617/ Contact on TradeIndia company page: Vinesh Sakaria.",
    "tags": [
     {
@@ -40000,7 +40000,7 @@
    "link": "https://www.tradeindia.com/ambica-plastic-industries-1865617/",
    "linkLabel": "TradeIndia",
    "fit": "good",
-   "why": "Checked 25/12/2026: address from TradeIndia company page. Ask whether these are moulded in-house and in an opaque or white grade.",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Photo shows milky white tubs. Ask whether the white tubs are moulded in-house and their monthly volume.",
    "sortOrder": 5454,
    "recheck": {
     "keys": [
@@ -44325,6 +44325,167 @@
      "villagekunwarda"
     ],
     "siteKey": "gerresheimercom"
+   }
+  },
+  {
+   "id": "A51-print-n-pack-pvt-ltd",
+   "legId": "A51",
+   "name": "Print-N-Pack Pvt. Ltd.",
+   "addr": "Opp. Bombay Textile, near Tavdipura Post Office, Dudheshwar, Ahmedabad 380004",
+   "makes": "White ice cream tubs, cups and boxes with lids; printed ice cream cups.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/print-n-pack-pvt-ltd-285329/",
+   "tags": [
+    {
+     "t": "Ice-cream & curd tubs",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Print-N-Pack%20Pvt.%20Ltd.%2C%20Opp.%20Bombay%20Textile%2C%20near%20Tavdipura%20Post%20Office%2C%20Dudheshwar%2C%20Ahmedabad%20380004",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/print-n-pack-pvt-ltd-285329/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page, trading since 1980. Photo shows plain white tubs. Some may be paper, so ask which ones are plastic. Ask whether the white tubs are moulded in-house and their monthly volume.",
+   "sortOrder": 5599,
+   "recheck": {
+    "keys": [
+     "oppbombaytextile"
+    ],
+    "siteKey": "tradeindiacomprintnpackpvtltd285329"
+   }
+  },
+  {
+   "id": "A51-maruti-plastics",
+   "legId": "A51",
+   "name": "Maruti Plastics",
+   "addr": "Shed 3, Mahadev Industrial Estate 4, CTM-Ramol Road, Ahmedabad 382449",
+   "makes": "White 500 ml round plastic food containers, injection moulded (thin wall); household plastic items.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/maruti-plastics-99900510/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Maruti%20Plastics%2C%20Shed%203%2C%20Mahadev%20Industrial%20Estate%204%2C%20CTM-Ramol%20Road%2C%20Ahmedabad%20382449",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/maruti-plastics-99900510/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Photo shows a white tub. Also makes household items. Ask whether the white tubs are moulded in-house and their monthly volume.",
+   "sortOrder": 5600,
+   "recheck": {
+    "keys": [
+     "mahadevindustrialestate4"
+    ],
+    "siteKey": "tradeindiacommarutiplastics99900510"
+   }
+  },
+  {
+   "id": "A51-madhav-plastic",
+   "legId": "A51",
+   "name": "Madhav Plastic",
+   "addr": "Plot A-92, Krishna Industrial Estate, near Radhe Shyam Estate, SP Ring Road, Odhav, Ahmedabad 382415",
+   "makes": "Milky white round plastic containers 300-1500 ml (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/madhav-plastic-3746648/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Madhav%20Plastic%2C%20Plot%20A-92%2C%20Krishna%20Industrial%20Estate%2C%20near%20Radhe%20Shyam%20Estate%2C%20SP%20Ring%20Road%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/madhav-plastic-3746648/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Listing says milky white. It also sells plastic granules, and another seller uses the same photo, so call first and confirm it moulds the tubs. Ask whether the white tubs are moulded in-house and their monthly volume.",
+   "sortOrder": 5601,
+   "recheck": {
+    "keys": [
+     "a92krishnaindustrial"
+    ],
+    "siteKey": "tradeindiacommadhavplastic3746648"
+   }
+  },
+  {
+   "id": "A51-aastha-industries",
+   "legId": "A51",
+   "name": "Aastha Industries",
+   "addr": "Shed 60/2, Auto 1, GIDC Industrial Area, Odhav, Ahmedabad 382415",
+   "makes": "White round disposable plastic food containers (thin wall).",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/aastha-industries-18252979/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Aastha%20Industries%2C%20Shed%2060%2F2%2C%20Auto%201%2C%20GIDC%20Industrial%20Area%2C%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/aastha-industries-18252979/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Listing says white. Other sellers use the same photo, so call first and confirm it moulds the tubs. Ask whether the white tubs are moulded in-house and their monthly volume.",
+   "sortOrder": 5602,
+   "recheck": {
+    "keys": [
+     "shed602auto1"
+    ],
+    "siteKey": "tradeindiacomaasthaindustries18252979"
+   }
+  },
+  {
+   "id": "A51-maruti-nandan",
+   "legId": "A51",
+   "name": "Maruti Nandan",
+   "addr": "Plot 41/1, Main Road, GIDC Estate, Kalol, Gandhinagar 382721",
+   "makes": "White disposable plastic cups; disposable plates.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/maruti-nandan-9046046/",
+   "tags": [
+    {
+     "t": "Disposable cups & glasses",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Maruti%20Nandan%2C%20Plot%2041%2F1%2C%20Main%20Road%2C%20GIDC%20Estate%2C%20Kalol%2C%20Gandhinagar%20382721",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/maruti-nandan-9046046/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Photo shows white cups; the listing says polystyrene. Ask whether the cups are made in-house and their monthly volume.",
+   "sortOrder": 5603,
+   "recheck": {
+    "keys": [
+     "plot411mainroadgidc"
+    ],
+    "siteKey": "tradeindiacommarutinandan9046046"
    }
   }
  ],
