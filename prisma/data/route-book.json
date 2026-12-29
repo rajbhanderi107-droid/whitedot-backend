@@ -3173,6 +3173,14 @@
    "belt": "Kathwada, Rakhial, Naroda, Bapunagar, Vatva, Gota, Odhav and Kalol · opaque white thin-wall and blow-moulded makers, from company directory pages, 28/12/2026",
    "nav": "",
    "sortOrder": 220
+  },
+  {
+   "id": "A50",
+   "familyId": "A",
+   "name": "Gujarat & Daman: IBM milky-white bottles",
+   "belt": "Gozaria, Naroda, Odhav, Rajkot, Waghodia, Olpad, Kosamba, Valsad and Daman · white tablet, dropper and syrup bottle makers, from company pages, 29/12/2026",
+   "nav": "",
+   "sortOrder": 221
   }
  ],
  "stops": [
@@ -16326,28 +16334,24 @@
    "legId": "IM9",
    "id": "IM9-raj-blow-plast",
    "name": "Raj Blow Plast",
-   "addr": "Ahmedabad 384530, Gujarat",
-   "makes": "IndiaMART catalogue lists: Hdpe Lubricant Oil Bottle, Size: 500 ML,1 Ltr; HDPE Imeda Bottle; HDPE Round Bottle.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Chandrakant Goswami (Owner)",
+   "addr": "Plot 47, GIDC Ubkhal, Kukarwada, Mehsana 382830",
+   "makes": "IndiaMART catalogue lists: Hdpe Lubricant Oil Bottle, Size: 500 ML,1 Ltr; HDPE Imeda Bottle; HDPE Round Bottle. TradeIndia page lists: white HDPE pharma bottles; HDPE tablet container bottles.",
+   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Chandrakant Goswami (Owner) TradeIndia company page: https://www.tradeindia.com/raj-blow-plast-2710188/",
    "tags": [
     {
      "t": "Blow-moulded bottles",
      "c": "big"
-    },
-    {
-     "t": "Plot needed",
-     "c": ""
     }
    ],
    "tel": "",
    "telLabel": "Call",
    "link": "https://www.indiamart.com/rajblowplast/",
    "linkLabel": "IndiaMART",
-   "precise": false,
+   "precise": true,
    "sortOrder": 2517,
    "fit": "good",
-   "why": "Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=Raj%20Blow%20Plast%2C%20Ahmedabad%20384530%2C%20Gujarat"
+   "why": "Checked 29/12/2026: address from the TradeIndia company page of the same name, which looks like the same firm. Photo shows white HDPE bottles. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Raj%20Blow%20Plast%2C%20Plot%2047%2C%20GIDC%20Ubkhal%2C%20Kukarwada%2C%20Mehsana%20382830"
   },
   {
    "legId": "IM9",
@@ -32209,10 +32213,14 @@
    "legId": "IM73",
    "id": "IM73-v-plast",
    "name": "V Plast",
-   "addr": "G.F., F-35, Sahjanand Business Park, S P, Ahmedabad 382415, Gujarat",
-   "makes": "IndiaMART catalogue lists: 100 ml HDPE Matka Kulfi Container.",
-   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Ashishkumar Vijaybhai Vasoya (Proprietor). Contact on the company website: Ashishkumar Vijaybhai Vasoya (Proprietor).",
+   "addr": "F-35, Ground Floor, Sahjanand Business Park, SP Ring Road, Ahmedabad 382415",
+   "makes": "IBM (injection blow moulded) white dropper bottles; LDPE eye-drop bottles, white; HDPE kulfi containers.",
+   "src": "IndiaMART seller profile — business type stated as manufacturer, GST-registered in Gujarat. Contact on file: Ashishkumar Vijaybhai Vasoya (Proprietor). Contact on the company website: Ashishkumar Vijaybhai Vasoya (Proprietor). ExportersIndia company page: https://www.exportersindia.com/vplast/",
    "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
     {
      "t": "Ice-cream & curd tubs",
      "c": "big"
@@ -32225,8 +32233,8 @@
    "precise": true,
    "sortOrder": 3695,
    "fit": "good",
-   "why": "Checked 22/12/2026: address from the company's own website. Self-declared manufacturer on IndiaMART — confirm in-house moulding and opaque grades on the call",
-   "map": "https://www.google.com/maps/search/?api=1&query=V%20Plast%2C%20G.F.%2C%20F-35%2C%20Sahjanand%20Business%20Park%2C%20S%20P%2C%20Ahmedabad%20382415%2C%20Gujarat"
+   "why": "Checked 29/12/2026: address from the company's own website; its ExportersIndia page says the dropper bottles are made on an IBM machine. Ask for the monthly volume of white grades.",
+   "map": "https://www.google.com/maps/search/?api=1&query=V%20Plast%2C%20F-35%2C%20Ground%20Floor%2C%20Sahjanand%20Business%20Park%2C%20SP%20Ring%20Road%2C%20Ahmedabad%20382415"
   },
   {
    "legId": "IM74",
@@ -43894,6 +43902,430 @@
     ],
     "siteKey": "wwwdial4tradecomjalvienterpries"
    }
+  },
+  {
+   "id": "A50-apex-plastochem",
+   "legId": "A50",
+   "name": "Apex Plastochem",
+   "addr": "83 & 103, GIDC Estate, Gozaria, Mehsana 382825",
+   "makes": "IBM (injection blow moulded) white HDPE tablet containers; HDPE packer bottles 40-250 cc; jars; jerry cans; caps.",
+   "src": "Company website, as manufacturer: https://apexplastochem.com/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Apex%20Plastochem%2C%2083%20%26%20103%2C%20GIDC%20Estate%2C%20Gozaria%2C%20Mehsana%20382825",
+   "tel": "+919825348142",
+   "telLabel": "Call",
+   "link": "https://apexplastochem.com/",
+   "linkLabel": "Website",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address and IBM machines from the company's own website. Sister plant of Apex Gujarat Plasto Chem, Naroda. Ask for the monthly volume of white HDPE bottles.",
+   "sortOrder": 5586,
+   "recheck": {
+    "keys": [
+     "apexplastochem",
+     "gidcestategozaria"
+    ],
+    "siteKey": "apexplastochemcom"
+   }
+  },
+  {
+   "id": "A50-divine-enterprise",
+   "legId": "A50",
+   "name": "Divine Enterprise",
+   "addr": "Shivam Industrial Estate, Sahjanand Casting Street, opp. Falcon Pump, NH 8B, Vavdi Road, Rajkot 360004",
+   "makes": "Injection blow moulded (IBM) bottles; white pharma bottles; HDPE chemical bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/divine-enterprise-6628610/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Divine%20Enterprise%2C%20Shivam%20Industrial%20Estate%2C%20Sahjanand%20Casting%20Street%2C%20opp.%20Falcon%20Pump%2C%20NH%208B%2C%20Vavdi%20Road%2C%20Rajkot%20360004",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/divine-enterprise-6628610/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page, which lists injection blow moulded bottles. Photos show white pharma bottles. Ask for their monthly volume of white grades.",
+   "sortOrder": 5587,
+   "recheck": {
+    "keys": [
+     "shivamindustrialestatesahjanandcasting"
+    ],
+    "siteKey": "tradeindiacomdivineenterprise6628610"
+   }
+  },
+  {
+   "id": "A50-sunplast",
+   "legId": "A50",
+   "name": "Sunplast",
+   "addr": "Plot 746 & 747, New GIDC, Gundlav, Valsad",
+   "makes": "White HDPE tablet bottles; HDPE dry-syrup bottles; PP closures for pharma.",
+   "src": "Company website, as manufacturer; address from its CPHI Online page: https://www.cphi-online.com/company/sunplast/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Sunplast%2C%20Plot%20746%20%26%20747%2C%20New%20GIDC%2C%20Gundlav%2C%20Valsad",
+   "tel": "+912632236887",
+   "telLabel": "Call",
+   "link": "https://sun-plast.com/",
+   "linkLabel": "Website",
+   "fit": "good",
+   "why": "Checked 29/12/2026: products from the company's own website, address from CPHI Online, where the plot number is misprinted (\"747& &46\"), so call before going. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5588,
+   "recheck": {
+    "keys": [
+     "plot746747newgidcgundlav"
+    ],
+    "siteKey": "sunplastcom"
+   }
+  },
+  {
+   "id": "A50-shubham-packaging",
+   "legId": "A50",
+   "name": "Shubham Packaging",
+   "addr": "Millennium Estate, Ground Floor, G2, G3 & Gala 1, Survey 726/1, Dabhel, Nani Daman 396210",
+   "makes": "White nasal spray bottles; white eye and ear dropper bottles; tablet containers; white HDPE agro-chemical bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/shubham-packaging-9981379/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Shubham%20Packaging%2C%20Millennium%20Estate%2C%20Ground%20Floor%2C%20G2%2C%20G3%20%26%20Gala%201%2C%20Survey%20726%2F1%2C%20Dabhel%2C%20Nani%20Daman%20396210",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/shubham-packaging-9981379/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia and ExportersIndia company pages. Photos show white bottles. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5589,
+   "recheck": {
+    "keys": [
+     "survey7261dabhel"
+    ],
+    "siteKey": "tradeindiacomshubhampackaging9981379"
+   }
+  },
+  {
+   "id": "GS9-peacock-industries",
+   "legId": "A50",
+   "name": "Peacock Industries",
+   "addr": "115-116, Panchvati Industrial Estate, near Memco Cross Road, Naroda, Ahmedabad 380025",
+   "makes": "White plastic dropper bottles 5-30 ml; white HDPE dry-syrup bottles 30-60 ml; churan bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/peacock-industries-1874477/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Peacock%20Industries%2C%20115-116%2C%20Panchvati%20Industrial%20Estate%2C%20near%20Memco%20Cross%20Road%2C%20Naroda%2C%20Ahmedabad%20380025",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/peacock-industries-1874477/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Photos show white bottles. A Peacock Industries at Chhatral is also in the book: ask whether it is the same firm. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5590,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "115116panchvati"
+    ],
+    "siteKey": "tradeindiacompeacockindustries1874477"
+   }
+  },
+  {
+   "id": "GS11-nirav-plastic-industries",
+   "legId": "A50",
+   "name": "Nirav Plastic Industries",
+   "addr": "1-B, Manilal Mukhi Estate, behind Gayatri Mandir, opp. Minaxi Park, Ahmedabad 380026",
+   "makes": "White opaque HDPE jars; round white plastic containers; HDPE pharma bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/nirav-plastic-industries-22586534/",
+   "tags": [
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Nirav%20Plastic%20Industries%2C%201-B%2C%20Manilal%20Mukhi%20Estate%2C%20behind%20Gayatri%20Mandir%2C%20opp.%20Minaxi%20Park%2C%20Ahmedabad%20380026",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/nirav-plastic-industries-22586534/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Listing says white and opaque. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5591,
+   "recheck": {
+    "before": "2026-12-26T00:00:00+05:30",
+    "keys": [
+     "niravplasticindustries",
+     "1bmanilalmukhi"
+    ],
+    "siteKey": "tradeindiacomniravplasticindustries22586534"
+   }
+  },
+  {
+   "id": "A50-yash-pharma-packaging",
+   "legId": "A50",
+   "name": "Yash Pharma Packaging",
+   "addr": "82, Mahadev Estate, Ramol Road, CTM, Ahmedabad 380026",
+   "makes": "Opaque white blow-moulded dry-syrup bottles; pharma bottle caps.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/yash-pharma-packaging-3088526/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Yash%20Pharma%20Packaging%2C%2082%2C%20Mahadev%20Estate%2C%20Ramol%20Road%2C%20CTM%2C%20Ahmedabad%20380026",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/yash-pharma-packaging-3088526/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Listing says white and opaque. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5592,
+   "recheck": {
+    "keys": [
+     "yashpharmapackaging",
+     "82mahadevestate"
+    ],
+    "siteKey": "tradeindiacomyashpharmapackaging3088526"
+   }
+  },
+  {
+   "id": "A50-om-metal-industries",
+   "legId": "A50",
+   "name": "Om Metal Industries",
+   "addr": "Plot 33-40, Zeel Industrial Estate, Sayan Road, Olpad, Surat 394540",
+   "makes": "White HDPE medicine bottles; white tablet containers; inner plugs; bottle caps.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/om-metal-industries-10469744/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Om%20Metal%20Industries%2C%20Plot%2033-40%2C%20Zeel%20Industrial%20Estate%2C%20Sayan%20Road%2C%20Olpad%2C%20Surat%20394540",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/om-metal-industries-10469744/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. It also sells metal goods, so first confirm it moulds the bottles itself. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5593,
+   "recheck": {
+    "keys": [
+     "ommetalindustries",
+     "zeelindustrialestate"
+    ],
+    "siteKey": "tradeindiacomommetalindustries10469744"
+   }
+  },
+  {
+   "id": "A50-creatice-packs-inc",
+   "legId": "A50",
+   "name": "Creatice Packs Inc",
+   "addr": "Plot 33/2, Manjusar-Savli Road, Lamdapura, Vadodara 391775",
+   "makes": "White HDPE pill bottles; ivory-white pesticide bottles; plastic jars.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/creatice-packs-inc-41353385/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Jars",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Creatice%20Packs%20Inc%2C%20Plot%2033%2F2%2C%20Manjusar-Savli%20Road%2C%20Lamdapura%2C%20Vadodara%20391775",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/creatice-packs-inc-41353385/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Only about 5 people, so first confirm it moulds in its own factory. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5594,
+   "recheck": {
+    "keys": [
+     "creaticepacks"
+    ],
+    "siteKey": "tradeindiacomcreaticepacksinc41353385"
+   }
+  },
+  {
+   "id": "IM46-charotar-corporation",
+   "legId": "A50",
+   "name": "Charotar Corporation",
+   "addr": "P-45, GIDC Waghodia, Vadodara 391760",
+   "makes": "White HDPE pharma bottles; white HDPE powder containers; HDPE phenyl bottles; plastic toys.",
+   "src": "TradeIndia company page: https://www.tradeindia.com/charotar-corporation-3388762/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Charotar%20Corporation%2C%20P-45%2C%20GIDC%20Waghodia%2C%20Vadodara%20391760",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/charotar-corporation-3388762/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. The pharma bottle photo looks like a stock picture, so first confirm it moulds white bottles itself. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5595,
+   "recheck": {
+    "before": "2026-12-29T00:00:00+05:30",
+    "keys": [
+     "charotarcorporation"
+    ],
+    "siteKey": "tradeindiacomcharotarcorporation3388762"
+   }
+  },
+  {
+   "id": "A50-redvia-nutraceutical",
+   "legId": "A50",
+   "name": "Redvia Nutraceutical",
+   "addr": "Plot 136, Siddhi Industrial Park, Waghodia, Vadodara 391760",
+   "makes": "White HDPE bottles; PET bottles.",
+   "src": "TradeIndia company page: https://www.tradeindia.com/redvia-nutraceutical-26720235/",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Redvia%20Nutraceutical%2C%20Plot%20136%2C%20Siddhi%20Industrial%20Park%2C%20Waghodia%2C%20Vadodara%20391760",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/redvia-nutraceutical-26720235/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Mostly PET, and it may be a health-product firm that buys its bottles, so first confirm it moulds them. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5596,
+   "recheck": {
+    "keys": [
+     "redvianutraceutical",
+     "136siddhiindustrialpark"
+    ],
+    "siteKey": "tradeindiacomredvianutraceutical26720235"
+   }
+  },
+  {
+   "id": "A50-synergy-polymers",
+   "legId": "A50",
+   "name": "Synergy Polymers",
+   "addr": "9, Tiger Estate, Plot 71/P/1, near Odhav Fire Station, GIDC Odhav, Ahmedabad 382415",
+   "makes": "White measuring caps and spoons; plastic droppers; 60 cc HDPE tablet container bottles.",
+   "src": "TradeIndia company page, listed as manufacturer: https://www.tradeindia.com/synergy-polymers-41118364/",
+   "tags": [
+    {
+     "t": "Injection",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Synergy%20Polymers%2C%209%2C%20Tiger%20Estate%2C%20Plot%2071%2FP%2F1%2C%20near%20Odhav%20Fire%20Station%2C%20GIDC%20Odhav%2C%20Ahmedabad%20382415",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.tradeindia.com/synergy-polymers-41118364/",
+   "linkLabel": "TradeIndia",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from TradeIndia company page. Mostly caps and spoons; the tablet container is from its IndiaMART listing and white is not confirmed. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5597,
+   "recheck": {
+    "keys": [
+     "synergypolymers",
+     "9tigerestate"
+    ],
+    "siteKey": "tradeindiacomsynergypolymers41118364"
+   }
+  },
+  {
+   "id": "A50-gerresheimer-triveni-polymers",
+   "legId": "A50",
+   "name": "Gerresheimer (Triveni Polymers)",
+   "addr": "Village Kunwarda, Taluka Mangrol, Kosamba R.S., Surat 394120",
+   "makes": "HDPE tablet container bottles; plastic eye-care bottles for pharma.",
+   "src": "Gerresheimer company website, Kosamba location (read from a search result; the site did not open for checking)",
+   "tags": [
+    {
+     "t": "Blow-moulded bottles",
+     "c": "big"
+    },
+    {
+     "t": "Confirm factory",
+     "c": "warn"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Gerresheimer%20%28Triveni%20Polymers%29%2C%20Village%20Kunwarda%2C%20Taluka%20Mangrol%2C%20Kosamba%20R.S.%2C%20Surat%20394120",
+   "tel": "",
+   "telLabel": "Call",
+   "link": "https://www.gerresheimer.com/",
+   "linkLabel": "Website",
+   "fit": "good",
+   "why": "Checked 29/12/2026: address from a search result for the company's location page, so confirm it by phone before going. Large pharma packaging plant. White colour is not confirmed. Ask whether the white bottles are injection blow moulded (IBM) in-house, and in what volume.",
+   "sortOrder": 5598,
+   "recheck": {
+    "keys": [
+     "gerresheimer",
+     "trivenipolymers",
+     "villagekunwarda"
+    ],
+    "siteKey": "gerresheimercom"
+   }
   }
  ],
  "retired": [
@@ -49830,10 +50262,6 @@
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
-   "id": "GS9-peacock-industries",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
    "id": "GS9-purnima-inks",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
@@ -49987,10 +50415,6 @@
   },
   {
    "id": "GS11-neelam-enterprise",
-   "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
-  },
-  {
-   "id": "GS11-nirav-plastic-industries",
    "reason": "Pruned 08/12/2026 at the owner's request: No product recorded. Kept automatically if anyone has marked or visited it."
   },
   {
@@ -55048,10 +55472,6 @@
   {
    "id": "IM46-rajdip-plastics",
    "reason": "Not a milky-white target: makes plastic-bags, not thin-wall, cups, tubs, bottles, jars or HM bags (28/12/2026 cleanup)."
-  },
-  {
-   "id": "IM46-charotar-corporation",
-   "reason": "Not a milky-white target: makes toys, not thin-wall, cups, tubs, bottles, jars or HM bags (28/12/2026 cleanup)."
   },
   {
    "id": "IM46-bhaskar-bags",
