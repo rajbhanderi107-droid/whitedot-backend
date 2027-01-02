@@ -51651,7 +51651,7 @@
    "name": "Kap Cones Pvt Ltd",
    "addr": "A-31/4, Mayapuri Industrial Area, Phase I, Mayapuri, Delhi 110064",
    "makes": "White thin-wall food tubs and containers with lids: PP 325ml Food Packaging Container, Feature : Light Weight, Recyclable.",
-   "src": "ExportersIndia page, listed as manufacturer: https://www.exportersindia.com/kap-cones-private-limited/",
+   "src": "ExportersIndia page, listed as manufacturer: https://www.exportersindia.com/kap-cones-private-limited/ · Company website: https://kapgroup.in/containers/",
    "tags": [
     {
      "t": "Thin wall",
@@ -52393,39 +52393,6 @@
      "ananyaenterprises"
     ],
     "siteKey": "indiamartcomananyaenterprisesnewdelhi"
-   }
-  },
-  {
-   "id": "IN4-kap-cones-pvt-ltd-new-delhi",
-   "legId": "IN4",
-   "name": "Kap Cones Pvt. Ltd. (Kap Group)",
-   "addr": "New Delhi, Delhi — address to confirm",
-   "makes": "White thin-wall food tubs and containers with lids.",
-   "src": "Company website: https://kapgroup.in/containers/",
-   "tags": [
-    {
-     "t": "Thin wall",
-     "c": "big"
-    },
-    {
-     "t": "Address needed",
-     "c": "warn"
-    }
-   ],
-   "precise": false,
-   "map": "https://www.google.com/maps/search/?api=1&query=Kap%20Cones%20Pvt.%20Ltd.%20%28Kap%20Group%29%2C%20New%20Delhi%2C%20Delhi",
-   "tel": "",
-   "telLabel": "Call",
-   "link": "https://kapgroup.in/containers/",
-   "linkLabel": "Company website",
-   "fit": "good",
-   "why": "Checked 02/01/2027: product photo shows white plastic, address not published. Show LIMEX case study 38 Thin Wall Container (PE26-F51). Ask if it moulds these in its own factory and how much it uses in a month.",
-   "sortOrder": 5848,
-   "recheck": {
-    "keys": [
-     "kapconespvtltdkapgroup"
-    ],
-    "siteKey": "kapgroupincontainers"
    }
   },
   {
@@ -63241,6 +63208,107 @@
     ],
     "siteKey": "indiamartcommadhuharienterprise",
     "before": "2027-01-02T00:00:00+05:30"
+   }
+  },
+  {
+   "id": "SG10-manika-plastech-ltd",
+   "legId": "SG10",
+   "name": "Manika Plastech Ltd.",
+   "addr": "Gala C/22-26, First Tax Free Industrial Estate, Silvassa-Khanvel Road, Village Saily, Silvassa 396230, Dadra & Nagar Haveli",
+   "makes": "White thin-wall food tubs and containers with lids, IML: round and square, 100 ml to 1000 ml, made at Dadra. White plastic pails and buckets with lids, 250 ml to 25 litre.",
+   "src": "Company website, thin-wall page: https://manikaplastech.com/thinwall-division/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Manika%20Plastech%20Ltd.%2C%20Gala%20C%2F22-26%2C%20First%20Tax%20Free%20Industrial%20Estate%2C%20Silvassa-Khanvel%20Road%2C%20Village%20Saily%2C%20Silvassa%20396230%2C%20Dadra%20%26%20Nagar%20Haveli",
+   "tel": "+91 22 4223 4300",
+   "telLabel": "Call",
+   "link": "https://manikaplastech.com/thinwall-division/",
+   "linkLabel": "Company website",
+   "fit": "good",
+   "why": "Checked 02/01/2027: its own site shows plain white tubs and pails and says it uses in-mould labels. Big company: seven plants, head office in Andheri East, Mumbai. Ask for the thin-wall division (iml@manikaplastech.com). Show LIMEX case study 38 Thin Wall Container (PE26-F51) and 02 Paint Container (PE26-F51). Ask how much PP it uses in a month at Dadra.",
+   "sortOrder": 6179,
+   "recheck": {
+    "keys": [
+     "manikaplastech"
+    ],
+    "siteKey": "manikaplastechcom"
+   }
+  },
+  {
+   "id": "IN1-hitech-corporation-ltd",
+   "legId": "IN1",
+   "name": "Hitech Corporation Ltd. (Hitech Group)",
+   "addr": "Unit 201-203, 2nd Floor, Welspun House, Kamala City, Senapati Bapat Marg, Lower Parel (W), Mumbai, Maharashtra 400013",
+   "makes": "White thin-wall food tubs and containers with lids for dairy, round and square, IML. White plastic pails and buckets with lids, white jars and bottles.",
+   "src": "Company website, dairy and pails pages: https://hitechcorporation.co/markets/dairy",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Hitech%20Corporation%20Ltd.%20%28Hitech%20Group%29%2C%20Unit%20201-203%2C%202nd%20Floor%2C%20Welspun%20House%2C%20Kamala%20City%2C%20Senapati%20Bapat%20Marg%2C%20Lower%20Parel%20%28W%29%2C%20Mumbai%2C%20Maharashtra%20400013",
+   "tel": "+91 22 4001 6500",
+   "telLabel": "Call",
+   "link": "https://hitechcorporation.co/markets/dairy",
+   "linkLabel": "Company website",
+   "fit": "good",
+   "why": "Checked 02/01/2027: its own site shows plain white round and square tubs and white pails, and lists in-mould labelling. Big company: about 12 plants, including Dahej, Sarigam, Umbergaon and Naroli near you. This address is the head office. Show LIMEX case study 38 Thin Wall Container (PE26-F51) and 02 Paint Container (PE26-F51). Ask which plant makes the white tubs and how much it uses in a month.",
+   "sortOrder": 6180,
+   "recheck": {
+    "keys": [
+     "hitechcorporation",
+     "welspunhousekamalacity"
+    ],
+    "siteKey": "hitechcorporationco"
+   }
+  },
+  {
+   "id": "IN1-mahavir-plastic-ind-goa",
+   "legId": "IN1",
+   "name": "Mahavir Plastic Ind. (Goa)",
+   "addr": "D2-16, Corlim Industrial Estate, Corlim, Goa 403110",
+   "makes": "White thin-wall food tubs and containers with lids, 250 ml to 1000 ml, and IML containers for dairy products.",
+   "src": "Company website, food containers page: https://mahavirplastics.com/new/plastic-food-storage-containers-manufacturers-in-india/",
+   "tags": [
+    {
+     "t": "Thin wall",
+     "c": "big"
+    },
+    {
+     "t": "Injection",
+     "c": "big"
+    }
+   ],
+   "precise": true,
+   "map": "https://www.google.com/maps/search/?api=1&query=Mahavir%20Plastic%20Ind.%20%28Goa%29%2C%20D2-16%2C%20Corlim%20Industrial%20Estate%2C%20Corlim%2C%20Goa%20403110",
+   "tel": "+91 91588 88906",
+   "telLabel": "Call",
+   "link": "https://mahavirplastics.com/new/plastic-food-storage-containers-manufacturers-in-india/",
+   "linkLabel": "Company website",
+   "fit": "good",
+   "why": "Checked 02/01/2027: its own site shows white round tubs and printed IML tubs. Smaller company in Goa; sells outside India too. Show LIMEX case study 38 Thin Wall Container (PE26-F51). Ask how much it uses in a month.",
+   "sortOrder": 6181,
+   "recheck": {
+    "keys": [
+     "corlimindustrialestate",
+     "9158888906"
+    ],
+    "siteKey": "mahavirplasticscom"
    }
   }
  ],
@@ -76432,6 +76500,10 @@
   {
    "id": "SG9-weltech-plastic",
    "reason": "Not a milky-white target: every product listed is coloured, none white or natural (28/12/2026 cleanup)."
+  },
+  {
+   "id": "IN4-kap-cones-pvt-ltd-new-delhi",
+   "reason": "Duplicate of IN4-kap-cones-pvt-ltd: same company, same Mayapuri address (02/01/2027)."
   }
  ]
 }
